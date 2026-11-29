@@ -1,6 +1,6 @@
 # Portfólio de Dados
 
-Olá, me chamo Matheus. Estudo Python, SQL e Power BI desde abril de 2026 e pratico Excel toda semana. Procuro uma oportunidade na área de dados.
+Olá, me chamo Matheus! Estudo Python, SQL e Power BI desde abril de 2026 e pratico Excel toda semana. Procuro uma oportunidade na área de dados.
 
 Sou iniciante. Este repositório mostra o meu aprendizado de forma honesta, com o que já fiz e o que ainda estou estudando.
 
