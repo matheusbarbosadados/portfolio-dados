@@ -1,0 +1,637 @@
+﻿Data,Ano,Mês,Mês_extenso,Dia,Tipo,Categoria,Categoria_receita,Descrição,Valor,Saldo
+2023-01-01,2023,jan,Janeiro,1,Receita,Salário,Salário,Salário mensal,7084,7084
+2023-01-02,2023,jan,Janeiro,2,Receita,Renda extra,Outras Receitas,Freelas e comissões,1163,8247
+2023-01-02,2023,jan,Janeiro,2,Despesa,Moradia,,Água,143,8104
+2023-01-02,2023,jan,Janeiro,2,Despesa,Moradia,,Gás,143,7961
+2023-01-04,2023,jan,Janeiro,4,Despesa,Moradia,,Aluguel,2000,5961
+2023-01-04,2023,jan,Janeiro,4,Despesa,Transporte,,Manutenção do carro,269,5692
+2023-01-05,2023,jan,Janeiro,5,Receita,Renda passiva,Outras Receitas,Resgate mensal,1416,7108
+2023-01-09,2023,jan,Janeiro,9,Receita,Renda passiva,Outras Receitas,Juros/dividendos,364,7472
+2023-01-09,2023,jan,Janeiro,9,Despesa,Moradia,,Energia,321,7151
+2023-01-11,2023,jan,Janeiro,11,Despesa,Vestuário,,Roupas,1190,5961
+2023-01-13,2023,jan,Janeiro,13,Despesa,Moradia,,Internet,818,5143
+2023-01-14,2023,jan,Janeiro,14,Despesa,Saúde,,Exames médicos,266,4877
+2023-01-16,2023,jan,Janeiro,16,Despesa,Subsistência,,Hortifruti,334,4543
+2023-01-19,2023,jan,Janeiro,19,Despesa,Subsistência,,Mercado,1056,3487
+2023-01-20,2023,jan,Janeiro,20,Despesa,Moradia,,Condomínio,879,2608
+2023-01-20,2023,jan,Janeiro,20,Despesa,Vestuário,,Acessórios,800,1808
+2023-01-24,2023,jan,Janeiro,24,Despesa,Moradia,,Internet,606,1202
+2023-01-24,2023,jan,Janeiro,24,Despesa,Transporte,,Seguro de carro,217,985
+2023-01-24,2023,jan,Janeiro,24,Despesa,Moradia,,Iptu,254,731
+2023-01-26,2023,jan,Janeiro,26,Despesa,Transporte,,Gasolina,546,185
+2023-01-26,2023,jan,Janeiro,26,Despesa,Lazer,,Cinema,526,-341
+2023-01-27,2023,jan,Janeiro,27,Despesa,Saúde,,Plano de saúde,752,-1093
+2023-02-01,2023,fev,Fevereiro,1,Receita,Salário,Salário,Salário mensal,7089,5996
+2023-02-03,2023,fev,Fevereiro,3,Despesa,Moradia,,Iptu,243,5753
+2023-02-03,2023,fev,Fevereiro,3,Despesa,Subsistência,,Mercado,1268,4485
+2023-02-07,2023,fev,Fevereiro,7,Receita,Renda passiva,Outras Receitas,Juros/dividendos,523,5008
+2023-02-07,2023,fev,Fevereiro,7,Despesa,Moradia,,Aluguel,2000,3008
+2023-02-08,2023,fev,Fevereiro,8,Despesa,Saúde,,Plano de saúde,758,2250
+2023-02-09,2023,fev,Fevereiro,9,Despesa,Moradia,,Energia,355,1895
+2023-02-10,2023,fev,Fevereiro,10,Despesa,Lazer,,Restaurante,1163,732
+2023-02-12,2023,fev,Fevereiro,12,Despesa,Transporte,,Seguro de carro,207,525
+2023-02-14,2023,fev,Fevereiro,14,Despesa,Subsistência,,Hortifruti,283,242
+2023-02-16,2023,fev,Fevereiro,16,Despesa,Moradia,,Condomínio,867,-625
+2023-02-20,2023,fev,Fevereiro,20,Despesa,Transporte,,Gasolina,569,-1194
+2023-02-21,2023,fev,Fevereiro,21,Receita,Renda extra,Outras Receitas,Freelas e comissões,1900,706
+2023-02-22,2023,fev,Fevereiro,22,Despesa,Moradia,,Água,197,509
+2023-02-28,2023,fev,Fevereiro,28,Despesa,Moradia,,Gás,155,354
+2023-03-01,2023,mar,Março,1,Receita,Salário,Salário,Salário mensal,6917,7271
+2023-03-02,2023,mar,Março,2,Despesa,Transporte,,Passagem de ônibus,989,6282
+2023-03-02,2023,mar,Março,2,Despesa,Subsistência,,Hortifruti,349,5933
+2023-03-03,2023,mar,Março,3,Despesa,Moradia,,Manutenção residencial,550,5383
+2023-03-04,2023,mar,Março,4,Despesa,Moradia,,Internet,221,5162
+2023-03-05,2023,mar,Março,5,Despesa,Moradia,,Aluguel,2000,3162
+2023-03-05,2023,mar,Março,5,Despesa,Saúde,,Plano de saúde,725,2437
+2023-03-06,2023,mar,Março,6,Receita,Renda extra,Outras Receitas,Freelas e comissões,1643,4080
+2023-03-06,2023,mar,Março,6,Despesa,Moradia,,Condomínio,934,3146
+2023-03-14,2023,mar,Março,14,Despesa,Moradia,,Gás,145,3001
+2023-03-16,2023,mar,Março,16,Despesa,Moradia,,Iptu,251,2750
+2023-03-17,2023,mar,Março,17,Despesa,Saúde,,Exames médicos,723,2027
+2023-03-17,2023,mar,Março,17,Receita,Renda passiva,Outras Receitas,Juros/dividendos,296,2323
+2023-03-19,2023,mar,Março,19,Despesa,Transporte,,Gasolina,529,1794
+2023-03-19,2023,mar,Março,19,Despesa,Subsistência,,Mercado,1298,496
+2023-03-21,2023,mar,Março,21,Despesa,Moradia,,Energia,236,260
+2023-03-26,2023,mar,Março,26,Despesa,Transporte,,Seguro de carro,226,34
+2023-03-26,2023,mar,Março,26,Despesa,Transporte,,Manutenção do carro,1085,-1051
+2023-03-27,2023,mar,Março,27,Despesa,Moradia,,Água,196,-1247
+2023-04-01,2023,abr,Abril,1,Receita,Salário,Salário,Salário mensal,7190,5943
+2023-04-03,2023,abr,Abril,3,Despesa,Vestuário,,Roupas,198,5745
+2023-04-07,2023,abr,Abril,7,Despesa,Moradia,,Aluguel,2000,3745
+2023-04-08,2023,abr,Abril,8,Despesa,Saúde,,Consulta particular,1054,2691
+2023-04-08,2023,abr,Abril,8,Despesa,Moradia,,Energia,402,2289
+2023-04-08,2023,abr,Abril,8,Despesa,Moradia,,Iptu,255,2034
+2023-04-09,2023,abr,Abril,9,Despesa,Transporte,,Gasolina,363,1671
+2023-04-10,2023,abr,Abril,10,Despesa,Moradia,,Condomínio,907,764
+2023-04-12,2023,abr,Abril,12,Despesa,Transporte,,Seguro de carro,199,565
+2023-04-14,2023,abr,Abril,14,Despesa,Subsistência,,Mercado,1372,-807
+2023-04-17,2023,abr,Abril,17,Receita,Renda passiva,Outras Receitas,Resgate mensal,1425,618
+2023-04-18,2023,abr,Abril,18,Despesa,Saúde,,Plano de saúde,693,-75
+2023-04-21,2023,abr,Abril,21,Despesa,Moradia,,Água,173,-248
+2023-04-22,2023,abr,Abril,22,Despesa,Subsistência,,Hortifruti,300,-548
+2023-04-26,2023,abr,Abril,26,Despesa,Moradia,,Gás,153,-701
+2023-04-26,2023,abr,Abril,26,Receita,Renda passiva,Outras Receitas,Juros/dividendos,314,-387
+2023-04-26,2023,abr,Abril,26,Receita,Renda extra,Outras Receitas,Freelas e comissões,1690,1303
+2023-05-01,2023,mai,Maio,1,Receita,Salário,Salário,Salário mensal,7229,8532
+2023-05-05,2023,mai,Maio,5,Despesa,Subsistência,,Mercado,858,7674
+2023-05-05,2023,mai,Maio,5,Despesa,Saúde,,Plano de saúde,665,7009
+2023-05-06,2023,mai,Maio,6,Despesa,Transporte,,Seguro de carro,217,6792
+2023-05-07,2023,mai,Maio,7,Despesa,Lazer,,Cinema,544,6248
+2023-05-08,2023,mai,Maio,8,Despesa,Moradia,,Condomínio,790,5458
+2023-05-08,2023,mai,Maio,8,Despesa,Transporte,,Gasolina,461,4997
+2023-05-09,2023,mai,Maio,9,Receita,Renda passiva,Outras Receitas,Juros/dividendos,651,5648
+2023-05-15,2023,mai,Maio,15,Despesa,Moradia,,Aluguel,2000,3648
+2023-05-15,2023,mai,Maio,15,Despesa,Moradia,,Energia,303,3345
+2023-05-20,2023,mai,Maio,20,Receita,Renda extra,Outras Receitas,Freelas e comissões,1568,4913
+2023-05-22,2023,mai,Maio,22,Despesa,Moradia,,Iptu,262,4651
+2023-05-23,2023,mai,Maio,23,Despesa,Moradia,,Água,174,4477
+2023-05-25,2023,mai,Maio,25,Despesa,Moradia,,Gás,115,4362
+2023-05-25,2023,mai,Maio,25,Despesa,Subsistência,,Hortifruti,294,4068
+2023-05-27,2023,mai,Maio,27,Despesa,Transporte,,Uber/táxi,967,3101
+2023-06-01,2023,jun,Junho,1,Receita,Salário,Salário,Salário mensal,7241,10342
+2023-06-02,2023,jun,Junho,2,Receita,Renda passiva,Outras Receitas,Juros/dividendos,449,10791
+2023-06-03,2023,jun,Junho,3,Despesa,Subsistência,,Hortifruti,333,10458
+2023-06-07,2023,jun,Junho,7,Receita,Renda extra,Outras Receitas,Freelas e comissões,1376,11834
+2023-06-11,2023,jun,Junho,11,Despesa,Subsistência,,Mercado,945,10889
+2023-06-12,2023,jun,Junho,12,Despesa,Transporte,,Gasolina,311,10578
+2023-06-15,2023,jun,Junho,15,Despesa,Moradia,,Água,198,10380
+2023-06-17,2023,jun,Junho,17,Despesa,Moradia,,Iptu,241,10139
+2023-06-19,2023,jun,Junho,19,Despesa,Moradia,,Gás,149,9990
+2023-06-19,2023,jun,Junho,19,Despesa,Saúde,,Plano de saúde,639,9351
+2023-06-20,2023,jun,Junho,20,Despesa,Lazer,,Show,305,9046
+2023-06-20,2023,jun,Junho,20,Despesa,Transporte,,Seguro de carro,219,8827
+2023-06-21,2023,jun,Junho,21,Despesa,Vestuário,,Roupas,200,8627
+2023-06-23,2023,jun,Junho,23,Despesa,Saúde,,Exames médicos,918,7709
+2023-06-25,2023,jun,Junho,25,Despesa,Moradia,,Energia,415,7294
+2023-06-27,2023,jun,Junho,27,Despesa,Moradia,,Aluguel,2000,5294
+2023-06-27,2023,jun,Junho,27,Despesa,Moradia,,Condomínio,888,4406
+2023-07-01,2023,jul,Julho,1,Receita,Salário,Salário,Salário mensal,7261,11667
+2023-07-04,2023,jul,Julho,4,Despesa,Saúde,,Plano de saúde,753,10914
+2023-07-04,2023,jul,Julho,4,Despesa,Moradia,,Energia,226,10688
+2023-07-05,2023,jul,Julho,5,Despesa,Moradia,,Iptu,239,10449
+2023-07-06,2023,jul,Julho,6,Despesa,Subsistência,,Hortifruti,389,10060
+2023-07-08,2023,jul,Julho,8,Receita,Renda extra,Outras Receitas,Freelas e comissões,1971,12031
+2023-07-08,2023,jul,Julho,8,Despesa,Subsistência,,Mercado,1103,10928
+2023-07-10,2023,jul,Julho,10,Despesa,Saúde,,Exames médicos,335,10593
+2023-07-12,2023,jul,Julho,12,Despesa,Moradia,,Água,219,10374
+2023-07-13,2023,jul,Julho,13,Despesa,Transporte,,Gasolina,382,9992
+2023-07-14,2023,jul,Julho,14,Receita,Renda passiva,Outras Receitas,Resgate mensal,568,10560
+2023-07-16,2023,jul,Julho,16,Despesa,Transporte,,Seguro de carro,235,10325
+2023-07-21,2023,jul,Julho,21,Despesa,Moradia,,Gás,168,10157
+2023-07-22,2023,jul,Julho,22,Despesa,Moradia,,Condomínio,846,9311
+2023-07-23,2023,jul,Julho,23,Despesa,Moradia,,Aluguel,2000,7311
+2023-07-23,2023,jul,Julho,23,Despesa,Subsistência,,Açougue,476,6835
+2023-07-24,2023,jul,Julho,24,Receita,Renda passiva,Outras Receitas,Juros/dividendos,410,7245
+2023-07-25,2023,jul,Julho,25,Despesa,Saúde,,Exames médicos,279,6966
+2023-08-01,2023,ago,Agosto,1,Receita,Salário,Salário,Salário mensal,7081,14047
+2023-08-02,2023,ago,Agosto,2,Despesa,Moradia,,Internet,904,13143
+2023-08-02,2023,ago,Agosto,2,Despesa,Moradia,,Energia,288,12855
+2023-08-03,2023,ago,Agosto,3,Despesa,Moradia,,Aluguel,2000,10855
+2023-08-03,2023,ago,Agosto,3,Despesa,Transporte,,Pedágios,321,10534
+2023-08-04,2023,ago,Agosto,4,Despesa,Moradia,,Condomínio,936,9598
+2023-08-05,2023,ago,Agosto,5,Despesa,Saúde,,Plano de saúde,641,8957
+2023-08-06,2023,ago,Agosto,6,Despesa,Moradia,,Gás,148,8809
+2023-08-10,2023,ago,Agosto,10,Despesa,Subsistência,,Açougue,568,8241
+2023-08-10,2023,ago,Agosto,10,Receita,Renda extra,Outras Receitas,Freelas e comissões,1635,9876
+2023-08-10,2023,ago,Agosto,10,Despesa,Moradia,,Iptu,242,9634
+2023-08-14,2023,ago,Agosto,14,Despesa,Subsistência,,Padaria,281,9353
+2023-08-15,2023,ago,Agosto,15,Despesa,Subsistência,,Hortifruti,330,9023
+2023-08-16,2023,ago,Agosto,16,Despesa,Subsistência,,Mercado,1128,7895
+2023-08-17,2023,ago,Agosto,17,Receita,Renda passiva,Outras Receitas,Juros/dividendos,378,8273
+2023-08-19,2023,ago,Agosto,19,Despesa,Transporte,,Seguro de carro,200,8073
+2023-08-21,2023,ago,Agosto,21,Despesa,Vestuário,,Calçados,892,7181
+2023-08-24,2023,ago,Agosto,24,Despesa,Transporte,,Gasolina,577,6604
+2023-08-28,2023,ago,Agosto,28,Despesa,Moradia,,Água,160,6444
+2023-09-01,2023,set,Setembro,1,Receita,Salário,Salário,Salário mensal,7223,13667
+2023-09-02,2023,set,Setembro,2,Despesa,Transporte,,Gasolina,329,13338
+2023-09-04,2023,set,Setembro,4,Despesa,Moradia,,Iptu,262,13076
+2023-09-08,2023,set,Setembro,8,Receita,Renda passiva,Outras Receitas,Juros/dividendos,668,13744
+2023-09-09,2023,set,Setembro,9,Despesa,Moradia,,Água,155,13589
+2023-09-10,2023,set,Setembro,10,Despesa,Transporte,,Seguro de carro,206,13383
+2023-09-10,2023,set,Setembro,10,Despesa,Subsistência,,Mercado,1018,12365
+2023-09-10,2023,set,Setembro,10,Despesa,Lazer,,Show,449,11916
+2023-09-11,2023,set,Setembro,11,Despesa,Moradia,,Condomínio,987,10929
+2023-09-11,2023,set,Setembro,11,Despesa,Moradia,,Manutenção residencial,1098,9831
+2023-09-12,2023,set,Setembro,12,Despesa,Moradia,,Gás,128,9703
+2023-09-13,2023,set,Setembro,13,Despesa,Moradia,,Aluguel,2000,7703
+2023-09-15,2023,set,Setembro,15,Despesa,Saúde,,Exames médicos,805,6898
+2023-09-17,2023,set,Setembro,17,Receita,Renda extra,Outras Receitas,Freelas e comissões,1055,7953
+2023-09-18,2023,set,Setembro,18,Despesa,Subsistência,,Hortifruti,304,7649
+2023-09-23,2023,set,Setembro,23,Despesa,Moradia,,Energia,261,7388
+2023-09-25,2023,set,Setembro,25,Despesa,Moradia,,Manutenção residencial,315,7073
+2023-09-27,2023,set,Setembro,27,Despesa,Saúde,,Exames médicos,1124,5949
+2023-09-28,2023,set,Setembro,28,Despesa,Saúde,,Plano de saúde,705,5244
+2023-10-01,2023,out,Outubro,1,Receita,Salário,Salário,Salário mensal,6896,12140
+2023-10-02,2023,out,Outubro,2,Despesa,Moradia,,Gás,129,12011
+2023-10-08,2023,out,Outubro,8,Despesa,Moradia,,Iptu,248,11763
+2023-10-12,2023,out,Outubro,12,Despesa,Subsistência,,Hortifruti,314,11449
+2023-10-14,2023,out,Outubro,14,Despesa,Moradia,,Energia,329,11120
+2023-10-16,2023,out,Outubro,16,Despesa,Saúde,,Plano de saúde,725,10395
+2023-10-17,2023,out,Outubro,17,Despesa,Vestuário,,Roupas,561,9834
+2023-10-18,2023,out,Outubro,18,Despesa,Transporte,,Gasolina,442,9392
+2023-10-19,2023,out,Outubro,19,Receita,Renda passiva,Outras Receitas,Juros/dividendos,315,9707
+2023-10-20,2023,out,Outubro,20,Despesa,Subsistência,,Mercado,1159,8548
+2023-10-21,2023,out,Outubro,21,Despesa,Moradia,,Água,186,8362
+2023-10-23,2023,out,Outubro,23,Receita,Renda passiva,Outras Receitas,Resgate mensal,1076,9438
+2023-10-23,2023,out,Outubro,23,Despesa,Moradia,,Aluguel,2000,7438
+2023-10-24,2023,out,Outubro,24,Receita,Renda extra,Outras Receitas,Freelas e comissões,1205,8643
+2023-10-25,2023,out,Outubro,25,Despesa,Moradia,,Condomínio,1009,7634
+2023-10-27,2023,out,Outubro,27,Despesa,Transporte,,Seguro de carro,230,7404
+2023-11-01,2023,nov,Novembro,1,Receita,Salário,Salário,Salário mensal,7045,14449
+2023-11-03,2023,nov,Novembro,3,Despesa,Moradia,,Iptu,251,14198
+2023-11-05,2023,nov,Novembro,5,Despesa,Subsistência,,Mercado,1076,13122
+2023-11-07,2023,nov,Novembro,7,Despesa,Moradia,,Energia,378,12744
+2023-11-17,2023,nov,Novembro,17,Receita,Renda passiva,Outras Receitas,Juros/dividendos,454,13198
+2023-11-18,2023,nov,Novembro,18,Despesa,Saúde,,Plano de saúde,768,12430
+2023-11-21,2023,nov,Novembro,21,Despesa,Transporte,,Gasolina,392,12038
+2023-11-22,2023,nov,Novembro,22,Receita,Renda passiva,Outras Receitas,Resgate mensal,311,12349
+2023-11-24,2023,nov,Novembro,24,Despesa,Moradia,,Gás,141,12208
+2023-11-24,2023,nov,Novembro,24,Receita,Renda extra,Outras Receitas,Freelas e comissões,1386,13594
+2023-11-26,2023,nov,Novembro,26,Despesa,Moradia,,Condomínio,1004,12590
+2023-11-26,2023,nov,Novembro,26,Despesa,Moradia,,Aluguel,2000,10590
+2023-11-26,2023,nov,Novembro,26,Despesa,Transporte,,Seguro de carro,237,10353
+2023-11-26,2023,nov,Novembro,26,Despesa,Moradia,,Água,173,10180
+2023-11-27,2023,nov,Novembro,27,Despesa,Subsistência,,Hortifruti,314,9866
+2023-12-01,2023,dez,Dezembro,1,Receita,Salário,Salário,Salário mensal,6985,16851
+2023-12-04,2023,dez,Dezembro,4,Despesa,Moradia,,Energia,361,16490
+2023-12-04,2023,dez,Dezembro,4,Despesa,Transporte,,Gasolina,423,16067
+2023-12-04,2023,dez,Dezembro,4,Despesa,Subsistência,,Mercado,901,15166
+2023-12-06,2023,dez,Dezembro,6,Despesa,Saúde,,Plano de saúde,729,14437
+2023-12-09,2023,dez,Dezembro,9,Despesa,Moradia,,Água,160,14277
+2023-12-09,2023,dez,Dezembro,9,Despesa,Subsistência,,Hortifruti,301,13976
+2023-12-09,2023,dez,Dezembro,9,Despesa,Moradia,,Gás,127,13849
+2023-12-10,2023,dez,Dezembro,10,Receita,Renda extra,Outras Receitas,Freelas e comissões,1106,14955
+2023-12-12,2023,dez,Dezembro,12,Despesa,Transporte,,Seguro de carro,222,14733
+2023-12-12,2023,dez,Dezembro,12,Despesa,Moradia,,Iptu,260,14473
+2023-12-18,2023,dez,Dezembro,18,Despesa,Moradia,,Condomínio,896,13577
+2023-12-25,2023,dez,Dezembro,25,Despesa,Vestuário,,Calçados,1162,12415
+2023-12-26,2023,dez,Dezembro,26,Despesa,Moradia,,Aluguel,2000,10415
+2023-12-28,2023,dez,Dezembro,28,Receita,Renda passiva,Outras Receitas,Juros/dividendos,576,10991
+2023-12-28,2023,dez,Dezembro,28,Despesa,Vestuário,,Calçados,858,10133
+2024-01-01,2024,jan,Janeiro,1,Receita,Salário,Salário,Salário mensal,6864,16997
+2024-01-02,2024,jan,Janeiro,2,Despesa,Transporte,,Uber/táxi,1023,15974
+2024-01-06,2024,jan,Janeiro,6,Despesa,Moradia,,Energia,412,15562
+2024-01-08,2024,jan,Janeiro,8,Despesa,Transporte,,Seguro de carro,218,15344
+2024-01-10,2024,jan,Janeiro,10,Despesa,Transporte,,Manutenção do carro,923,14421
+2024-01-10,2024,jan,Janeiro,10,Despesa,Transporte,,Gasolina,412,14009
+2024-01-14,2024,jan,Janeiro,14,Despesa,Moradia,,Condomínio,961,13048
+2024-01-14,2024,jan,Janeiro,14,Despesa,Moradia,,Iptu,252,12796
+2024-01-14,2024,jan,Janeiro,14,Receita,Renda passiva,Outras Receitas,Juros/dividendos,422,13218
+2024-01-16,2024,jan,Janeiro,16,Despesa,Saúde,,Plano de saúde,655,12563
+2024-01-17,2024,jan,Janeiro,17,Receita,Renda extra,Outras Receitas,Freelas e comissões,659,13222
+2024-01-19,2024,jan,Janeiro,19,Despesa,Moradia,,Gás,114,13108
+2024-01-20,2024,jan,Janeiro,20,Despesa,Saúde,,Consulta particular,294,12814
+2024-01-21,2024,jan,Janeiro,21,Despesa,Lazer,,Restaurante,101,12713
+2024-01-22,2024,jan,Janeiro,22,Despesa,Subsistência,,Hortifruti,309,12404
+2024-01-23,2024,jan,Janeiro,23,Despesa,Subsistência,,Mercado,840,11564
+2024-01-26,2024,jan,Janeiro,26,Despesa,Vestuário,,Roupas,200,11364
+2024-01-26,2024,jan,Janeiro,26,Despesa,Vestuário,,Acessórios,142,11222
+2024-01-27,2024,jan,Janeiro,27,Despesa,Moradia,,Aluguel,2000,9222
+2024-01-28,2024,jan,Janeiro,28,Despesa,Moradia,,Água,177,9045
+2024-02-01,2024,fev,Fevereiro,1,Receita,Salário,Salário,Salário mensal,6854,15899
+2024-02-05,2024,fev,Fevereiro,5,Despesa,Moradia,,Condomínio,975,14924
+2024-02-05,2024,fev,Fevereiro,5,Despesa,Moradia,,Energia,335,14589
+2024-02-07,2024,fev,Fevereiro,7,Despesa,Moradia,,Água,222,14367
+2024-02-11,2024,fev,Fevereiro,11,Despesa,Moradia,,Gás,144,14223
+2024-02-13,2024,fev,Fevereiro,13,Receita,Renda extra,Outras Receitas,Freelas e comissões,943,15166
+2024-02-14,2024,fev,Fevereiro,14,Despesa,Moradia,,Iptu,247,14919
+2024-02-15,2024,fev,Fevereiro,15,Despesa,Vestuário,,Calçados,276,14643
+2024-02-15,2024,fev,Fevereiro,15,Despesa,Transporte,,Manutenção do carro,1151,13492
+2024-02-20,2024,fev,Fevereiro,20,Despesa,Subsistência,,Hortifruti,350,13142
+2024-02-21,2024,fev,Fevereiro,21,Receita,Renda passiva,Outras Receitas,Juros/dividendos,560,13702
+2024-02-22,2024,fev,Fevereiro,22,Despesa,Saúde,,Plano de saúde,664,13038
+2024-02-23,2024,fev,Fevereiro,23,Despesa,Transporte,,Seguro de carro,224,12814
+2024-02-24,2024,fev,Fevereiro,24,Despesa,Subsistência,,Mercado,934,11880
+2024-02-24,2024,fev,Fevereiro,24,Despesa,Moradia,,Aluguel,2000,9880
+2024-02-24,2024,fev,Fevereiro,24,Despesa,Transporte,,Gasolina,536,9344
+2024-02-28,2024,fev,Fevereiro,28,Despesa,Vestuário,,Roupas,920,8424
+2024-03-01,2024,mar,Março,1,Receita,Salário,Salário,Salário mensal,6961,15385
+2024-03-02,2024,mar,Março,2,Despesa,Transporte,,Manutenção do carro,1198,14187
+2024-03-02,2024,mar,Março,2,Despesa,Transporte,,Gasolina,448,13739
+2024-03-04,2024,mar,Março,4,Despesa,Moradia,,Iptu,244,13495
+2024-03-09,2024,mar,Março,9,Despesa,Moradia,,Gás,159,13336
+2024-03-11,2024,mar,Março,11,Despesa,Saúde,,Exames médicos,250,13086
+2024-03-12,2024,mar,Março,12,Despesa,Transporte,,Seguro de carro,206,12880
+2024-03-15,2024,mar,Março,15,Despesa,Moradia,,Água,209,12671
+2024-03-16,2024,mar,Março,16,Despesa,Subsistência,,Mercado,959,11712
+2024-03-16,2024,mar,Março,16,Despesa,Subsistência,,Hortifruti,331,11381
+2024-03-17,2024,mar,Março,17,Despesa,Vestuário,,Acessórios,892,10489
+2024-03-17,2024,mar,Março,17,Despesa,Moradia,,Manutenção residencial,815,9674
+2024-03-19,2024,mar,Março,19,Despesa,Moradia,,Aluguel,2000,7674
+2024-03-20,2024,mar,Março,20,Despesa,Moradia,,Energia,276,7398
+2024-03-21,2024,mar,Março,21,Despesa,Transporte,,Manutenção do carro,632,6766
+2024-03-22,2024,mar,Março,22,Receita,Renda passiva,Outras Receitas,Juros/dividendos,388,7154
+2024-03-23,2024,mar,Março,23,Despesa,Saúde,,Plano de saúde,683,6471
+2024-03-25,2024,mar,Março,25,Receita,Renda extra,Outras Receitas,Freelas e comissões,1668,8139
+2024-03-26,2024,mar,Março,26,Despesa,Moradia,,Condomínio,896,7243
+2024-03-27,2024,mar,Março,27,Despesa,Saúde,,Consulta particular,977,6266
+2024-04-01,2024,abr,Abril,1,Receita,Salário,Salário,Salário mensal,6906,13172
+2024-04-05,2024,abr,Abril,5,Despesa,Moradia,,Água,200,12972
+2024-04-08,2024,abr,Abril,8,Despesa,Subsistência,,Mercado,1231,11741
+2024-04-10,2024,abr,Abril,10,Despesa,Subsistência,,Hortifruti,356,11385
+2024-04-10,2024,abr,Abril,10,Despesa,Moradia,,Aluguel,2000,9385
+2024-04-11,2024,abr,Abril,11,Despesa,Transporte,,Gasolina,601,8784
+2024-04-11,2024,abr,Abril,11,Despesa,Moradia,,Condomínio,833,7951
+2024-04-12,2024,abr,Abril,12,Despesa,Moradia,,Energia,247,7704
+2024-04-12,2024,abr,Abril,12,Receita,Renda passiva,Outras Receitas,Juros/dividendos,430,8134
+2024-04-17,2024,abr,Abril,17,Despesa,Subsistência,,Açougue,1021,7113
+2024-04-19,2024,abr,Abril,19,Despesa,Moradia,,Gás,165,6948
+2024-04-24,2024,abr,Abril,24,Despesa,Vestuário,,Acessórios,658,6290
+2024-04-24,2024,abr,Abril,24,Despesa,Transporte,,Manutenção do carro,88,6202
+2024-04-24,2024,abr,Abril,24,Despesa,Moradia,,Iptu,242,5960
+2024-04-25,2024,abr,Abril,25,Receita,Renda extra,Outras Receitas,Freelas e comissões,1727,7687
+2024-04-26,2024,abr,Abril,26,Despesa,Saúde,,Plano de saúde,703,6984
+2024-04-28,2024,abr,Abril,28,Despesa,Transporte,,Seguro de carro,207,6777
+2024-05-01,2024,mai,Maio,1,Receita,Salário,Salário,Salário mensal,6964,13741
+2024-05-04,2024,mai,Maio,4,Despesa,Moradia,,Água,187,13554
+2024-05-04,2024,mai,Maio,4,Despesa,Moradia,,Condomínio,873,12681
+2024-05-06,2024,mai,Maio,6,Despesa,Moradia,,Gás,157,12524
+2024-05-07,2024,mai,Maio,7,Despesa,Saúde,,Consulta particular,226,12298
+2024-05-07,2024,mai,Maio,7,Receita,Renda extra,Outras Receitas,Freelas e comissões,705,13003
+2024-05-09,2024,mai,Maio,9,Despesa,Subsistência,,Mercado,890,12113
+2024-05-09,2024,mai,Maio,9,Despesa,Transporte,,Gasolina,537,11576
+2024-05-10,2024,mai,Maio,10,Receita,Renda passiva,Outras Receitas,Juros/dividendos,691,12267
+2024-05-11,2024,mai,Maio,11,Despesa,Moradia,,Iptu,240,12027
+2024-05-14,2024,mai,Maio,14,Despesa,Transporte,,Seguro de carro,218,11809
+2024-05-15,2024,mai,Maio,15,Despesa,Moradia,,Internet,65,11744
+2024-05-21,2024,mai,Maio,21,Despesa,Saúde,,Plano de saúde,741,11003
+2024-05-23,2024,mai,Maio,23,Despesa,Moradia,,Energia,234,10769
+2024-05-26,2024,mai,Maio,26,Despesa,Subsistência,,Hortifruti,307,10462
+2024-05-26,2024,mai,Maio,26,Despesa,Lazer,,Streaming,263,10199
+2024-05-28,2024,mai,Maio,28,Despesa,Moradia,,Aluguel,2000,8199
+2024-06-01,2024,jun,Junho,1,Receita,Salário,Salário,Salário mensal,7056,15255
+2024-06-03,2024,jun,Junho,3,Despesa,Transporte,,Gasolina,345,14910
+2024-06-04,2024,jun,Junho,4,Despesa,Saúde,,Consulta particular,956,13954
+2024-06-06,2024,jun,Junho,6,Despesa,Subsistência,,Hortifruti,385,13569
+2024-06-08,2024,jun,Junho,8,Despesa,Moradia,,Iptu,248,13321
+2024-06-09,2024,jun,Junho,9,Despesa,Moradia,,Água,218,13103
+2024-06-09,2024,jun,Junho,9,Receita,Renda passiva,Outras Receitas,Juros/dividendos,397,13500
+2024-06-11,2024,jun,Junho,11,Despesa,Transporte,,Seguro de carro,224,13276
+2024-06-11,2024,jun,Junho,11,Receita,Renda extra,Outras Receitas,Freelas e comissões,666,13942
+2024-06-16,2024,jun,Junho,16,Despesa,Moradia,,Condomínio,784,13158
+2024-06-19,2024,jun,Junho,19,Despesa,Saúde,,Consulta particular,1084,12074
+2024-06-19,2024,jun,Junho,19,Despesa,Subsistência,,Mercado,949,11125
+2024-06-20,2024,jun,Junho,20,Despesa,Moradia,,Gás,149,10976
+2024-06-24,2024,jun,Junho,24,Despesa,Moradia,,Aluguel,2000,8976
+2024-06-27,2024,jun,Junho,27,Despesa,Moradia,,Energia,376,8600
+2024-06-28,2024,jun,Junho,28,Despesa,Saúde,,Plano de saúde,650,7950
+2024-07-01,2024,jul,Julho,1,Receita,Salário,Salário,Salário mensal,7141,15091
+2024-07-02,2024,jul,Julho,2,Receita,Renda passiva,Outras Receitas,Juros/dividendos,296,15387
+2024-07-02,2024,jul,Julho,2,Despesa,Moradia,,Condomínio,1035,14352
+2024-07-04,2024,jul,Julho,4,Despesa,Transporte,,Gasolina,441,13911
+2024-07-10,2024,jul,Julho,10,Despesa,Subsistência,,Mercado,925,12986
+2024-07-15,2024,jul,Julho,15,Despesa,Transporte,,Seguro de carro,213,12773
+2024-07-16,2024,jul,Julho,16,Despesa,Vestuário,,Acessórios,135,12638
+2024-07-18,2024,jul,Julho,18,Despesa,Moradia,,Iptu,254,12384
+2024-07-20,2024,jul,Julho,20,Despesa,Moradia,,Energia,232,12152
+2024-07-20,2024,jul,Julho,20,Despesa,Subsistência,,Hortifruti,310,11842
+2024-07-20,2024,jul,Julho,20,Despesa,Moradia,,Aluguel,2000,9842
+2024-07-21,2024,jul,Julho,21,Receita,Renda extra,Outras Receitas,Freelas e comissões,1112,10954
+2024-07-23,2024,jul,Julho,23,Despesa,Moradia,,Água,209,10745
+2024-07-23,2024,jul,Julho,23,Receita,Renda passiva,Outras Receitas,Resgate mensal,1478,12223
+2024-07-26,2024,jul,Julho,26,Despesa,Moradia,,Gás,122,12101
+2024-07-26,2024,jul,Julho,26,Despesa,Lazer,,Viagem,297,11804
+2024-07-28,2024,jul,Julho,28,Despesa,Saúde,,Plano de saúde,699,11105
+2024-07-28,2024,jul,Julho,28,Despesa,Vestuário,,Calçados,880,10225
+2024-07-28,2024,jul,Julho,28,Despesa,Lazer,,Show,1113,9112
+2024-08-01,2024,ago,Agosto,1,Receita,Salário,Salário,Salário mensal,6948,16060
+2024-08-06,2024,ago,Agosto,6,Despesa,Moradia,,Energia,402,15658
+2024-08-08,2024,ago,Agosto,8,Receita,Renda extra,Outras Receitas,Freelas e comissões,1661,17319
+2024-08-08,2024,ago,Agosto,8,Despesa,Moradia,,Água,159,17160
+2024-08-09,2024,ago,Agosto,9,Despesa,Transporte,,Seguro de carro,242,16918
+2024-08-09,2024,ago,Agosto,9,Despesa,Subsistência,,Hortifruti,354,16564
+2024-08-11,2024,ago,Agosto,11,Despesa,Saúde,,Plano de saúde,707,15857
+2024-08-13,2024,ago,Agosto,13,Receita,Renda passiva,Outras Receitas,Juros/dividendos,568,16425
+2024-08-16,2024,ago,Agosto,16,Despesa,Moradia,,Condomínio,970,15455
+2024-08-16,2024,ago,Agosto,16,Despesa,Moradia,,Gás,161,15294
+2024-08-17,2024,ago,Agosto,17,Despesa,Moradia,,Iptu,241,15053
+2024-08-18,2024,ago,Agosto,18,Despesa,Vestuário,,Calçados,657,14396
+2024-08-19,2024,ago,Agosto,19,Despesa,Transporte,,Gasolina,421,13975
+2024-08-22,2024,ago,Agosto,22,Despesa,Subsistência,,Mercado,1160,12815
+2024-08-22,2024,ago,Agosto,22,Despesa,Moradia,,Aluguel,2000,10815
+2024-09-01,2024,set,Setembro,1,Receita,Salário,Salário,Salário mensal,6974,17789
+2024-09-02,2024,set,Setembro,2,Despesa,Moradia,,Iptu,245,17544
+2024-09-03,2024,set,Setembro,3,Despesa,Lazer,,Restaurante,1074,16470
+2024-09-04,2024,set,Setembro,4,Despesa,Moradia,,Condomínio,840,15630
+2024-09-05,2024,set,Setembro,5,Despesa,Saúde,,Exames médicos,961,14669
+2024-09-06,2024,set,Setembro,6,Despesa,Moradia,,Aluguel,2000,12669
+2024-09-06,2024,set,Setembro,6,Receita,Renda extra,Outras Receitas,Freelas e comissões,1385,14054
+2024-09-08,2024,set,Setembro,8,Receita,Renda passiva,Outras Receitas,Juros/dividendos,556,14610
+2024-09-11,2024,set,Setembro,11,Despesa,Subsistência,,Mercado,1286,13324
+2024-09-12,2024,set,Setembro,12,Despesa,Moradia,,Energia,403,12921
+2024-09-13,2024,set,Setembro,13,Despesa,Transporte,,Seguro de carro,213,12708
+2024-09-16,2024,set,Setembro,16,Despesa,Transporte,,Gasolina,462,12246
+2024-09-17,2024,set,Setembro,17,Despesa,Saúde,,Plano de saúde,751,11495
+2024-09-18,2024,set,Setembro,18,Despesa,Moradia,,Gás,127,11368
+2024-09-20,2024,set,Setembro,20,Despesa,Subsistência,,Hortifruti,400,10968
+2024-09-23,2024,set,Setembro,23,Despesa,Lazer,,Show,850,10118
+2024-09-25,2024,set,Setembro,25,Despesa,Saúde,,Consulta particular,91,10027
+2024-09-27,2024,set,Setembro,27,Despesa,Moradia,,Internet,1021,9006
+2024-09-27,2024,set,Setembro,27,Despesa,Moradia,,Água,212,8794
+2024-10-01,2024,out,Outubro,1,Receita,Salário,Salário,Salário mensal,6903,15697
+2024-10-04,2024,out,Outubro,4,Despesa,Moradia,,Iptu,243,15454
+2024-10-05,2024,out,Outubro,5,Despesa,Transporte,,Seguro de carro,218,15236
+2024-10-07,2024,out,Outubro,7,Despesa,Saúde,,Exames médicos,408,14828
+2024-10-09,2024,out,Outubro,9,Despesa,Subsistência,,Hortifruti,359,14469
+2024-10-12,2024,out,Outubro,12,Despesa,Moradia,,Água,191,14278
+2024-10-13,2024,out,Outubro,13,Despesa,Vestuário,,Calçados,794,13484
+2024-10-15,2024,out,Outubro,15,Despesa,Saúde,,Plano de saúde,767,12717
+2024-10-19,2024,out,Outubro,19,Despesa,Moradia,,Condomínio,868,11849
+2024-10-19,2024,out,Outubro,19,Despesa,Moradia,,Gás,114,11735
+2024-10-21,2024,out,Outubro,21,Despesa,Saúde,,Exames médicos,843,10892
+2024-10-22,2024,out,Outubro,22,Receita,Renda passiva,Outras Receitas,Juros/dividendos,291,11183
+2024-10-23,2024,out,Outubro,23,Despesa,Subsistência,,Mercado,1332,9851
+2024-10-23,2024,out,Outubro,23,Despesa,Moradia,,Aluguel,2000,7851
+2024-10-24,2024,out,Outubro,24,Receita,Renda extra,Outras Receitas,Freelas e comissões,1414,9265
+2024-10-26,2024,out,Outubro,26,Despesa,Moradia,,Energia,318,8947
+2024-10-26,2024,out,Outubro,26,Despesa,Transporte,,Gasolina,492,8455
+2024-11-01,2024,nov,Novembro,1,Receita,Salário,Salário,Salário mensal,7050,15505
+2024-11-02,2024,nov,Novembro,2,Despesa,Moradia,,Condomínio,1008,14497
+2024-11-04,2024,nov,Novembro,4,Despesa,Moradia,,Gás,137,14360
+2024-11-08,2024,nov,Novembro,8,Despesa,Transporte,,Gasolina,607,13753
+2024-11-09,2024,nov,Novembro,9,Receita,Renda extra,Outras Receitas,Freelas e comissões,1544,15297
+2024-11-11,2024,nov,Novembro,11,Despesa,Subsistência,,Mercado,1176,14121
+2024-11-13,2024,nov,Novembro,13,Despesa,Moradia,,Iptu,262,13859
+2024-11-15,2024,nov,Novembro,15,Despesa,Subsistência,,Hortifruti,350,13509
+2024-11-16,2024,nov,Novembro,16,Despesa,Saúde,,Plano de saúde,748,12761
+2024-11-16,2024,nov,Novembro,16,Despesa,Moradia,,Água,216,12545
+2024-11-17,2024,nov,Novembro,17,Despesa,Transporte,,Seguro de carro,203,12342
+2024-11-22,2024,nov,Novembro,22,Despesa,Saúde,,Consulta particular,508,11834
+2024-11-22,2024,nov,Novembro,22,Despesa,Moradia,,Internet,258,11576
+2024-11-22,2024,nov,Novembro,22,Receita,Renda passiva,Outras Receitas,Juros/dividendos,380,11956
+2024-11-23,2024,nov,Novembro,23,Despesa,Moradia,,Aluguel,2000,9956
+2024-11-23,2024,nov,Novembro,23,Despesa,Moradia,,Energia,329,9627
+2024-11-24,2024,nov,Novembro,24,Despesa,Transporte,,Estacionamento,665,8962
+2024-11-27,2024,nov,Novembro,27,Despesa,Moradia,,Internet,692,8270
+2024-11-28,2024,nov,Novembro,28,Despesa,Transporte,,Manutenção do carro,104,8166
+2024-11-28,2024,nov,Novembro,28,Despesa,Vestuário,,Acessórios,1077,7089
+2024-12-01,2024,dez,Dezembro,1,Receita,Salário,Salário,Salário mensal,7048,14137
+2024-12-04,2024,dez,Dezembro,4,Receita,Renda passiva,Outras Receitas,Juros/dividendos,401,14538
+2024-12-04,2024,dez,Dezembro,4,Despesa,Transporte,,Estacionamento,809,13729
+2024-12-06,2024,dez,Dezembro,6,Despesa,Transporte,,Seguro de carro,231,13498
+2024-12-07,2024,dez,Dezembro,7,Despesa,Moradia,,Condomínio,819,12679
+2024-12-10,2024,dez,Dezembro,10,Despesa,Transporte,,Pedágios,88,12591
+2024-12-10,2024,dez,Dezembro,10,Despesa,Moradia,,Gás,159,12432
+2024-12-10,2024,dez,Dezembro,10,Despesa,Moradia,,Iptu,260,12172
+2024-12-11,2024,dez,Dezembro,11,Despesa,Subsistência,,Hortifruti,359,11813
+2024-12-12,2024,dez,Dezembro,12,Despesa,Saúde,,Plano de saúde,743,11070
+2024-12-13,2024,dez,Dezembro,13,Despesa,Moradia,,Energia,326,10744
+2024-12-15,2024,dez,Dezembro,15,Despesa,Moradia,,Aluguel,2000,8744
+2024-12-16,2024,dez,Dezembro,16,Despesa,Transporte,,Gasolina,596,8148
+2024-12-17,2024,dez,Dezembro,17,Despesa,Subsistência,,Mercado,1357,6791
+2024-12-25,2024,dez,Dezembro,25,Receita,Renda extra,Outras Receitas,Freelas e comissões,869,7660
+2024-12-27,2024,dez,Dezembro,27,Despesa,Moradia,,Água,184,7476
+2025-01-01,2025,jan,Janeiro,1,Receita,Salário,Salário,Salário mensal,7264,14740
+2025-01-03,2025,jan,Janeiro,3,Despesa,Moradia,,Iptu,261,14479
+2025-01-05,2025,jan,Janeiro,5,Despesa,Subsistência,,Hortifruti,256,14223
+2025-01-05,2025,jan,Janeiro,5,Receita,Renda extra,Outras Receitas,Freelas e comissões,1982,16205
+2025-01-09,2025,jan,Janeiro,9,Despesa,Moradia,,Condomínio,940,15265
+2025-01-09,2025,jan,Janeiro,9,Receita,Renda passiva,Outras Receitas,Juros/dividendos,491,15756
+2025-01-11,2025,jan,Janeiro,11,Despesa,Subsistência,,Mercado,1373,14383
+2025-01-15,2025,jan,Janeiro,15,Despesa,Moradia,,Gás,119,14264
+2025-01-16,2025,jan,Janeiro,16,Despesa,Transporte,,Gasolina,409,13855
+2025-01-19,2025,jan,Janeiro,19,Despesa,Saúde,,Plano de saúde,649,13206
+2025-01-19,2025,jan,Janeiro,19,Receita,Renda passiva,Outras Receitas,Resgate mensal,971,14177
+2025-01-21,2025,jan,Janeiro,21,Despesa,Moradia,,Aluguel,2000,12177
+2025-01-22,2025,jan,Janeiro,22,Despesa,Moradia,,Água,209,11968
+2025-01-24,2025,jan,Janeiro,24,Despesa,Moradia,,Energia,282,11686
+2025-01-25,2025,jan,Janeiro,25,Despesa,Transporte,,Seguro de carro,229,11457
+2025-02-01,2025,fev,Fevereiro,1,Receita,Salário,Salário,Salário mensal,7263,18720
+2025-02-02,2025,fev,Fevereiro,2,Despesa,Transporte,,Gasolina,308,18412
+2025-02-05,2025,fev,Fevereiro,5,Despesa,Moradia,,Manutenção residencial,417,17995
+2025-02-05,2025,fev,Fevereiro,5,Despesa,Moradia,,Condomínio,1030,16965
+2025-02-05,2025,fev,Fevereiro,5,Despesa,Moradia,,Iptu,261,16704
+2025-02-08,2025,fev,Fevereiro,8,Despesa,Transporte,,Uber/táxi,1195,15509
+2025-02-10,2025,fev,Fevereiro,10,Receita,Renda extra,Outras Receitas,Freelas e comissões,667,16176
+2025-02-10,2025,fev,Fevereiro,10,Despesa,Lazer,,Streaming,65,16111
+2025-02-12,2025,fev,Fevereiro,12,Despesa,Transporte,,Seguro de carro,209,15902
+2025-02-13,2025,fev,Fevereiro,13,Despesa,Moradia,,Água,184,15718
+2025-02-13,2025,fev,Fevereiro,13,Despesa,Moradia,,Aluguel,2000,13718
+2025-02-14,2025,fev,Fevereiro,14,Despesa,Moradia,,Gás,127,13591
+2025-02-16,2025,fev,Fevereiro,16,Receita,Renda passiva,Outras Receitas,Resgate mensal,783,14374
+2025-02-22,2025,fev,Fevereiro,22,Despesa,Moradia,,Energia,293,14081
+2025-02-22,2025,fev,Fevereiro,22,Despesa,Saúde,,Plano de saúde,714,13367
+2025-02-23,2025,fev,Fevereiro,23,Despesa,Subsistência,,Hortifruti,274,13093
+2025-02-24,2025,fev,Fevereiro,24,Receita,Renda passiva,Outras Receitas,Juros/dividendos,439,13532
+2025-02-28,2025,fev,Fevereiro,28,Despesa,Subsistência,,Mercado,1075,12457
+2025-03-01,2025,mar,Março,1,Receita,Salário,Salário,Salário mensal,6715,19172
+2025-03-02,2025,mar,Março,2,Receita,Renda extra,Outras Receitas,Freelas e comissões,1333,20505
+2025-03-03,2025,mar,Março,3,Despesa,Saúde,,Plano de saúde,732,19773
+2025-03-04,2025,mar,Março,4,Despesa,Vestuário,,Calçados,363,19410
+2025-03-05,2025,mar,Março,5,Despesa,Subsistência,,Mercado,1074,18336
+2025-03-05,2025,mar,Março,5,Despesa,Moradia,,Energia,367,17969
+2025-03-07,2025,mar,Março,7,Despesa,Moradia,,Aluguel,2000,15969
+2025-03-09,2025,mar,Março,9,Despesa,Subsistência,,Hortifruti,391,15578
+2025-03-09,2025,mar,Março,9,Despesa,Subsistência,,Açougue,984,14594
+2025-03-10,2025,mar,Março,10,Despesa,Moradia,,Condomínio,779,13815
+2025-03-11,2025,mar,Março,11,Despesa,Lazer,,Show,1146,12669
+2025-03-12,2025,mar,Março,12,Receita,Renda passiva,Outras Receitas,Resgate mensal,332,13001
+2025-03-13,2025,mar,Março,13,Despesa,Moradia,,Iptu,250,12751
+2025-03-16,2025,mar,Março,16,Despesa,Transporte,,Seguro de carro,226,12525
+2025-03-17,2025,mar,Março,17,Despesa,Moradia,,Gás,137,12388
+2025-03-21,2025,mar,Março,21,Despesa,Lazer,,Show,1095,11293
+2025-03-23,2025,mar,Março,23,Despesa,Transporte,,Gasolina,457,10836
+2025-03-23,2025,mar,Março,23,Despesa,Transporte,,Pedágios,933,9903
+2025-03-24,2025,mar,Março,24,Despesa,Transporte,,Uber/táxi,1064,8839
+2025-03-25,2025,mar,Março,25,Despesa,Moradia,,Água,173,8666
+2025-03-27,2025,mar,Março,27,Receita,Renda passiva,Outras Receitas,Juros/dividendos,653,9319
+2025-04-01,2025,abr,Abril,1,Receita,Salário,Salário,Salário mensal,6948,16267
+2025-04-06,2025,abr,Abril,6,Despesa,Moradia,,Energia,356,15911
+2025-04-06,2025,abr,Abril,6,Despesa,Saúde,,Plano de saúde,708,15203
+2025-04-10,2025,abr,Abril,10,Despesa,Moradia,,Água,169,15034
+2025-04-11,2025,abr,Abril,11,Despesa,Transporte,,Pedágios,165,14869
+2025-04-12,2025,abr,Abril,12,Despesa,Moradia,,Aluguel,2000,12869
+2025-04-13,2025,abr,Abril,13,Despesa,Transporte,,Estacionamento,699,12170
+2025-04-14,2025,abr,Abril,14,Receita,Renda passiva,Outras Receitas,Juros/dividendos,462,12632
+2025-04-15,2025,abr,Abril,15,Despesa,Moradia,,Condomínio,849,11783
+2025-04-15,2025,abr,Abril,15,Despesa,Subsistência,,Mercado,878,10905
+2025-04-17,2025,abr,Abril,17,Despesa,Moradia,,Gás,116,10789
+2025-04-19,2025,abr,Abril,19,Despesa,Transporte,,Seguro de carro,213,10576
+2025-04-19,2025,abr,Abril,19,Despesa,Lazer,,Restaurante,938,9638
+2025-04-20,2025,abr,Abril,20,Despesa,Transporte,,Gasolina,594,9044
+2025-04-20,2025,abr,Abril,20,Despesa,Lazer,,Cinema,630,8414
+2025-04-25,2025,abr,Abril,25,Despesa,Subsistência,,Hortifruti,300,8114
+2025-04-28,2025,abr,Abril,28,Despesa,Moradia,,Iptu,240,7874
+2025-04-28,2025,abr,Abril,28,Receita,Renda extra,Outras Receitas,Freelas e comissões,1528,9402
+2025-05-01,2025,mai,Maio,1,Receita,Salário,Salário,Salário mensal,7086,16488
+2025-05-02,2025,mai,Maio,2,Receita,Renda extra,Outras Receitas,Freelas e comissões,1847,18335
+2025-05-02,2025,mai,Maio,2,Despesa,Moradia,,Aluguel,2000,16335
+2025-05-03,2025,mai,Maio,3,Despesa,Transporte,,Estacionamento,233,16102
+2025-05-04,2025,mai,Maio,4,Despesa,Saúde,,Plano de saúde,734,15368
+2025-05-04,2025,mai,Maio,4,Despesa,Subsistência,,Mercado,903,14465
+2025-05-07,2025,mai,Maio,7,Despesa,Moradia,,Gás,161,14304
+2025-05-07,2025,mai,Maio,7,Despesa,Moradia,,Condomínio,839,13465
+2025-05-08,2025,mai,Maio,8,Despesa,Transporte,,Gasolina,411,13054
+2025-05-12,2025,mai,Maio,12,Despesa,Moradia,,Energia,291,12763
+2025-05-15,2025,mai,Maio,15,Despesa,Lazer,,Show,965,11798
+2025-05-16,2025,mai,Maio,16,Despesa,Transporte,,Seguro de carro,213,11585
+2025-05-18,2025,mai,Maio,18,Despesa,Moradia,,Manutenção residencial,1056,10529
+2025-05-20,2025,mai,Maio,20,Despesa,Moradia,,Iptu,254,10275
+2025-05-22,2025,mai,Maio,22,Despesa,Subsistência,,Hortifruti,395,9880
+2025-05-23,2025,mai,Maio,23,Receita,Renda passiva,Outras Receitas,Juros/dividendos,674,10554
+2025-05-26,2025,mai,Maio,26,Despesa,Moradia,,Água,163,10391
+2025-05-26,2025,mai,Maio,26,Despesa,Transporte,,Passagem de ônibus,382,10009
+2025-05-26,2025,mai,Maio,26,Despesa,Lazer,,Viagem,501,9508
+2025-06-01,2025,jun,Junho,1,Receita,Salário,Salário,Salário mensal,6727,16235
+2025-06-03,2025,jun,Junho,3,Receita,Renda passiva,Outras Receitas,Juros/dividendos,253,16488
+2025-06-03,2025,jun,Junho,3,Despesa,Transporte,,Gasolina,430,16058
+2025-06-05,2025,jun,Junho,5,Despesa,Moradia,,Água,136,15922
+2025-06-06,2025,jun,Junho,6,Despesa,Moradia,,Gás,133,15789
+2025-06-08,2025,jun,Junho,8,Receita,Renda passiva,Outras Receitas,Resgate mensal,581,16370
+2025-06-10,2025,jun,Junho,10,Despesa,Moradia,,Condomínio,843,15527
+2025-06-14,2025,jun,Junho,14,Despesa,Saúde,,Plano de saúde,751,14776
+2025-06-14,2025,jun,Junho,14,Receita,Renda extra,Outras Receitas,Freelas e comissões,1827,16603
+2025-06-16,2025,jun,Junho,16,Despesa,Transporte,,Seguro de carro,239,16364
+2025-06-19,2025,jun,Junho,19,Despesa,Subsistência,,Mercado,1283,15081
+2025-06-24,2025,jun,Junho,24,Despesa,Moradia,,Iptu,243,14838
+2025-06-25,2025,jun,Junho,25,Despesa,Moradia,,Energia,307,14531
+2025-06-26,2025,jun,Junho,26,Despesa,Moradia,,Aluguel,2000,12531
+2025-06-27,2025,jun,Junho,27,Despesa,Subsistência,,Hortifruti,297,12234
+2025-06-27,2025,jun,Junho,27,Despesa,Moradia,,Manutenção residencial,411,11823
+2025-07-01,2025,jul,Julho,1,Receita,Salário,Salário,Salário mensal,6976,18799
+2025-07-04,2025,jul,Julho,4,Receita,Renda passiva,Outras Receitas,Juros/dividendos,473,19272
+2025-07-06,2025,jul,Julho,6,Despesa,Saúde,,Consulta particular,707,18565
+2025-07-07,2025,jul,Julho,7,Despesa,Transporte,,Manutenção do carro,464,18101
+2025-07-07,2025,jul,Julho,7,Despesa,Moradia,,Iptu,239,17862
+2025-07-09,2025,jul,Julho,9,Despesa,Moradia,,Gás,131,17731
+2025-07-09,2025,jul,Julho,9,Despesa,Moradia,,Aluguel,2000,15731
+2025-07-11,2025,jul,Julho,11,Despesa,Moradia,,Energia,367,15364
+2025-07-15,2025,jul,Julho,15,Despesa,Moradia,,Condomínio,924,14440
+2025-07-18,2025,jul,Julho,18,Despesa,Moradia,,Água,142,14298
+2025-07-18,2025,jul,Julho,18,Despesa,Subsistência,,Hortifruti,271,14027
+2025-07-22,2025,jul,Julho,22,Despesa,Subsistência,,Mercado,888,13139
+2025-07-22,2025,jul,Julho,22,Despesa,Transporte,,Seguro de carro,234,12905
+2025-07-23,2025,jul,Julho,23,Despesa,Saúde,,Consulta particular,979,11926
+2025-07-24,2025,jul,Julho,24,Receita,Renda extra,Outras Receitas,Freelas e comissões,1341,13267
+2025-07-25,2025,jul,Julho,25,Despesa,Transporte,,Gasolina,594,12673
+2025-07-26,2025,jul,Julho,26,Despesa,Saúde,,Plano de saúde,679,11994
+2025-08-01,2025,ago,Agosto,1,Receita,Salário,Salário,Salário mensal,7079,19073
+2025-08-03,2025,ago,Agosto,3,Despesa,Vestuário,,Acessórios,413,18660
+2025-08-03,2025,ago,Agosto,3,Despesa,Moradia,,Água,140,18520
+2025-08-03,2025,ago,Agosto,3,Despesa,Transporte,,Estacionamento,368,18152
+2025-08-03,2025,ago,Agosto,3,Despesa,Transporte,,Gasolina,434,17718
+2025-08-04,2025,ago,Agosto,4,Despesa,Moradia,,Iptu,253,17465
+2025-08-04,2025,ago,Agosto,4,Despesa,Moradia,,Aluguel,2000,15465
+2025-08-11,2025,ago,Agosto,11,Despesa,Moradia,,Condomínio,890,14575
+2025-08-11,2025,ago,Agosto,11,Despesa,Subsistência,,Padaria,851,13724
+2025-08-12,2025,ago,Agosto,12,Despesa,Subsistência,,Açougue,367,13357
+2025-08-13,2025,ago,Agosto,13,Despesa,Lazer,,Streaming,385,12972
+2025-08-18,2025,ago,Agosto,18,Despesa,Lazer,,Show,1133,11839
+2025-08-18,2025,ago,Agosto,18,Despesa,Subsistência,,Mercado,1036,10803
+2025-08-20,2025,ago,Agosto,20,Despesa,Subsistência,,Hortifruti,329,10474
+2025-08-20,2025,ago,Agosto,20,Receita,Renda passiva,Outras Receitas,Juros/dividendos,278,10752
+2025-08-22,2025,ago,Agosto,22,Despesa,Moradia,,Gás,160,10592
+2025-08-26,2025,ago,Agosto,26,Despesa,Saúde,,Consulta particular,897,9695
+2025-08-27,2025,ago,Agosto,27,Receita,Renda extra,Outras Receitas,Freelas e comissões,1162,10857
+2025-08-27,2025,ago,Agosto,27,Despesa,Saúde,,Consulta particular,167,10690
+2025-08-27,2025,ago,Agosto,27,Despesa,Saúde,,Plano de saúde,733,9957
+2025-08-27,2025,ago,Agosto,27,Despesa,Transporte,,Pedágios,271,9686
+2025-08-27,2025,ago,Agosto,27,Despesa,Transporte,,Seguro de carro,223,9463
+2025-08-28,2025,ago,Agosto,28,Despesa,Moradia,,Energia,279,9184
+2025-09-01,2025,set,Setembro,1,Receita,Salário,Salário,Salário mensal,6749,15933
+2025-09-04,2025,set,Setembro,4,Despesa,Moradia,,Energia,283,15650
+2025-09-08,2025,set,Setembro,8,Despesa,Transporte,,Manutenção do carro,1055,14595
+2025-09-12,2025,set,Setembro,12,Despesa,Moradia,,Iptu,258,14337
+2025-09-13,2025,set,Setembro,13,Receita,Renda passiva,Outras Receitas,Juros/dividendos,408,14745
+2025-09-13,2025,set,Setembro,13,Despesa,Transporte,,Seguro de carro,199,14546
+2025-09-14,2025,set,Setembro,14,Despesa,Moradia,,Gás,148,14398
+2025-09-18,2025,set,Setembro,18,Despesa,Saúde,,Plano de saúde,643,13755
+2025-09-21,2025,set,Setembro,21,Despesa,Moradia,,Água,199,13556
+2025-09-21,2025,set,Setembro,21,Despesa,Lazer,,Viagem,328,13228
+2025-09-23,2025,set,Setembro,23,Despesa,Subsistência,,Mercado,1212,12016
+2025-09-23,2025,set,Setembro,23,Despesa,Transporte,,Gasolina,426,11590
+2025-09-23,2025,set,Setembro,23,Receita,Renda extra,Outras Receitas,Freelas e comissões,889,12479
+2025-09-23,2025,set,Setembro,23,Despesa,Moradia,,Condomínio,871,11608
+2025-09-24,2025,set,Setembro,24,Despesa,Moradia,,Aluguel,2000,9608
+2025-09-25,2025,set,Setembro,25,Despesa,Saúde,,Exames médicos,399,9209
+2025-09-25,2025,set,Setembro,25,Despesa,Subsistência,,Hortifruti,400,8809
+2025-10-01,2025,out,Outubro,1,Receita,Salário,Salário,Salário mensal,7106,15915
+2025-10-02,2025,out,Outubro,2,Despesa,Moradia,,Manutenção residencial,519,15396
+2025-10-02,2025,out,Outubro,2,Despesa,Lazer,,Show,775,14621
+2025-10-04,2025,out,Outubro,4,Despesa,Moradia,,Internet,850,13771
+2025-10-06,2025,out,Outubro,6,Despesa,Subsistência,,Açougue,359,13412
+2025-10-07,2025,out,Outubro,7,Despesa,Transporte,,Gasolina,550,12862
+2025-10-09,2025,out,Outubro,9,Receita,Renda extra,Outras Receitas,Freelas e comissões,1509,14371
+2025-10-09,2025,out,Outubro,9,Despesa,Moradia,,Água,163,14208
+2025-10-11,2025,out,Outubro,11,Despesa,Subsistência,,Hortifruti,364,13844
+2025-10-16,2025,out,Outubro,16,Despesa,Subsistência,,Mercado,1079,12765
+2025-10-16,2025,out,Outubro,16,Despesa,Moradia,,Condomínio,828,11937
+2025-10-18,2025,out,Outubro,18,Despesa,Saúde,,Plano de saúde,704,11233
+2025-10-18,2025,out,Outubro,18,Despesa,Vestuário,,Calçados,980,10253
+2025-10-21,2025,out,Outubro,21,Receita,Renda passiva,Outras Receitas,Juros/dividendos,395,10648
+2025-10-23,2025,out,Outubro,23,Despesa,Moradia,,Iptu,261,10387
+2025-10-27,2025,out,Outubro,27,Despesa,Moradia,,Aluguel,2000,8387
+2025-10-27,2025,out,Outubro,27,Despesa,Transporte,,Seguro de carro,225,8162
+2025-10-27,2025,out,Outubro,27,Despesa,Moradia,,Energia,375,7787
+2025-10-28,2025,out,Outubro,28,Despesa,Moradia,,Gás,123,7664
+2025-10-28,2025,out,Outubro,28,Despesa,Lazer,,Cinema,514,7150
+2025-11-01,2025,nov,Novembro,1,Receita,Salário,Salário,Salário mensal,6723,13873
+2025-11-03,2025,nov,Novembro,3,Despesa,Saúde,,Plano de saúde,663,13210
+2025-11-04,2025,nov,Novembro,4,Despesa,Moradia,,Água,137,13073
+2025-11-05,2025,nov,Novembro,5,Despesa,Subsistência,,Mercado,1252,11821
+2025-11-08,2025,nov,Novembro,8,Despesa,Moradia,,Energia,384,11437
+2025-11-09,2025,nov,Novembro,9,Despesa,Subsistência,,Hortifruti,288,11149
+2025-11-16,2025,nov,Novembro,16,Despesa,Transporte,,Seguro de carro,201,10948
+2025-11-16,2025,nov,Novembro,16,Despesa,Moradia,,Aluguel,2000,8948
+2025-11-19,2025,nov,Novembro,19,Despesa,Moradia,,Gás,165,8783
+2025-11-20,2025,nov,Novembro,20,Despesa,Subsistência,,Açougue,552,8231
+2025-11-21,2025,nov,Novembro,21,Despesa,Moradia,,Iptu,251,7980
+2025-11-21,2025,nov,Novembro,21,Despesa,Moradia,,Condomínio,766,7214
+2025-11-22,2025,nov,Novembro,22,Despesa,Transporte,,Gasolina,543,6671
+2025-11-24,2025,nov,Novembro,24,Receita,Renda passiva,Outras Receitas,Resgate mensal,1260,7931
+2025-11-24,2025,nov,Novembro,24,Receita,Renda passiva,Outras Receitas,Juros/dividendos,675,8606
+2025-11-28,2025,nov,Novembro,28,Receita,Renda extra,Outras Receitas,Freelas e comissões,1567,10173
+2025-12-01,2025,dez,Dezembro,1,Receita,Salário,Salário,Salário mensal,6950,17123
+2025-12-04,2025,dez,Dezembro,4,Receita,Renda passiva,Outras Receitas,Juros/dividendos,518,17641
+2025-12-04,2025,dez,Dezembro,4,Despesa,Moradia,,Aluguel,2000,15641
+2025-12-10,2025,dez,Dezembro,10,Despesa,Subsistência,,Mercado,1236,14405
+2025-12-13,2025,dez,Dezembro,13,Despesa,Saúde,,Plano de saúde,664,13741
+2025-12-13,2025,dez,Dezembro,13,Despesa,Subsistência,,Hortifruti,366,13375
+2025-12-14,2025,dez,Dezembro,14,Despesa,Moradia,,Iptu,262,13113
+2025-12-17,2025,dez,Dezembro,17,Despesa,Moradia,,Gás,114,12999
+2025-12-18,2025,dez,Dezembro,18,Despesa,Moradia,,Condomínio,912,12087
+2025-12-19,2025,dez,Dezembro,19,Despesa,Moradia,,Energia,228,11859
+2025-12-23,2025,dez,Dezembro,23,Receita,Renda extra,Outras Receitas,Freelas e comissões,1968,13827
+2025-12-23,2025,dez,Dezembro,23,Despesa,Transporte,,Gasolina,490,13337
+2025-12-26,2025,dez,Dezembro,26,Despesa,Transporte,,Seguro de carro,224,13113
+2025-12-27,2025,dez,Dezembro,27,Despesa,Moradia,,Água,224,12889
