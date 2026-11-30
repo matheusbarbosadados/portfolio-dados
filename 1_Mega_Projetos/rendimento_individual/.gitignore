@@ -1,0 +1,7 @@
+PNADC_2025_visita1.txt
+Arquivo de instruções de leitura.txt
+dicionario_PNADC_microdados_2025_visita1_20260923.xls
+dicionario_PNADC_microdados_2025_visita1_20260923.xlsx
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
