@@ -12,7 +12,7 @@ Projeto de Análise de Dados e visualização interativa da distribuição de re
 
 ## 📸 Visual do Painel
 
-![Painel de Rendimento Individual](./Dashboard.png)
+![Painel de Rendimento Individual](./Dashboar.png)
 
 ---
 
