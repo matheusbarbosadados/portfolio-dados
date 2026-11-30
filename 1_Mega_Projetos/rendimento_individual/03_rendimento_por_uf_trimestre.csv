@@ -1,0 +1,973 @@
+﻿uf,trimestre,faixa_minima,pessoas_estimadas
+Acre,1,1600,52871
+Acre,1,2000,44729
+Acre,1,3000,28700
+Acre,1,5000,12224
+Acre,1,8000,6680
+Acre,1,10000,4232
+Acre,1,15000,2186
+Acre,1,30000,144
+Acre,1,100000,0
+Acre,2,1600,57937
+Acre,2,2000,49643
+Acre,2,3000,34153
+Acre,2,5000,12584
+Acre,2,8000,5286
+Acre,2,10000,3106
+Acre,2,15000,320
+Acre,2,30000,0
+Acre,2,100000,0
+Acre,3,1600,36381
+Acre,3,2000,32268
+Acre,3,3000,22265
+Acre,3,5000,11302
+Acre,3,8000,7153
+Acre,3,10000,4735
+Acre,3,15000,1843
+Acre,3,30000,199
+Acre,3,100000,0
+Acre,4,1600,38847
+Acre,4,2000,34057
+Acre,4,3000,22594
+Acre,4,5000,11469
+Acre,4,8000,4296
+Acre,4,10000,2969
+Acre,4,15000,1479
+Acre,4,30000,427
+Acre,4,100000,0
+Alagoas,1,1600,163376
+Alagoas,1,2000,136185
+Alagoas,1,3000,88880
+Alagoas,1,5000,45455
+Alagoas,1,8000,19920
+Alagoas,1,10000,14813
+Alagoas,1,15000,9777
+Alagoas,1,30000,2911
+Alagoas,1,100000,0
+Alagoas,2,1600,175694
+Alagoas,2,2000,135066
+Alagoas,2,3000,84896
+Alagoas,2,5000,36689
+Alagoas,2,8000,16548
+Alagoas,2,10000,11767
+Alagoas,2,15000,6651
+Alagoas,2,30000,621
+Alagoas,2,100000,0
+Alagoas,3,1600,121679
+Alagoas,3,2000,102459
+Alagoas,3,3000,71230
+Alagoas,3,5000,34303
+Alagoas,3,8000,17524
+Alagoas,3,10000,13711
+Alagoas,3,15000,6725
+Alagoas,3,30000,847
+Alagoas,3,100000,0
+Alagoas,4,1600,142415
+Alagoas,4,2000,120080
+Alagoas,4,3000,82514
+Alagoas,4,5000,41309
+Alagoas,4,8000,21743
+Alagoas,4,10000,15522
+Alagoas,4,15000,6638
+Alagoas,4,30000,1204
+Alagoas,4,100000,0
+Amapá,1,1600,58423
+Amapá,1,2000,52422
+Amapá,1,3000,36536
+Amapá,1,5000,22179
+Amapá,1,8000,12815
+Amapá,1,10000,9361
+Amapá,1,15000,4143
+Amapá,1,30000,437
+Amapá,1,100000,0
+Amapá,2,1600,64551
+Amapá,2,2000,57009
+Amapá,2,3000,35271
+Amapá,2,5000,16347
+Amapá,2,8000,7972
+Amapá,2,10000,4017
+Amapá,2,15000,998
+Amapá,2,30000,0
+Amapá,2,100000,0
+Amapá,3,1600,39449
+Amapá,3,2000,35143
+Amapá,3,3000,21844
+Amapá,3,5000,12094
+Amapá,3,8000,5454
+Amapá,3,10000,3856
+Amapá,3,15000,2131
+Amapá,3,30000,284
+Amapá,3,100000,0
+Amapá,4,1600,44223
+Amapá,4,2000,40601
+Amapá,4,3000,29176
+Amapá,4,5000,15284
+Amapá,4,8000,7714
+Amapá,4,10000,5974
+Amapá,4,15000,2331
+Amapá,4,30000,224
+Amapá,4,100000,0
+Amazonas,1,1600,305468
+Amazonas,1,2000,255904
+Amazonas,1,3000,149984
+Amazonas,1,5000,88860
+Amazonas,1,8000,39243
+Amazonas,1,10000,31664
+Amazonas,1,15000,8438
+Amazonas,1,30000,0
+Amazonas,1,100000,0
+Amazonas,2,1600,318697
+Amazonas,2,2000,274428
+Amazonas,2,3000,147456
+Amazonas,2,5000,57301
+Amazonas,2,8000,17821
+Amazonas,2,10000,11152
+Amazonas,2,15000,5830
+Amazonas,2,30000,785
+Amazonas,2,100000,0
+Amazonas,3,1600,200956
+Amazonas,3,2000,168727
+Amazonas,3,3000,94908
+Amazonas,3,5000,45575
+Amazonas,3,8000,22629
+Amazonas,3,10000,17958
+Amazonas,3,15000,7812
+Amazonas,3,30000,1563
+Amazonas,3,100000,0
+Amazonas,4,1600,202801
+Amazonas,4,2000,169756
+Amazonas,4,3000,101886
+Amazonas,4,5000,48072
+Amazonas,4,8000,26860
+Amazonas,4,10000,20182
+Amazonas,4,15000,10394
+Amazonas,4,30000,3783
+Amazonas,4,100000,0
+Bahia,1,1600,852266
+Bahia,1,2000,724093
+Bahia,1,3000,445478
+Bahia,1,5000,207492
+Bahia,1,8000,83077
+Bahia,1,10000,53795
+Bahia,1,15000,25505
+Bahia,1,30000,2945
+Bahia,1,100000,0
+Bahia,2,1600,915521
+Bahia,2,2000,776334
+Bahia,2,3000,503799
+Bahia,2,5000,204874
+Bahia,2,8000,69770
+Bahia,2,10000,48148
+Bahia,2,15000,23984
+Bahia,2,30000,0
+Bahia,2,100000,0
+Bahia,3,1600,768187
+Bahia,3,2000,640744
+Bahia,3,3000,392175
+Bahia,3,5000,170877
+Bahia,3,8000,79677
+Bahia,3,10000,60378
+Bahia,3,15000,26456
+Bahia,3,30000,2252
+Bahia,3,100000,0
+Bahia,4,1600,715344
+Bahia,4,2000,620725
+Bahia,4,3000,407468
+Bahia,4,5000,182226
+Bahia,4,8000,77052
+Bahia,4,10000,47148
+Bahia,4,15000,22177
+Bahia,4,30000,4866
+Bahia,4,100000,0
+Ceará,1,1600,499462
+Ceará,1,2000,409191
+Ceará,1,3000,258759
+Ceará,1,5000,114948
+Ceará,1,8000,51196
+Ceará,1,10000,35618
+Ceará,1,15000,16043
+Ceará,1,30000,5853
+Ceará,1,100000,0
+Ceará,2,1600,530204
+Ceará,2,2000,456518
+Ceará,2,3000,291865
+Ceará,2,5000,114077
+Ceará,2,8000,54454
+Ceará,2,10000,44944
+Ceará,2,15000,23262
+Ceará,2,30000,5289
+Ceará,2,100000,1273
+Ceará,3,1600,344364
+Ceará,3,2000,287561
+Ceará,3,3000,174770
+Ceará,3,5000,85244
+Ceará,3,8000,41224
+Ceará,3,10000,31760
+Ceará,3,15000,13594
+Ceará,3,30000,2548
+Ceará,3,100000,0
+Ceará,4,1600,354938
+Ceará,4,2000,298021
+Ceará,4,3000,190477
+Ceará,4,5000,83887
+Ceará,4,8000,34018
+Ceará,4,10000,24809
+Ceará,4,15000,13405
+Ceará,4,30000,4575
+Ceará,4,100000,0
+Distrito Federal,1,1600,417086
+Distrito Federal,1,2000,378892
+Distrito Federal,1,3000,293894
+Distrito Federal,1,5000,221710
+Distrito Federal,1,8000,149550
+Distrito Federal,1,10000,122637
+Distrito Federal,1,15000,62361
+Distrito Federal,1,30000,17007
+Distrito Federal,1,100000,1258
+Distrito Federal,2,1600,456402
+Distrito Federal,2,2000,404315
+Distrito Federal,2,3000,314261
+Distrito Federal,2,5000,217380
+Distrito Federal,2,8000,147509
+Distrito Federal,2,10000,123425
+Distrito Federal,2,15000,68618
+Distrito Federal,2,30000,21795
+Distrito Federal,2,100000,1489
+Distrito Federal,3,1600,296136
+Distrito Federal,3,2000,268683
+Distrito Federal,3,3000,204780
+Distrito Federal,3,5000,141503
+Distrito Federal,3,8000,103339
+Distrito Federal,3,10000,79427
+Distrito Federal,3,15000,43289
+Distrito Federal,3,30000,12772
+Distrito Federal,3,100000,0
+Distrito Federal,4,1600,295822
+Distrito Federal,4,2000,258526
+Distrito Federal,4,3000,198202
+Distrito Federal,4,5000,147907
+Distrito Federal,4,8000,96447
+Distrito Federal,4,10000,80016
+Distrito Federal,4,15000,48291
+Distrito Federal,4,30000,12439
+Distrito Federal,4,100000,400
+Espírito Santo,1,1600,503333
+Espírito Santo,1,2000,430460
+Espírito Santo,1,3000,272100
+Espírito Santo,1,5000,138785
+Espírito Santo,1,8000,72848
+Espírito Santo,1,10000,55483
+Espírito Santo,1,15000,25227
+Espírito Santo,1,30000,3375
+Espírito Santo,1,100000,309
+Espírito Santo,2,1600,453038
+Espírito Santo,2,2000,393137
+Espírito Santo,2,3000,251963
+Espírito Santo,2,5000,104744
+Espírito Santo,2,8000,43046
+Espírito Santo,2,10000,32377
+Espírito Santo,2,15000,19144
+Espírito Santo,2,30000,4277
+Espírito Santo,2,100000,0
+Espírito Santo,3,1600,324553
+Espírito Santo,3,2000,282124
+Espírito Santo,3,3000,182427
+Espírito Santo,3,5000,82177
+Espírito Santo,3,8000,37115
+Espírito Santo,3,10000,29029
+Espírito Santo,3,15000,14052
+Espírito Santo,3,30000,1667
+Espírito Santo,3,100000,0
+Espírito Santo,4,1600,330150
+Espírito Santo,4,2000,286130
+Espírito Santo,4,3000,182860
+Espírito Santo,4,5000,79549
+Espírito Santo,4,8000,33889
+Espírito Santo,4,10000,23547
+Espírito Santo,4,15000,9936
+Espírito Santo,4,30000,793
+Espírito Santo,4,100000,0
+Goiás,1,1600,872657
+Goiás,1,2000,777207
+Goiás,1,3000,517997
+Goiás,1,5000,239876
+Goiás,1,8000,132341
+Goiás,1,10000,103929
+Goiás,1,15000,38974
+Goiás,1,30000,5560
+Goiás,1,100000,0
+Goiás,2,1600,917642
+Goiás,2,2000,835695
+Goiás,2,3000,543811
+Goiás,2,5000,244703
+Goiás,2,8000,111628
+Goiás,2,10000,85517
+Goiás,2,15000,44739
+Goiás,2,30000,6465
+Goiás,2,100000,0
+Goiás,3,1600,658835
+Goiás,3,2000,574016
+Goiás,3,3000,360136
+Goiás,3,5000,159250
+Goiás,3,8000,82043
+Goiás,3,10000,57779
+Goiás,3,15000,23363
+Goiás,3,30000,8017
+Goiás,3,100000,0
+Goiás,4,1600,603017
+Goiás,4,2000,534297
+Goiás,4,3000,346967
+Goiás,4,5000,163629
+Goiás,4,8000,77825
+Goiás,4,10000,56498
+Goiás,4,15000,24677
+Goiás,4,30000,3715
+Goiás,4,100000,0
+Maranhão,1,1600,334630
+Maranhão,1,2000,283042
+Maranhão,1,3000,182257
+Maranhão,1,5000,90781
+Maranhão,1,8000,43178
+Maranhão,1,10000,32397
+Maranhão,1,15000,12678
+Maranhão,1,30000,3580
+Maranhão,1,100000,0
+Maranhão,2,1600,352539
+Maranhão,2,2000,294395
+Maranhão,2,3000,170695
+Maranhão,2,5000,64083
+Maranhão,2,8000,32195
+Maranhão,2,10000,25146
+Maranhão,2,15000,14418
+Maranhão,2,30000,5915
+Maranhão,2,100000,0
+Maranhão,3,1600,243912
+Maranhão,3,2000,208807
+Maranhão,3,3000,127470
+Maranhão,3,5000,52329
+Maranhão,3,8000,21299
+Maranhão,3,10000,15799
+Maranhão,3,15000,7465
+Maranhão,3,30000,1849
+Maranhão,3,100000,0
+Maranhão,4,1600,255535
+Maranhão,4,2000,215895
+Maranhão,4,3000,138834
+Maranhão,4,5000,62022
+Maranhão,4,8000,22719
+Maranhão,4,10000,14660
+Maranhão,4,15000,5547
+Maranhão,4,30000,435
+Maranhão,4,100000,0
+Mato Grosso,1,1600,423861
+Mato Grosso,1,2000,384533
+Mato Grosso,1,3000,248638
+Mato Grosso,1,5000,109468
+Mato Grosso,1,8000,39614
+Mato Grosso,1,10000,28100
+Mato Grosso,1,15000,11248
+Mato Grosso,1,30000,2819
+Mato Grosso,1,100000,0
+Mato Grosso,2,1600,512304
+Mato Grosso,2,2000,457976
+Mato Grosso,2,3000,314166
+Mato Grosso,2,5000,134185
+Mato Grosso,2,8000,50520
+Mato Grosso,2,10000,35814
+Mato Grosso,2,15000,17805
+Mato Grosso,2,30000,3407
+Mato Grosso,2,100000,0
+Mato Grosso,3,1600,352367
+Mato Grosso,3,2000,318139
+Mato Grosso,3,3000,219977
+Mato Grosso,3,5000,106490
+Mato Grosso,3,8000,46370
+Mato Grosso,3,10000,34472
+Mato Grosso,3,15000,13173
+Mato Grosso,3,30000,2809
+Mato Grosso,3,100000,0
+Mato Grosso,4,1600,340649
+Mato Grosso,4,2000,309156
+Mato Grosso,4,3000,222050
+Mato Grosso,4,5000,100638
+Mato Grosso,4,8000,45266
+Mato Grosso,4,10000,35935
+Mato Grosso,4,15000,15886
+Mato Grosso,4,30000,1397
+Mato Grosso,4,100000,126
+Mato Grosso do Sul,1,1600,343925
+Mato Grosso do Sul,1,2000,296346
+Mato Grosso do Sul,1,3000,202085
+Mato Grosso do Sul,1,5000,101743
+Mato Grosso do Sul,1,8000,43029
+Mato Grosso do Sul,1,10000,33153
+Mato Grosso do Sul,1,15000,14654
+Mato Grosso do Sul,1,30000,965
+Mato Grosso do Sul,1,100000,0
+Mato Grosso do Sul,2,1600,373309
+Mato Grosso do Sul,2,2000,332150
+Mato Grosso do Sul,2,3000,216486
+Mato Grosso do Sul,2,5000,94741
+Mato Grosso do Sul,2,8000,41359
+Mato Grosso do Sul,2,10000,30141
+Mato Grosso do Sul,2,15000,12964
+Mato Grosso do Sul,2,30000,2265
+Mato Grosso do Sul,2,100000,0
+Mato Grosso do Sul,3,1600,253988
+Mato Grosso do Sul,3,2000,218648
+Mato Grosso do Sul,3,3000,138727
+Mato Grosso do Sul,3,5000,64214
+Mato Grosso do Sul,3,8000,31729
+Mato Grosso do Sul,3,10000,22079
+Mato Grosso do Sul,3,15000,9975
+Mato Grosso do Sul,3,30000,1967
+Mato Grosso do Sul,3,100000,0
+Mato Grosso do Sul,4,1600,259371
+Mato Grosso do Sul,4,2000,231441
+Mato Grosso do Sul,4,3000,157454
+Mato Grosso do Sul,4,5000,82359
+Mato Grosso do Sul,4,8000,42700
+Mato Grosso do Sul,4,10000,31567
+Mato Grosso do Sul,4,15000,18193
+Mato Grosso do Sul,4,30000,3866
+Mato Grosso do Sul,4,100000,0
+Minas Gerais,1,1600,2447361
+Minas Gerais,1,2000,2113539
+Minas Gerais,1,3000,1316758
+Minas Gerais,1,5000,624519
+Minas Gerais,1,8000,287061
+Minas Gerais,1,10000,210716
+Minas Gerais,1,15000,109614
+Minas Gerais,1,30000,33866
+Minas Gerais,1,100000,2032
+Minas Gerais,2,1600,2682537
+Minas Gerais,2,2000,2302376
+Minas Gerais,2,3000,1436015
+Minas Gerais,2,5000,604076
+Minas Gerais,2,8000,244327
+Minas Gerais,2,10000,153633
+Minas Gerais,2,15000,69847
+Minas Gerais,2,30000,19575
+Minas Gerais,2,100000,0
+Minas Gerais,3,1600,1732796
+Minas Gerais,3,2000,1492113
+Minas Gerais,3,3000,969085
+Minas Gerais,3,5000,444755
+Minas Gerais,3,8000,196249
+Minas Gerais,3,10000,140109
+Minas Gerais,3,15000,69080
+Minas Gerais,3,30000,8620
+Minas Gerais,3,100000,527
+Minas Gerais,4,1600,1704358
+Minas Gerais,4,2000,1481827
+Minas Gerais,4,3000,983557
+Minas Gerais,4,5000,428956
+Minas Gerais,4,8000,210511
+Minas Gerais,4,10000,148839
+Minas Gerais,4,15000,74417
+Minas Gerais,4,30000,14719
+Minas Gerais,4,100000,1294
+Paraná,1,1600,1690261
+Paraná,1,2000,1468484
+Paraná,1,3000,931869
+Paraná,1,5000,433711
+Paraná,1,8000,181722
+Paraná,1,10000,136807
+Paraná,1,15000,49761
+Paraná,1,30000,9511
+Paraná,1,100000,0
+Paraná,2,1600,1589028
+Paraná,2,2000,1386297
+Paraná,2,3000,927674
+Paraná,2,5000,454807
+Paraná,2,8000,221181
+Paraná,2,10000,149891
+Paraná,2,15000,61650
+Paraná,2,30000,11380
+Paraná,2,100000,458
+Paraná,3,1600,1236903
+Paraná,3,2000,1103184
+Paraná,3,3000,751351
+Paraná,3,5000,383062
+Paraná,3,8000,175075
+Paraná,3,10000,129424
+Paraná,3,15000,72386
+Paraná,3,30000,16676
+Paraná,3,100000,673
+Paraná,4,1600,1173545
+Paraná,4,2000,1046333
+Paraná,4,3000,695915
+Paraná,4,5000,355015
+Paraná,4,8000,167058
+Paraná,4,10000,124345
+Paraná,4,15000,59920
+Paraná,4,30000,17074
+Paraná,4,100000,1099
+Paraíba,1,1600,190756
+Paraíba,1,2000,164292
+Paraíba,1,3000,101362
+Paraíba,1,5000,51563
+Paraíba,1,8000,30453
+Paraíba,1,10000,24694
+Paraíba,1,15000,11003
+Paraíba,1,30000,3867
+Paraíba,1,100000,729
+Paraíba,2,1600,275958
+Paraíba,2,2000,233000
+Paraíba,2,3000,160855
+Paraíba,2,5000,62465
+Paraíba,2,8000,28902
+Paraíba,2,10000,18632
+Paraíba,2,15000,8765
+Paraíba,2,30000,2650
+Paraíba,2,100000,0
+Paraíba,3,1600,191508
+Paraíba,3,2000,161974
+Paraíba,3,3000,112999
+Paraíba,3,5000,46717
+Paraíba,3,8000,22280
+Paraíba,3,10000,16366
+Paraíba,3,15000,7328
+Paraíba,3,30000,1475
+Paraíba,3,100000,0
+Paraíba,4,1600,195556
+Paraíba,4,2000,169019
+Paraíba,4,3000,120394
+Paraíba,4,5000,64346
+Paraíba,4,8000,32597
+Paraíba,4,10000,25562
+Paraíba,4,15000,12873
+Paraíba,4,30000,4159
+Paraíba,4,100000,0
+Pará,1,1600,526631
+Pará,1,2000,457268
+Pará,1,3000,307694
+Pará,1,5000,158222
+Pará,1,8000,91372
+Pará,1,10000,61846
+Pará,1,15000,31954
+Pará,1,30000,8541
+Pará,1,100000,601
+Pará,2,1600,568157
+Pará,2,2000,467499
+Pará,2,3000,286310
+Pará,2,5000,124936
+Pará,2,8000,59927
+Pará,2,10000,40840
+Pará,2,15000,12933
+Pará,2,30000,3151
+Pará,2,100000,0
+Pará,3,1600,401765
+Pará,3,2000,336262
+Pará,3,3000,199532
+Pará,3,5000,69964
+Pará,3,8000,28741
+Pará,3,10000,19141
+Pará,3,15000,8040
+Pará,3,30000,589
+Pará,3,100000,0
+Pará,4,1600,379711
+Pará,4,2000,319919
+Pará,4,3000,185753
+Pará,4,5000,85684
+Pará,4,8000,41160
+Pará,4,10000,27543
+Pará,4,15000,15105
+Pará,4,30000,4203
+Pará,4,100000,0
+Pernambuco,1,1600,675634
+Pernambuco,1,2000,571661
+Pernambuco,1,3000,394473
+Pernambuco,1,5000,201531
+Pernambuco,1,8000,86546
+Pernambuco,1,10000,62123
+Pernambuco,1,15000,22674
+Pernambuco,1,30000,4015
+Pernambuco,1,100000,0
+Pernambuco,2,1600,562198
+Pernambuco,2,2000,485259
+Pernambuco,2,3000,333123
+Pernambuco,2,5000,165547
+Pernambuco,2,8000,89153
+Pernambuco,2,10000,69843
+Pernambuco,2,15000,35362
+Pernambuco,2,30000,4168
+Pernambuco,2,100000,0
+Pernambuco,3,1600,422132
+Pernambuco,3,2000,352330
+Pernambuco,3,3000,229453
+Pernambuco,3,5000,110467
+Pernambuco,3,8000,47528
+Pernambuco,3,10000,33450
+Pernambuco,3,15000,13717
+Pernambuco,3,30000,1940
+Pernambuco,3,100000,0
+Pernambuco,4,1600,439634
+Pernambuco,4,2000,374958
+Pernambuco,4,3000,248703
+Pernambuco,4,5000,111696
+Pernambuco,4,8000,53186
+Pernambuco,4,10000,42971
+Pernambuco,4,15000,21842
+Pernambuco,4,30000,4423
+Pernambuco,4,100000,0
+Piauí,1,1600,208212
+Piauí,1,2000,182811
+Piauí,1,3000,130000
+Piauí,1,5000,66777
+Piauí,1,8000,33865
+Piauí,1,10000,28178
+Piauí,1,15000,16008
+Piauí,1,30000,4890
+Piauí,1,100000,0
+Piauí,2,1600,194710
+Piauí,2,2000,164266
+Piauí,2,3000,111192
+Piauí,2,5000,45374
+Piauí,2,8000,21505
+Piauí,2,10000,14284
+Piauí,2,15000,11714
+Piauí,2,30000,3497
+Piauí,2,100000,0
+Piauí,3,1600,159967
+Piauí,3,2000,135845
+Piauí,3,3000,85442
+Piauí,3,5000,37859
+Piauí,3,8000,15611
+Piauí,3,10000,12260
+Piauí,3,15000,2939
+Piauí,3,30000,186
+Piauí,3,100000,186
+Piauí,4,1600,146091
+Piauí,4,2000,119572
+Piauí,4,3000,80828
+Piauí,4,5000,31243
+Piauí,4,8000,13855
+Piauí,4,10000,10749
+Piauí,4,15000,5382
+Piauí,4,30000,346
+Piauí,4,100000,0
+Rio Grande do Norte,1,1600,230801
+Rio Grande do Norte,1,2000,206893
+Rio Grande do Norte,1,3000,155364
+Rio Grande do Norte,1,5000,91238
+Rio Grande do Norte,1,8000,55334
+Rio Grande do Norte,1,10000,41528
+Rio Grande do Norte,1,15000,24117
+Rio Grande do Norte,1,30000,7139
+Rio Grande do Norte,1,100000,0
+Rio Grande do Norte,2,1600,237005
+Rio Grande do Norte,2,2000,214547
+Rio Grande do Norte,2,3000,144192
+Rio Grande do Norte,2,5000,69735
+Rio Grande do Norte,2,8000,42451
+Rio Grande do Norte,2,10000,34913
+Rio Grande do Norte,2,15000,14177
+Rio Grande do Norte,2,30000,5476
+Rio Grande do Norte,2,100000,0
+Rio Grande do Norte,3,1600,149677
+Rio Grande do Norte,3,2000,126532
+Rio Grande do Norte,3,3000,88300
+Rio Grande do Norte,3,5000,43108
+Rio Grande do Norte,3,8000,19340
+Rio Grande do Norte,3,10000,13696
+Rio Grande do Norte,3,15000,5824
+Rio Grande do Norte,3,30000,911
+Rio Grande do Norte,3,100000,0
+Rio Grande do Norte,4,1600,162578
+Rio Grande do Norte,4,2000,145496
+Rio Grande do Norte,4,3000,100965
+Rio Grande do Norte,4,5000,51458
+Rio Grande do Norte,4,8000,22060
+Rio Grande do Norte,4,10000,16604
+Rio Grande do Norte,4,15000,7540
+Rio Grande do Norte,4,30000,1266
+Rio Grande do Norte,4,100000,0
+Rio Grande do Sul,1,1600,1570751
+Rio Grande do Sul,1,2000,1401726
+Rio Grande do Sul,1,3000,936109
+Rio Grande do Sul,1,5000,437051
+Rio Grande do Sul,1,8000,200174
+Rio Grande do Sul,1,10000,147611
+Rio Grande do Sul,1,15000,61576
+Rio Grande do Sul,1,30000,12570
+Rio Grande do Sul,1,100000,2123
+Rio Grande do Sul,2,1600,1717192
+Rio Grande do Sul,2,2000,1495826
+Rio Grande do Sul,2,3000,993426
+Rio Grande do Sul,2,5000,483887
+Rio Grande do Sul,2,8000,212879
+Rio Grande do Sul,2,10000,153318
+Rio Grande do Sul,2,15000,68437
+Rio Grande do Sul,2,30000,19213
+Rio Grande do Sul,2,100000,405
+Rio Grande do Sul,3,1600,1130081
+Rio Grande do Sul,3,2000,995413
+Rio Grande do Sul,3,3000,676410
+Rio Grande do Sul,3,5000,301813
+Rio Grande do Sul,3,8000,127658
+Rio Grande do Sul,3,10000,97156
+Rio Grande do Sul,3,15000,47500
+Rio Grande do Sul,3,30000,9100
+Rio Grande do Sul,3,100000,86
+Rio Grande do Sul,4,1600,1171401
+Rio Grande do Sul,4,2000,1023285
+Rio Grande do Sul,4,3000,694677
+Rio Grande do Sul,4,5000,325298
+Rio Grande do Sul,4,8000,149336
+Rio Grande do Sul,4,10000,107611
+Rio Grande do Sul,4,15000,49365
+Rio Grande do Sul,4,30000,10665
+Rio Grande do Sul,4,100000,0
+Rio de Janeiro,1,1600,2159307
+Rio de Janeiro,1,2000,1882006
+Rio de Janeiro,1,3000,1265066
+Rio de Janeiro,1,5000,695077
+Rio de Janeiro,1,8000,369091
+Rio de Janeiro,1,10000,275669
+Rio de Janeiro,1,15000,142121
+Rio de Janeiro,1,30000,42249
+Rio de Janeiro,1,100000,5298
+Rio de Janeiro,2,1600,2372406
+Rio de Janeiro,2,2000,2126924
+Rio de Janeiro,2,3000,1470115
+Rio de Janeiro,2,5000,785718
+Rio de Janeiro,2,8000,373222
+Rio de Janeiro,2,10000,288888
+Rio de Janeiro,2,15000,135037
+Rio de Janeiro,2,30000,28230
+Rio de Janeiro,2,100000,754
+Rio de Janeiro,3,1600,1328637
+Rio de Janeiro,3,2000,1147474
+Rio de Janeiro,3,3000,772022
+Rio de Janeiro,3,5000,409730
+Rio de Janeiro,3,8000,236958
+Rio de Janeiro,3,10000,185734
+Rio de Janeiro,3,15000,99438
+Rio de Janeiro,3,30000,30017
+Rio de Janeiro,3,100000,0
+Rio de Janeiro,4,1600,1328257
+Rio de Janeiro,4,2000,1148864
+Rio de Janeiro,4,3000,777290
+Rio de Janeiro,4,5000,395039
+Rio de Janeiro,4,8000,199971
+Rio de Janeiro,4,10000,159382
+Rio de Janeiro,4,15000,89628
+Rio de Janeiro,4,30000,30282
+Rio de Janeiro,4,100000,1151
+Rondônia,1,1600,142718
+Rondônia,1,2000,121519
+Rondônia,1,3000,73806
+Rondônia,1,5000,31418
+Rondônia,1,8000,12052
+Rondônia,1,10000,8452
+Rondônia,1,15000,2842
+Rondônia,1,30000,289
+Rondônia,1,100000,0
+Rondônia,2,1600,207468
+Rondônia,2,2000,179179
+Rondônia,2,3000,115086
+Rondônia,2,5000,59184
+Rondônia,2,8000,22608
+Rondônia,2,10000,17709
+Rondônia,2,15000,7052
+Rondônia,2,30000,1710
+Rondônia,2,100000,0
+Rondônia,3,1600,131395
+Rondônia,3,2000,115651
+Rondônia,3,3000,74428
+Rondônia,3,5000,34992
+Rondônia,3,8000,12766
+Rondônia,3,10000,8323
+Rondônia,3,15000,3951
+Rondônia,3,30000,966
+Rondônia,3,100000,227
+Rondônia,4,1600,136441
+Rondônia,4,2000,120723
+Rondônia,4,3000,86098
+Rondônia,4,5000,44795
+Rondônia,4,8000,20141
+Rondônia,4,10000,15925
+Rondônia,4,15000,5333
+Rondônia,4,30000,506
+Rondônia,4,100000,0
+Roraima,1,1600,44687
+Roraima,1,2000,39818
+Roraima,1,3000,27345
+Roraima,1,5000,15457
+Roraima,1,8000,9084
+Roraima,1,10000,7260
+Roraima,1,15000,1780
+Roraima,1,30000,405
+Roraima,1,100000,0
+Roraima,2,1600,76272
+Roraima,2,2000,68186
+Roraima,2,3000,51029
+Roraima,2,5000,25110
+Roraima,2,8000,11215
+Roraima,2,10000,9038
+Roraima,2,15000,4079
+Roraima,2,30000,0
+Roraima,2,100000,0
+Roraima,3,1600,30857
+Roraima,3,2000,26921
+Roraima,3,3000,17837
+Roraima,3,5000,8589
+Roraima,3,8000,3994
+Roraima,3,10000,3446
+Roraima,3,15000,1798
+Roraima,3,30000,337
+Roraima,3,100000,0
+Roraima,4,1600,35227
+Roraima,4,2000,29656
+Roraima,4,3000,20697
+Roraima,4,5000,10927
+Roraima,4,8000,4994
+Roraima,4,10000,3275
+Roraima,4,15000,931
+Roraima,4,30000,0
+Roraima,4,100000,0
+Santa Catarina,1,1600,1327159
+Santa Catarina,1,2000,1201359
+Santa Catarina,1,3000,796377
+Santa Catarina,1,5000,389561
+Santa Catarina,1,8000,169910
+Santa Catarina,1,10000,120667
+Santa Catarina,1,15000,55219
+Santa Catarina,1,30000,12046
+Santa Catarina,1,100000,100
+Santa Catarina,2,1600,1267525
+Santa Catarina,2,2000,1136948
+Santa Catarina,2,3000,740912
+Santa Catarina,2,5000,331618
+Santa Catarina,2,8000,124012
+Santa Catarina,2,10000,95391
+Santa Catarina,2,15000,38126
+Santa Catarina,2,30000,6112
+Santa Catarina,2,100000,0
+Santa Catarina,3,1600,926540
+Santa Catarina,3,2000,830623
+Santa Catarina,3,3000,561206
+Santa Catarina,3,5000,251004
+Santa Catarina,3,8000,103051
+Santa Catarina,3,10000,70847
+Santa Catarina,3,15000,29344
+Santa Catarina,3,30000,8054
+Santa Catarina,3,100000,0
+Santa Catarina,4,1600,940305
+Santa Catarina,4,2000,858726
+Santa Catarina,4,3000,584308
+Santa Catarina,4,5000,257911
+Santa Catarina,4,8000,96048
+Santa Catarina,4,10000,73975
+Santa Catarina,4,15000,30367
+Santa Catarina,4,30000,5602
+Santa Catarina,4,100000,0
+Sergipe,1,1600,137225
+Sergipe,1,2000,118260
+Sergipe,1,3000,75158
+Sergipe,1,5000,43311
+Sergipe,1,8000,17469
+Sergipe,1,10000,14443
+Sergipe,1,15000,5677
+Sergipe,1,30000,782
+Sergipe,1,100000,0
+Sergipe,2,1600,157926
+Sergipe,2,2000,135942
+Sergipe,2,3000,85359
+Sergipe,2,5000,47378
+Sergipe,2,8000,22444
+Sergipe,2,10000,16405
+Sergipe,2,15000,7095
+Sergipe,2,30000,849
+Sergipe,2,100000,0
+Sergipe,3,1600,112611
+Sergipe,3,2000,99647
+Sergipe,3,3000,70441
+Sergipe,3,5000,41220
+Sergipe,3,8000,21241
+Sergipe,3,10000,16202
+Sergipe,3,15000,7610
+Sergipe,3,30000,2165
+Sergipe,3,100000,0
+Sergipe,4,1600,128315
+Sergipe,4,2000,109667
+Sergipe,4,3000,79641
+Sergipe,4,5000,41373
+Sergipe,4,8000,22277
+Sergipe,4,10000,16631
+Sergipe,4,15000,8442
+Sergipe,4,30000,1327
+Sergipe,4,100000,0
+São Paulo,1,1600,6496380
+São Paulo,1,2000,5708944
+São Paulo,1,3000,3786701
+São Paulo,1,5000,1943386
+São Paulo,1,8000,900120
+São Paulo,1,10000,687138
+São Paulo,1,15000,366044
+São Paulo,1,30000,88819
+São Paulo,1,100000,1926
+São Paulo,2,1600,6644603
+São Paulo,2,2000,5820589
+São Paulo,2,3000,3784018
+São Paulo,2,5000,1912979
+São Paulo,2,8000,892951
+São Paulo,2,10000,670232
+São Paulo,2,15000,358731
+São Paulo,2,30000,78051
+São Paulo,2,100000,0
+São Paulo,3,1600,4859700
+São Paulo,3,2000,4239946
+São Paulo,3,3000,2858985
+São Paulo,3,5000,1342825
+São Paulo,3,8000,593347
+São Paulo,3,10000,422405
+São Paulo,3,15000,178984
+São Paulo,3,30000,50717
+São Paulo,3,100000,3587
+São Paulo,4,1600,4957665
+São Paulo,4,2000,4387142
+São Paulo,4,3000,2996121
+São Paulo,4,5000,1570050
+São Paulo,4,8000,703080
+São Paulo,4,10000,563037
+São Paulo,4,15000,294727
+São Paulo,4,30000,51704
+São Paulo,4,100000,3688
+Tocantins,1,1600,167688
+Tocantins,1,2000,149984
+Tocantins,1,3000,95933
+Tocantins,1,5000,41621
+Tocantins,1,8000,12531
+Tocantins,1,10000,9802
+Tocantins,1,15000,5251
+Tocantins,1,30000,286
+Tocantins,1,100000,0
+Tocantins,2,1600,134214
+Tocantins,2,2000,117746
+Tocantins,2,3000,81646
+Tocantins,2,5000,32841
+Tocantins,2,8000,14339
+Tocantins,2,10000,9378
+Tocantins,2,15000,5145
+Tocantins,2,30000,762
+Tocantins,2,100000,0
+Tocantins,3,1600,112835
+Tocantins,3,2000,98191
+Tocantins,3,3000,61997
+Tocantins,3,5000,31497
+Tocantins,3,8000,15252
+Tocantins,3,10000,10767
+Tocantins,3,15000,5795
+Tocantins,3,30000,1768
+Tocantins,3,100000,0
+Tocantins,4,1600,104026
+Tocantins,4,2000,94174
+Tocantins,4,3000,60463
+Tocantins,4,5000,25579
+Tocantins,4,8000,12066
+Tocantins,4,10000,9139
+Tocantins,4,15000,5064
+Tocantins,4,30000,861
+Tocantins,4,100000,286
