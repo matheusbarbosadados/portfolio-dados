@@ -1,0 +1,427 @@
+PLANILHAS LIDAS: 10
+LINHAS NO CSV: 32396
+CSV: criminalidade_longo_20261129_163647.csv
+
+2015-2016 | mortes_violentas | NAO ENCONTRADA | candidatas: T1: excluida por 'qualidade' || T8: excluida por 'qualidade' || T11: excluida por 'qualidade'
+2015-2016 | serie_historica_mvi | NAO ENCONTRADA
+2015-2016 | homicidio_doloso | aba T2 | UFs: 28 | colunas: 8 | anos: 2015-2016 | linhas: 224
+2015-2016 | latrocinio | aba T3 | UFs: 28 | colunas: 8 | anos: 2015-2016 | linhas: 224
+2015-2016 | letalidade_policial | aba T7 | UFs: 28 | colunas: 12 | anos: 2015-2016 | linhas: 336
+2015-2016 | feminicidio | NAO ENCONTRADA
+2015-2016 | roubo_furto_veiculos | aba T15 | UFs: 28 | colunas: 12 | anos: 2015-2016 | linhas: 336
+2015-2016 | roubo_furto_celular | NAO ENCONTRADA
+2015-2016 | roubo_comercio_residencia_transeunte | NAO ENCONTRADA
+2015-2016 | roubo_financeira_carga_total | aba T16 | UFs: 28 | colunas: 8 | anos: 2015-2016 | linhas: 224
+2015-2016 | outros_roubos | NAO ENCONTRADA
+2015-2016 | estelionato | NAO ENCONTRADA | candidatas: T39: falta 'estelionato'
+2015-2016 | estupro | aba T13 | UFs: 28 | colunas: 8 | anos: 2015-2016 | linhas: 224
+2016-2017 | mortes_violentas | NAO ENCONTRADA | candidatas: T1: excluida por 'qualidade' || T2: excluida por 'qualidade' || T8: excluida por 'qualidade'
+2016-2017 | serie_historica_mvi | NAO ENCONTRADA
+2016-2017 | homicidio_doloso | aba T3 | UFs: 28 | colunas: 8 | anos: 2016-2017 | linhas: 224
+2016-2017 | latrocinio | aba T4 | UFs: 28 | colunas: 8 | anos: 2016-2017 | linhas: 224
+2016-2017 | letalidade_policial | aba T7 | UFs: 28 | colunas: 12 | anos: 2016-2017 | linhas: 336
+2016-2017 | feminicidio | aba T26 | UFs: 28 | colunas: 10 | anos: 2016-2017 | linhas: 280
+2016-2017 | roubo_furto_veiculos | aba T12 | UFs: 28 | colunas: 12 | anos: 2016-2017 | linhas: 336 | repetidas ignoradas: 312
+2016-2017 | roubo_furto_celular | NAO ENCONTRADA
+2016-2017 | roubo_comercio_residencia_transeunte | NAO ENCONTRADA | candidatas: T13: falta 'roubo a estabelecimento comercial'
+2016-2017 | roubo_financeira_carga_total | NAO ENCONTRADA | candidatas: T13: falta 'roubo a instituicao financeira'
+2016-2017 | outros_roubos | aba T13 | UFs: 28 | colunas: 24 | anos: 2016-2017 | linhas: 672
+2016-2017 | estelionato | NAO ENCONTRADA
+2016-2017 | estupro | aba T10 | UFs: 28 | colunas: 8 | anos: 2016-2017 | linhas: 224
+2017-2018 | mortes_violentas | NAO ENCONTRADA | candidatas: T1: excluida por 'qualidade' || T2: excluida por 'serie historica' || T9: excluida por 'qualidade'
+2017-2018 | serie_historica_mvi | aba T2 | UFs: 28 | colunas: 16 | anos: 2011-2018 | linhas: 448
+2017-2018 | homicidio_doloso | aba T3 | UFs: 28 | colunas: 8 | anos: 2017-2018 | linhas: 224
+2017-2018 | latrocinio | aba T4 | UFs: 28 | colunas: 8 | anos: 2017-2018 | linhas: 224
+2017-2018 | letalidade_policial | aba T8 | UFs: 28 | colunas: 12 | anos: 2017-2018 | linhas: 336
+2017-2018 | feminicidio | aba T28 | UFs: 28 | colunas: 10 | anos: 2017-2018 | linhas: 280
+2017-2018 | roubo_furto_veiculos | aba T12 | UFs: 28 | colunas: 12 | anos: 2017-2018 | linhas: 336 | repetidas ignoradas: 312
+2017-2018 | roubo_furto_celular | NAO ENCONTRADA
+2017-2018 | roubo_comercio_residencia_transeunte | NAO ENCONTRADA | candidatas: T13: falta 'roubo a estabelecimento comercial'
+2017-2018 | roubo_financeira_carga_total | NAO ENCONTRADA | candidatas: T13: falta 'roubo a instituicao financeira'
+2017-2018 | outros_roubos | aba T13 | UFs: 28 | colunas: 24 | anos: 2017-2018 | linhas: 672
+2017-2018 | estelionato | NAO ENCONTRADA
+2017-2018 | estupro | aba T30 | UFs: 28 | colunas: 12 | anos: 2017-2018 | linhas: 336
+2018-2019 | mortes_violentas | aba T19 | UFs: 28 | colunas: 14 | anos: 2018-2019 | linhas: 392
+2018-2019 | serie_historica_mvi | aba T20 | UFs: 28 | colunas: 18 | anos: 2011-2019 | linhas: 504
+2018-2019 | homicidio_doloso | aba T21 | UFs: 28 | colunas: 8 | anos: 2018-2019 | linhas: 224
+2018-2019 | latrocinio | aba T22 | UFs: 28 | colunas: 8 | anos: 2018-2019 | linhas: 224
+2018-2019 | letalidade_policial | aba T26 | UFs: 28 | colunas: 12 | anos: 2018-2019 | linhas: 336
+2018-2019 | feminicidio | aba T37 | UFs: 28 | colunas: 10 | anos: 2018-2019 | linhas: 280
+2018-2019 | roubo_furto_veiculos | aba T29 | UFs: 28 | colunas: 12 | anos: 2018-2019 | linhas: 336 | repetidas ignoradas: 234
+2018-2019 | roubo_furto_celular | NAO ENCONTRADA
+2018-2019 | roubo_comercio_residencia_transeunte | NAO ENCONTRADA | candidatas: T30: falta 'roubo a estabelecimento comercial'
+2018-2019 | roubo_financeira_carga_total | NAO ENCONTRADA | candidatas: T30: falta 'roubo a instituicao financeira'
+2018-2019 | outros_roubos | aba T30 | UFs: 28 | colunas: 24 | anos: 2018-2019 | linhas: 672
+2018-2019 | estelionato | NAO ENCONTRADA
+2018-2019 | estupro | aba T41 | UFs: 28 | colunas: 12 | anos: 2018-2019 | linhas: 336
+2019-2020 | mortes_violentas | NAO ENCONTRADA | candidatas: T01: excluida por 'qualidade' || T02: excluida por 'qualidade' || T03: excluida por 'serie historica'
+2019-2020 | serie_historica_mvi | aba T03 | UFs: 28 | colunas: 20 | anos: 2011-2020 | linhas: 560
+2019-2020 | homicidio_doloso | aba T04 | UFs: 28 | colunas: 8 | anos: 2019-2020 | linhas: 224
+2019-2020 | latrocinio | aba T05 | UFs: 28 | colunas: 8 | anos: 2019-2020 | linhas: 224
+2019-2020 | letalidade_policial | aba T10 | UFs: 28 | colunas: 12 | anos: 2019-2020 | linhas: 336
+2019-2020 | feminicidio | aba T21 | UFs: 28 | colunas: 10 | anos: 2019-2020 | linhas: 280
+2019-2020 | roubo_furto_veiculos | aba T13 | UFs: 28 | colunas: 12 | anos: 2019-2020 | linhas: 336
+2019-2020 | roubo_furto_celular | NAO ENCONTRADA
+2019-2020 | roubo_comercio_residencia_transeunte | NAO ENCONTRADA | candidatas: T14: falta 'roubo a estabelecimento comercial'
+2019-2020 | roubo_financeira_carga_total | NAO ENCONTRADA | candidatas: T14: falta 'roubo a instituicao financeira'
+2019-2020 | outros_roubos | aba T14 | UFs: 28 | colunas: 24 | anos: 2019-2020 | linhas: 672
+2019-2020 | estelionato | NAO ENCONTRADA
+2019-2020 | estupro | aba T27 | UFs: 28 | colunas: 12 | anos: 2019-2020 | linhas: 336
+2020-2021 | mortes_violentas | NAO ENCONTRADA | candidatas: T01: excluida por 'qualidade' || T02: excluida por 'qualidade' || T03: excluida por 'serie historica'
+2020-2021 | serie_historica_mvi | aba T03 | UFs: 28 | colunas: 22 | anos: 2011-2021 | linhas: 616
+2020-2021 | homicidio_doloso | aba T05 | UFs: 28 | colunas: 8 | anos: 2020-2021 | linhas: 224
+2020-2021 | latrocinio | aba T06 | UFs: 28 | colunas: 8 | anos: 2020-2021 | linhas: 224
+2020-2021 | letalidade_policial | aba T10 | UFs: 28 | colunas: 12 | anos: 2020-2021 | linhas: 336
+2020-2021 | feminicidio | aba T23 | UFs: 28 | colunas: 10 | anos: 2020-2021 | linhas: 280
+2020-2021 | roubo_furto_veiculos | aba T13 | UFs: 28 | colunas: 12 | anos: 2020-2021 | linhas: 336
+2020-2021 | roubo_furto_celular | aba T14 | UFs: 28 | colunas: 24 | anos: 2018-2021 | linhas: 672
+2020-2021 | roubo_comercio_residencia_transeunte | NAO ENCONTRADA | candidatas: T16: falta 'roubo a estabelecimento comercial'
+2020-2021 | roubo_financeira_carga_total | NAO ENCONTRADA | candidatas: T16: falta 'roubo a instituicao financeira'
+2020-2021 | outros_roubos | aba T16 | UFs: 28 | colunas: 24 | anos: 2020-2021 | linhas: 672
+2020-2021 | estelionato | aba T15 | UFs: 28 | colunas: 16 | anos: 2018-2021 | linhas: 448
+2020-2021 | estupro | aba T29 | UFs: 28 | colunas: 12 | anos: 2020-2021 | linhas: 336
+2021-2022 | mortes_violentas | aba T01 | UFs: 28 | colunas: 14 | anos: 2021-2022 | linhas: 392
+2021-2022 | serie_historica_mvi | aba T03 | UFs: 28 | colunas: 12 | anos: 2011-2022 | linhas: 336
+2021-2022 | homicidio_doloso | aba T04 | UFs: 28 | colunas: 8 | anos: 2021-2022 | linhas: 224
+2021-2022 | latrocinio | aba T05 | UFs: 28 | colunas: 8 | anos: 2021-2022 | linhas: 224
+2021-2022 | letalidade_policial | aba T10 | UFs: 28 | colunas: 12 | anos: 2021-2022 | linhas: 336
+2021-2022 | feminicidio | aba T27 | UFs: 28 | colunas: 10 | anos: 2021-2022 | linhas: 280
+2021-2022 | roubo_furto_veiculos | aba T13 | UFs: 28 | colunas: 12 | anos: 2021-2022 | linhas: 336
+2021-2022 | roubo_furto_celular | aba T14 | UFs: 28 | colunas: 12 | anos: 2021-2022 | linhas: 336
+2021-2022 | roubo_comercio_residencia_transeunte | aba T16 | UFs: 28 | colunas: 12 | anos: 2021-2022 | linhas: 336
+2021-2022 | roubo_financeira_carga_total | aba T17 | UFs: 28 | colunas: 12 | anos: 2021-2022 | linhas: 336
+2021-2022 | outros_roubos | NAO ENCONTRADA
+2021-2022 | estelionato | aba T15 | UFs: 28 | colunas: 8 | anos: 2021-2022 | linhas: 224
+2021-2022 | estupro | aba T34 | UFs: 28 | colunas: 12 | anos: 2021-2022 | linhas: 336
+2022-2023 | mortes_violentas | NAO ENCONTRADA | candidatas: T01: excluida por 'qualidade' || T02: excluida por 'qualidade' || T03: excluida por 'serie historica'
+2022-2023 | serie_historica_mvi | aba T03 | UFs: 28 | colunas: 13 | anos: 2011-2023 | linhas: 364
+2022-2023 | homicidio_doloso | aba T04 | UFs: 28 | colunas: 8 | anos: 2022-2023 | linhas: 224
+2022-2023 | latrocinio | aba T05 | UFs: 28 | colunas: 8 | anos: 2022-2023 | linhas: 224
+2022-2023 | letalidade_policial | aba T10 | UFs: 28 | colunas: 12 | anos: 2022-2023 | linhas: 336
+2022-2023 | feminicidio | aba T23 | UFs: 28 | colunas: 10 | anos: 2022-2023 | linhas: 280
+2022-2023 | roubo_furto_veiculos | aba T13 | UFs: 28 | colunas: 12 | anos: 2022-2023 | linhas: 336
+2022-2023 | roubo_furto_celular | aba T14 | UFs: 28 | colunas: 12 | anos: 2022-2023 | linhas: 336
+2022-2023 | roubo_comercio_residencia_transeunte | aba T16 | UFs: 28 | colunas: 12 | anos: 2022-2023 | linhas: 336
+2022-2023 | roubo_financeira_carga_total | aba T17 | UFs: 28 | colunas: 12 | anos: 2022-2023 | linhas: 336
+2022-2023 | outros_roubos | NAO ENCONTRADA
+2022-2023 | estelionato | aba T15 | UFs: 28 | colunas: 8 | anos: 2022-2023 | linhas: 224
+2022-2023 | estupro | aba T30 | UFs: 28 | colunas: 12 | anos: 2022-2023 | linhas: 336
+2023-2024 | mortes_violentas | aba T01 | UFs: 28 | colunas: 14 | anos: 2023-2024 | linhas: 392
+2023-2024 | serie_historica_mvi | aba T02 | UFs: 28 | colunas: 26 | anos: 2012-2024 | linhas: 728
+2023-2024 | homicidio_doloso | aba T03 | UFs: 28 | colunas: 8 | anos: 2023-2024 | linhas: 224
+2023-2024 | latrocinio | aba T04 | UFs: 28 | colunas: 8 | anos: 2023-2024 | linhas: 224
+2023-2024 | letalidade_policial | aba T09 | UFs: 28 | colunas: 12 | anos: 2023-2024 | linhas: 336
+2023-2024 | feminicidio | aba T24 | UFs: 28 | colunas: 10 | anos: 2023-2024 | linhas: 280
+2023-2024 | roubo_furto_veiculos | aba T12 | UFs: 28 | colunas: 12 | anos: 2023-2024 | linhas: 336
+2023-2024 | roubo_furto_celular | aba T13 | UFs: 28 | colunas: 12 | anos: 2023-2024 | linhas: 336
+2023-2024 | roubo_comercio_residencia_transeunte | aba T16 | UFs: 28 | colunas: 12 | anos: 2023-2024 | linhas: 336
+2023-2024 | roubo_financeira_carga_total | aba T17 | UFs: 28 | colunas: 12 | anos: 2023-2024 | linhas: 336
+2023-2024 | outros_roubos | NAO ENCONTRADA
+2023-2024 | estelionato | aba T19 | UFs: 28 | colunas: 8 | anos: 2023-2024 | linhas: 224
+2023-2024 | estupro | aba T34 | UFs: 28 | colunas: 12 | anos: 2023-2024 | linhas: 336
+2024-2025 | mortes_violentas | aba T01 | UFs: 28 | colunas: 14 | anos: 2024-2025 | linhas: 392
+2024-2025 | serie_historica_mvi | aba T02 | UFs: 28 | colunas: 28 | anos: 2012-2025 | linhas: 784
+2024-2025 | homicidio_doloso | aba T03 | UFs: 28 | colunas: 8 | anos: 2024-2025 | linhas: 224
+2024-2025 | latrocinio | aba T04 | UFs: 28 | colunas: 8 | anos: 2024-2025 | linhas: 224
+2024-2025 | letalidade_policial | aba T08 | UFs: 28 | colunas: 12 | anos: 2024-2025 | linhas: 336
+2024-2025 | feminicidio | aba T21 | UFs: 28 | colunas: 10 | anos: 2024-2025 | linhas: 280
+2024-2025 | roubo_furto_veiculos | aba T11 | UFs: 28 | colunas: 12 | anos: 2024-2025 | linhas: 336
+2024-2025 | roubo_furto_celular | aba T12 | UFs: 28 | colunas: 12 | anos: 2024-2025 | linhas: 336
+2024-2025 | roubo_comercio_residencia_transeunte | aba T14 | UFs: 28 | colunas: 12 | anos: 2024-2025 | linhas: 336
+2024-2025 | roubo_financeira_carga_total | aba T15 | UFs: 28 | colunas: 12 | anos: 2024-2025 | linhas: 336
+2024-2025 | outros_roubos | NAO ENCONTRADA
+2024-2025 | estelionato | aba T17 | UFs: 28 | colunas: 8 | anos: 2024-2025 | linhas: 224
+2024-2025 | estupro | aba T29 | UFs: 28 | colunas: 12 | anos: 2024-2025 | linhas: 336
+
+MEDIDAS NA EDIÇÃO 2024-2025
+
+mortes_violentas
+  - Crimes Violentos Letais Intencionais - CVLI | Homicídio Doloso | Ns. Absolutos
+  - Crimes Violentos Letais Intencionais - CVLI | Latrocínio | Ns. Absolutos
+  - Crimes Violentos Letais Intencionais - CVLI | Lesão Corporal Seguida de Morte | Ns. Absolutos
+  - Morte Decorrente de Intervenção Policial (em serviço e fora de serviço) | Ns. Absolutos
+  - Mortes Violentas Intencionais - MVI | Ns. Absolutos
+  - Mortes Violentas Intencionais - MVI | Taxa
+  - Policiais Civis e Militares Vítimas de CVLI | Ns. Absolutos
+
+serie_historica_mvi
+  - Mortes Violentas Intencionais - MVI | Ns. Absolutos
+  - Mortes Violentas Intencionais - MVI | Taxas por 100 mil habitantes
+
+homicidio_doloso
+  - Homicídios dolosos | Nº de Ocorrências | Ns. Absolutos
+  - Homicídios dolosos | Nº de Ocorrências | Taxas
+  - Homicídios dolosos | Nº de Vítimas | Ns. Absolutos
+  - Homicídios dolosos | Nº de Vítimas | Taxas
+
+latrocinio
+  - Latrocínio | Nº de Ocorrências | Ns. Absolutos
+  - Latrocínio | Nº de Ocorrências | Taxas
+  - Latrocínio | Nº de Vítimas | Ns. Absolutos
+  - Latrocínio | Nº de Vítimas | Taxas
+
+letalidade_policial
+  - Mortes decorrentes de intervenções de Policiais Civis em serviço | Ns. Absolutos
+  - Mortes decorrentes de intervenções de Policiais Civis fora de serviço | Ns. Absolutos
+  - Mortes decorrentes de intervenções de Policiais Militares em serviço | Ns. Absolutos
+  - Mortes decorrentes de intervenções de Policiais Militares fora de serviço | Ns. Absolutos
+  - Total | Ns. Absolutos
+  - Total | Taxa
+
+feminicidio
+  - Feminicídios | Ns. Absolutos
+  - Feminicídios | Taxa
+  - Homicídios (incluindo feminicídios) | Vítimas Mulheres | Ns. Absolutos
+  - Homicídios (incluindo feminicídios) | Vítimas Mulheres | Taxa
+  - Proporção de feminicídios em relação aos homicídios de mulheres | Em percentual (%)
+
+roubo_furto_veiculos
+  - Furto de veículo | Ns. Absolutos
+  - Furto de veículo | Taxa
+  - Roubo de veículo | Ns. Absolutos
+  - Roubo de veículo | Taxa
+  - Roubo e Furto de Veículo | Ns. Absolutos
+  - Roubo e Furto de Veículo | Taxa
+
+roubo_furto_celular
+  - Furto de celulares | Ns. Absolutos
+  - Furto de celulares | Taxa
+  - Roubo de celulares | Ns. Absolutos
+  - Roubo de celulares | Taxa
+  - Roubo e Furto de celulares | Ns. Absolutos
+  - Roubo e Furto de celulares | Taxa
+
+roubo_comercio_residencia_transeunte
+  - Roubo a estabelecimento comercial | Ns. Absolutos
+  - Roubo a estabelecimento comercial | Taxa
+  - Roubo a residência | Ns. Absolutos
+  - Roubo a residência | Taxa
+  - Roubo a transeunte | Ns. Absolutos
+  - Roubo a transeunte | Taxa
+
+roubo_financeira_carga_total
+  - Roubo (total) | Ns. Absolutos
+  - Roubo (total) | Taxa
+  - Roubo a instituição financeira | Ns. Absolutos
+  - Roubo a instituição financeira | Taxa
+  - Roubo de carga | Ns. Absolutos
+  - Roubo de carga | Taxa
+
+estelionato
+  - Estelionato por meio eletrônico | Ns. Absolutos
+  - Estelionato por meio eletrônico | Taxa
+  - Estelionato | Ns. Absolutos
+  - Estelionato | Taxa
+
+estupro
+  - Estupro e estupro de vulnerável | Estupro de vulnerável | Ns. Absolutos
+  - Estupro e estupro de vulnerável | Estupro de vulnerável | Taxa
+  - Estupro e estupro de vulnerável | Estupro | Ns. Absolutos
+  - Estupro e estupro de vulnerável | Estupro | Taxa
+  - Estupro e estupro de vulnerável | Total de estupros | Ns. Absolutos
+  - Estupro e estupro de vulnerável | Total de estupros | Taxa
+
+MEDIDAS NA EDIÇÃO 2020-2021
+
+serie_historica_mvi
+  - Mortes Violentas Intencionais - MVI | Ns. Absolutos
+  - Mortes Violentas Intencionais - MVI | Taxas
+
+homicidio_doloso
+  - Homicídios dolosos | Nº de Ocorrências | Ns. Absolutos
+  - Homicídios dolosos | Nº de Ocorrências | Taxas
+  - Homicídios dolosos | Nº de Vítimas | Ns. Absolutos
+  - Homicídios dolosos | Nº de Vítimas | Taxas
+
+latrocinio
+  - Latrocínio | Nº de Ocorrências | Ns. Absolutos
+  - Latrocínio | Nº de Ocorrências | Taxas
+  - Latrocínio | Nº de Vítimas | Ns. Absolutos
+  - Latrocínio | Nº de Vítimas | Taxas
+
+letalidade_policial
+  - Mortes decorrentes de intervenções de Policiais Civis em serviço | Ns. Absolutos
+  - Mortes decorrentes de intervenções de Policiais Civis fora de serviço | Ns. Absolutos
+  - Mortes decorrentes de intervenções de Policiais Militares em serviço | Ns. Absolutos
+  - Mortes decorrentes de intervenções de Policiais Militares fora de serviço | Ns. Absolutos
+  - Total | Ns. Absolutos
+  - Total | Taxa
+
+feminicidio
+  - Feminicídios | Ns. Absolutos
+  - Feminicídios | Taxa
+  - Homicídios | Vítimas Mulheres | Ns. Absolutos
+  - Homicídios | Vítimas Mulheres | Taxa
+  - Proporção de feminicídios em relação aos homicídios de mulheres | Em percentual (%)
+
+roubo_furto_veiculos
+  - Furto de veículo | Ns. Absolutos
+  - Furto de veículo | Taxas
+  - Roubo de veículo | Ns. Absolutos
+  - Roubo de veículo | Taxas
+  - Roubo e Furto de Veículo | Ns. Absolutos
+  - Roubo e Furto de Veículo | Taxas
+
+roubo_furto_celular
+  - Furto de celulares | Ns. Absolutos
+  - Furto de celulares | Taxas
+  - Roubo de celulares | Ns. Absolutos
+  - Roubo de celulares | Taxas
+  - Roubo e Furto de celulares | Ns. Absolutos
+  - Roubo e Furto de celulares | Taxas
+
+outros_roubos
+  - Roubo (total) | Ns. Abs.
+  - Roubo (total) | Taxas
+  - Roubo a estabelecimento comercial | Ns. Abs.
+  - Roubo a estabelecimento comercial | Taxas
+  - Roubo a instituição financeira | Ns. Abs.
+  - Roubo a instituição financeira | Taxas
+  - Roubo a residência | Ns. Abs.
+  - Roubo a residência | Taxas
+  - Roubo a transeunte | Ns. Abs.
+  - Roubo a transeunte | Taxas
+  - Roubo de carga | Ns. Abs.
+  - Roubo de carga | Taxas
+
+estelionato
+  - Estelionato por meio eletrônico | Ns. Absolutos
+  - Estelionato por meio eletrônico | Taxas
+  - Estelionato | Ns. Absolutos
+  - Estelionato | Taxas
+
+estupro
+  - Estupro e estupro de vulnerável | Estupro de vulnerável | Ns. Absolutos
+  - Estupro e estupro de vulnerável | Estupro de vulnerável | Taxas
+  - Estupro e estupro de vulnerável | Estupro e Estupro de vulnerável | Ns. Absolutos
+  - Estupro e estupro de vulnerável | Estupro e Estupro de vulnerável | Taxas
+  - Estupro e estupro de vulnerável | Estupro | Ns. Absolutos
+  - Estupro e estupro de vulnerável | Estupro | Taxas
+
+MEDIDAS NA EDIÇÃO 2018-2019
+
+mortes_violentas
+  - Crimes Violentos Letais Intencionais - CVLI | Homicídio Doloso | Número Absoluto
+  - Crimes Violentos Letais Intencionais - CVLI | Latrocínio | Número Absoluto
+  - Crimes Violentos Letais Intencionais - CVLI | Lesão Corporal Seguida de Morte | Número Absoluto
+  - Morte Decorrente de Intervenção Policial (em serviço e fora de serviço) | Número Absoluto
+  - Mortes Violentas Intencionais - MVI | Número Absoluto
+  - Mortes Violentas Intencionais - MVI | Taxa
+
+serie_historica_mvi
+  - Mortes Violentas Intencionais - MVI | Ns. Absolutos
+  - Mortes Violentas Intencionais - MVI | Taxas
+
+homicidio_doloso
+  - Homicídios dolosos | Nº de Ocorrências | Ns. Absolutos
+  - Homicídios dolosos | Nº de Ocorrências | Taxas
+  - Homicídios dolosos | Nº de Vítimas | Ns. Absolutos
+  - Homicídios dolosos | Nº de Vítimas | Taxas
+
+latrocinio
+  - Latrocínio | Nº de Ocorrências | Ns. Absolutos
+  - Latrocínio | Nº de Ocorrências | Taxas
+  - Latrocínio | Nº de Vítimas | Ns. Absolutos
+  - Latrocínio | Nº de Vítimas | Taxas
+
+letalidade_policial
+  - Mortes decorrentes de intervenções de Policiais Civis em serviço | Ns. Absolutos
+  - Mortes decorrentes de intervenções de Policiais Civis fora de serviço | Ns. Absolutos
+  - Mortes decorrentes de intervenções de Policiais Militares em serviço | Ns. Absolutos
+  - Mortes decorrentes de intervenções de Policiais Militares fora de serviço | Ns. Absolutos
+  - Total | Ns. Absolutos
+  - Total | Taxa
+
+feminicidio
+  - Feminicídios | Ns. Absolutos
+  - Feminicídios | Taxa
+  - Homicídios | Vítimas Sexo Feminino | Ns. Absolutos
+  - Homicídios | Vítimas Sexo Feminino | Taxa
+  - Proporção de Feminicídios em relação aos homicídios de mulheres | Em percentual (%)
+
+roubo_furto_veiculos
+  - Furto de veículo | Ns. Absolutos
+  - Furto de veículo | Taxas
+  - Roubo de veículo | Ns. Absolutos
+  - Roubo de veículo | Taxas
+  - Roubo e Furto de Veículo | Ns. Absolutos
+  - Roubo e Furto de Veículo | Taxas
+
+outros_roubos
+  - Roubo (total) | Ns. Abs.
+  - Roubo (total) | Taxas
+  - Roubo a estabelecimento comercial | Ns. Abs.
+  - Roubo a estabelecimento comercial | Taxas
+  - Roubo a instituição financeira | Ns. Abs.
+  - Roubo a instituição financeira | Taxas
+  - Roubo a residência | Ns. Abs.
+  - Roubo a residência | Taxas
+  - Roubo a transeunte | Ns. Abs.
+  - Roubo a transeunte | Taxas
+  - Roubo de carga | Ns. Abs.
+  - Roubo de carga | Taxas
+
+estupro
+  - Estupro e estupro de vulnerável | Somente vítimas mulheres | Ns. Absolutos
+  - Estupro e estupro de vulnerável | Somente vítimas mulheres | Taxas
+  - Estupro e estupro de vulnerável | Total de vítimas | Ns. Absolutos
+  - Estupro e estupro de vulnerável | Total de vítimas | Taxas
+  - Tentativa de Estupro | Ns. Absolutos
+  - Tentativa de Estupro | Taxas
+
+MEDIDAS NA EDIÇÃO 2016-2017
+
+homicidio_doloso
+  - Nº de Ocorrências | Ns. Absolutos
+  - Nº de Ocorrências | Taxas
+  - Nº de Vítimas | Ns. Absolutos
+  - Nº de Vítimas | Taxas
+
+latrocinio
+  - Nº de Ocorrências | Ns. Absolutos
+  - Nº de Ocorrências | Taxas
+  - Nº de Vítimas | Ns. Absolutos
+  - Nº de Vítimas | Taxas
+
+letalidade_policial
+  - Mortes decorrentes de intervenções de Policiais Civis em serviço | Ns. Absolutos
+  - Mortes decorrentes de intervenções de Policiais Civis fora de serviço | Ns. Absolutos
+  - Mortes decorrentes de intervenções de Policiais Militares em serviço | Ns. Absolutos
+  - Mortes decorrentes de intervenções de Policiais Militares fora de serviço | Ns. Absolutos
+  - Total | Ns. Absolutos
+  - Total | Taxa
+
+feminicidio
+  - Feminicídios | Ns. Absolutos
+  - Feminicídios | Taxa
+  - Homicidios | Vítimas Sexo Feminino | Ns. Absolutos
+  - Homicidios | Vítimas Sexo Feminino | Taxa
+  - Proporção de Feminicídios em relação aos homicídios de mulheres | Em percentual (%)
+
+roubo_furto_veiculos
+  - Furto de veículo | Ns. Absolutos
+  - Furto de veículo | Taxas
+  - Roubo de veículo | Ns. Absolutos
+  - Roubo de veículo | Taxas
+  - Roubo e Furto de Veículo | Ns. Absolutos
+  - Roubo e Furto de Veículo | Taxas
+
+outros_roubos
+  - Roubo (total) | Ns. Abs.
+  - Roubo (total) | Taxas
+  - Roubo a estabelecimento comercial | Ns. Abs.
+  - Roubo a estabelecimento comercial | Taxas
+  - Roubo a instituição financeira | Ns. Abs.
+  - Roubo a instituição financeira | Taxas
+  - Roubo a residência | Ns. Abs.
+  - Roubo a residência | Taxas
+  - Roubo a transeunte | Ns. Abs.
+  - Roubo a transeunte | Taxas
+  - Roubo de carga | Ns. Abs.
+  - Roubo de carga | Taxas
+
+estupro
+  - Estupro | Ns. Absolutos
+  - Estupro | Taxas
+  - Tentativa de estupro | Ns. Absolutos
+  - Tentativa de estupro | Taxas

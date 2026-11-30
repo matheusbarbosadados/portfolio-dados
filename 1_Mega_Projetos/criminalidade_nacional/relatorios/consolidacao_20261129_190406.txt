@@ -1,0 +1,373 @@
+CSV DE ENTRADA: criminalidade_longo_20261129_163647.csv
+LINHAS ANTES: 32396
+LINHAS DEPOIS: 17612
+TRACOS '-' CONVERTIDOS EM ZERO: 703
+CSV NOVO: criminalidade_consolidado_20261129_190406.csv
+
+ANOS COM DADOS POR INDICADOR
+estelionato: 2018-2025
+estupro: 2015-2025
+feminicidio: 2016-2025
+homicidio_doloso: 2015-2025
+latrocinio: 2015-2025
+letalidade_policial: 2015-2025
+mortes_violentas: 2018-2025 | faltando: [2020]
+roubo_furto_celular: 2018-2025
+roubo_furto_veiculos: 2015-2025
+roubos: 2015-2025
+serie_historica_mvi: 2011-2025
+
+COMPARACAO ENTRE EDICOES (somente numeros absolutos)
+Valores comparados: 6027 | divergentes: 3372
+estelionato: comparados 200 | divergentes 169
+estupro: comparados 483 | divergentes 372
+feminicidio: comparados 447 | divergentes 217
+homicidio_doloso: comparados 494 | divergentes 351
+latrocinio: comparados 500 | divergentes 190
+letalidade_policial: comparados 954 | divergentes 329
+mortes_violentas: comparados 168 | divergentes 68
+roubo_furto_celular: comparados 330 | divergentes 263
+roubo_furto_veiculos: comparados 739 | divergentes 508
+roubos: comparados 1320 | divergentes 744
+serie_historica_mvi: comparados 392 | divergentes 161
+
+Exemplos de divergencia em estelionato
+  RR | estelionato por meio eletronico | 2021 | 2020-2021=840, 2021-2022=59
+  PA | estelionato por meio eletronico | 2023 | 2022-2023=16884, 2023-2024=1686
+  AM | estelionato por meio eletronico | 2024 | 2023-2024=6035, 2024-2025=972
+
+Exemplos de divergencia em estupro
+  PB | estupro e estupro de vulneravel | estupro de vulneravel | 2020 | 2019-2020=55, 2020-2021=261
+  GO | estupro | 2016 | 2015-2016=670, 2016-2017=2313
+  RR | estupro | 2016 | 2015-2016=234, 2016-2017=82
+
+Exemplos de divergencia em feminicidio
+  MT | feminicidios | 2017 | 2016-2017=76, 2017-2018=0
+  RO | feminicidios | 2017 | 2016-2017=54, 2017-2018=0
+  AP | homicidios | vitimas mulheres | 2019 | 2018-2019=11, 2019-2020=38
+
+Exemplos de divergencia em homicidio_doloso
+  RR | ocorrencias | 2016 | 2015-2016=87, 2016-2017=192
+  RR | vitimas | 2016 | 2015-2016=87, 2016-2017=192
+  MG | ocorrencias | 2016 | 2015-2016=2049, 2016-2017=4042
+
+Exemplos de divergencia em latrocinio
+  RN | ocorrencias | 2022 | 2021-2022=32, 2022-2023=78
+  RN | ocorrencias | 2023 | 2022-2023=75, 2023-2024=32
+  RO | ocorrencias | 2017 | 2016-2017=21, 2017-2018=10
+
+Exemplos de divergencia em letalidade_policial
+  RO | mortes decorrentes de intervencoes de policiais civis em ser | 2017 | 2016-2017=0, 2017-2018=1
+  RO | mortes decorrentes de intervencoes de policiais militares fo | 2017 | 2016-2017=0, 2017-2018=4
+  MG | mortes decorrentes de intervencoes de policiais civis fora d | 2020 | 2019-2020=0, 2020-2021=2
+
+Exemplos de divergencia em mortes_violentas
+  MS | policiais civis e militares vitimas de cvli | 2024 | 2023-2024=0, 2024-2025=1
+  ES | policiais civis e militares vitimas de cvli | 2024 | 2023-2024=1, 2024-2025=0
+  PE | policiais civis e militares vitimas de cvli | 2024 | 2023-2024=8, 2024-2025=4
+
+Exemplos de divergencia em roubo_furto_celular
+  RO | furto de celulares | 2022 | 2021-2022=2091, 2022-2023=6778
+  PB | roubo de celulares | 2021 | 2020-2021=1386, 2021-2022=4397
+  RO | roubo e furto de celulares | 2022 | 2021-2022=5579, 2022-2023=16554
+
+Exemplos de divergencia em roubo_furto_veiculos
+  AC | roubo de veiculo | 2020 | 2019-2020=1082, 2020-2021=558
+  MA | roubo de veiculo | 2020 | 2019-2020=4240, 2020-2021=2268
+  AP | roubo de veiculo | 2021 | 2020-2021=233, 2021-2022=426
+
+Exemplos de divergencia em roubos
+  DF | roubo a instituicao financeira | 2019 | 2018-2019=2, 2019-2020=0
+  RO | roubo de carga | 2017 | 2016-2017=0, 2017-2018=2
+  AP | roubo a instituicao financeira | 2022 | 2021-2022=6, 2022-2023=0
+
+Exemplos de divergencia em serie_historica_mvi
+  MS | mortes violentas intencionais - mvi | 2020 | 2019-2020=493, 2020-2021=607, 2021-2022=607, 2022-2023=607, 2023-2024=607, 2024-2025=607
+  MS | mortes violentas intencionais - mvi | 2018 | 2017-2018=483, 2018-2019=590, 2019-2020=590, 2020-2021=590, 2021-2022=590, 2022-2023=590, 2023-2024=590, 2024-2025=590
+  MS | mortes violentas intencionais - mvi | 2021 | 2020-2021=589, 2021-2022=511, 2022-2023=511, 2023-2024=511, 2024-2025=511
+
+DIAGNOSTICO DAS DIVERGENCIAS
+
+1) VALORES DIFERENTES DENTRO DA MESMA EDICAO (mesma UF, medida e ano)
+Total: 0
+
+2) TAMANHO DAS DIVERGENCIAS (diferenca em relacao ao maior valor)
+Ate 10% (revisao pequena): 2657
+Entre 10% e 50%: 584
+Acima de 50% (provavel erro de leitura): 131
+
+3) EDICAO CONTRA A MAIORIA (anos que aparecem em 3 ou mais edicoes)
+edicao: valores que discordam da maioria / valores avaliados
+  2017-2018: 21 / 224 (9%)
+  2018-2019: 22 / 252 (9%)
+  2019-2020: 26 / 280 (9%)
+  2020-2021: 24 / 308 (8%)
+  2021-2022: 21 / 336 (6%)
+  2022-2023: 33 / 364 (9%)
+  2023-2024: 10 / 336 (3%)
+  2024-2025: 10 / 336 (3%)
+
+4) PARES DE EDICOES (comparados | divergentes | compativeis com troca de ano)
+  2015-2016 x 2016-2017: 390 | 214 | 6
+  2016-2017 x 2017-2018: 512 | 300 | 1
+  2017-2018 x 2018-2019: 758 | 303 | 6
+  2017-2018 x 2019-2020: 224 | 21 | 0
+  2017-2018 x 2020-2021: 224 | 21 | 0
+  2017-2018 x 2021-2022: 224 | 21 | 0
+  2017-2018 x 2022-2023: 224 | 31 | 0
+  2017-2018 x 2023-2024: 196 | 31 | 0
+  2017-2018 x 2024-2025: 196 | 31 | 0
+  2018-2019 x 2019-2020: 767 | 302 | 6
+  2018-2019 x 2020-2021: 252 | 22 | 1
+  2018-2019 x 2021-2022: 252 | 22 | 1
+  2018-2019 x 2022-2023: 252 | 32 | 1
+  2018-2019 x 2023-2024: 224 | 32 | 1
+  2018-2019 x 2024-2025: 224 | 32 | 1
+  2019-2020 x 2020-2021: 880 | 353 | 9
+  2019-2020 x 2021-2022: 280 | 26 | 0
+  2019-2020 x 2022-2023: 280 | 36 | 0
+  2019-2020 x 2023-2024: 252 | 36 | 0
+  2019-2020 x 2024-2025: 252 | 36 | 0
+  2020-2021 x 2021-2022: 1032 | 516 | 12
+  2020-2021 x 2022-2023: 308 | 34 | 0
+  2020-2021 x 2023-2024: 280 | 34 | 0
+  2020-2021 x 2024-2025: 280 | 34 | 0
+  2021-2022 x 2022-2023: 1074 | 494 | 11
+  2021-2022 x 2023-2024: 308 | 31 | 1
+  2021-2022 x 2024-2025: 308 | 31 | 1
+  2022-2023 x 2023-2024: 1077 | 432 | 7
+  2022-2023 x 2024-2025: 336 | 23 | 1
+  2023-2024 x 2024-2025: 1245 | 462 | 9
+
+5) DIVERGENCIAS ACIMA DE 50% (131 casos)
+  estelionato | AM | estelionato por meio eletronico | 2023 | 2022-2023=877, 2023-2024=3829
+  estelionato | AM | estelionato por meio eletronico | 2024 | 2023-2024=6035, 2024-2025=972
+  estelionato | MT | estelionato por meio eletronico | 2021 | 2020-2021=2232, 2021-2022=6576
+  estelionato | PA | estelionato por meio eletronico | 2023 | 2022-2023=16884, 2023-2024=1686
+  estelionato | RN | estelionato | 2021 | 2020-2021=8774, 2021-2022=20212
+  estelionato | RR | estelionato por meio eletronico | 2021 | 2020-2021=840, 2021-2022=59
+  estelionato | SC | estelionato por meio eletronico | 2021 | 2020-2021=7174, 2021-2022=42976
+  estupro | AL | estupro | 2016 | 2015-2016=500, 2016-2017=1278
+  estupro | AL | tentativa de estupro | 2016 | 2015-2016=52, 2016-2017=124
+  estupro | ES | estupro | 2016 | 2015-2016=188, 2016-2017=390
+  estupro | GO | estupro | 2016 | 2015-2016=670, 2016-2017=2313
+  estupro | MT | tentativa de estupro | 2017 | 2016-2017=192, 2017-2018=414
+  estupro | MT | tentativa de estupro | 2018 | 2017-2018=375, 2018-2019=184
+  estupro | PB | estupro e estupro de vulneravel | estupr | 2020 | 2019-2020=55, 2020-2021=261
+  estupro | PB | estupro e estupro de vulneravel | estupr | 2020 | 2019-2020=140, 2020-2021=371
+  estupro | PB | tentativa de estupro | 2018 | 2017-2018=16, 2018-2019=44
+  estupro | RR | estupro | 2016 | 2015-2016=234, 2016-2017=82
+  estupro | RR | tentativa de estupro | 2016 | 2015-2016=37, 2016-2017=17
+  feminicidio | AC | homicidios | vitimas mulheres | 2024 | 2023-2024=13, 2024-2025=28
+  feminicidio | AP | homicidios | vitimas mulheres | 2019 | 2018-2019=11, 2019-2020=38
+  feminicidio | MT | feminicidios | 2017 | 2016-2017=76, 2017-2018=0
+  feminicidio | RO | feminicidios | 2017 | 2016-2017=54, 2017-2018=0
+  feminicidio | TO | homicidios | vitimas mulheres | 2017 | 2016-2017=14, 2017-2018=33
+  homicidio_doloso | RR | ocorrencias | 2016 | 2015-2016=87, 2016-2017=192
+  homicidio_doloso | RR | vitimas | 2016 | 2015-2016=87, 2016-2017=192
+  latrocinio | RN | ocorrencias | 2022 | 2021-2022=32, 2022-2023=78
+  latrocinio | RN | ocorrencias | 2023 | 2022-2023=75, 2023-2024=32
+  latrocinio | RO | ocorrencias | 2017 | 2016-2017=21, 2017-2018=10
+  letalidade_policial | AL | mortes decorrentes de intervencoes de po | 2017 | 2016-2017=0, 2017-2018=1
+  letalidade_policial | AL | mortes decorrentes de intervencoes de po | 2016 | 2015-2016=0, 2016-2017=3
+  letalidade_policial | AL | mortes decorrentes de intervencoes de po | 2019 | 2018-2019=6, 2019-2020=0
+  letalidade_policial | AL | mortes decorrentes de intervencoes de po | 2023 | 2022-2023=1, 2023-2024=0
+  letalidade_policial | AM | mortes decorrentes de intervencoes de po | 2016 | 2015-2016=1, 2016-2017=0
+  letalidade_policial | AM | mortes decorrentes de intervencoes de po | 2016 | 2015-2016=4, 2016-2017=9
+  letalidade_policial | AP | mortes decorrentes de intervencoes de po | 2018 | 2017-2018=0, 2018-2019=2
+  letalidade_policial | AP | mortes decorrentes de intervencoes de po | 2022 | 2021-2022=0, 2022-2023=3
+  letalidade_policial | BA | mortes decorrentes de intervencoes de po | 2017 | 2016-2017=8, 2017-2018=2
+  letalidade_policial | DF | mortes decorrentes de intervencoes de po | 2018 | 2017-2018=0, 2018-2019=1
+  letalidade_policial | DF | mortes decorrentes de intervencoes de po | 2019 | 2018-2019=1, 2019-2020=5
+  letalidade_policial | DF | mortes decorrentes de intervencoes de po | 2019 | 2018-2019=8, 2019-2020=2
+  letalidade_policial | ES | mortes decorrentes de intervencoes de po | 2018 | 2017-2018=2, 2018-2019=0
+  letalidade_policial | ES | mortes decorrentes de intervencoes de po | 2019 | 2018-2019=0, 2019-2020=1
+  letalidade_policial | ES | mortes decorrentes de intervencoes de po | 2021 | 2020-2021=0, 2021-2022=1
+  letalidade_policial | ES | mortes decorrentes de intervencoes de po | 2018 | 2017-2018=16, 2018-2019=0
+  letalidade_policial | ES | mortes decorrentes de intervencoes de po | 2019 | 2018-2019=0, 2019-2020=5
+  letalidade_policial | ES | mortes decorrentes de intervencoes de po | 2020 | 2019-2020=6, 2020-2021=2
+  letalidade_policial | ES | mortes decorrentes de intervencoes de po | 2021 | 2020-2021=0, 2021-2022=9
+  letalidade_policial | GO | mortes decorrentes de intervencoes de po | 2016 | 2015-2016=0, 2016-2017=2
+  letalidade_policial | MA | mortes decorrentes de intervencoes de po | 2020 | 2019-2020=1, 2020-2021=4
+  letalidade_policial | MA | mortes decorrentes de intervencoes de po | 2021 | 2020-2021=0, 2021-2022=1
+  letalidade_policial | MA | mortes decorrentes de intervencoes de po | 2020 | 2019-2020=0, 2020-2021=3
+  letalidade_policial | MA | mortes decorrentes de intervencoes de po | 2021 | 2020-2021=1, 2021-2022=4
+  letalidade_policial | MG | mortes decorrentes de intervencoes de po | 2016 | 2015-2016=1, 2016-2017=4
+  letalidade_policial | MG | mortes decorrentes de intervencoes de po | 2018 | 2017-2018=10, 2018-2019=1
+  letalidade_policial | MG | mortes decorrentes de intervencoes de po | 2019 | 2018-2019=2, 2019-2020=0
+  letalidade_policial | MG | mortes decorrentes de intervencoes de po | 2020 | 2019-2020=0, 2020-2021=2
+  letalidade_policial | MG | mortes decorrentes de intervencoes de po | 2022 | 2021-2022=1, 2022-2023=0
+  letalidade_policial | MS | mortes decorrentes de intervencoes de po | 2021 | 2020-2021=0, 2021-2022=2
+  letalidade_policial | MT | mortes decorrentes de intervencoes de po | 2017 | 2016-2017=0, 2017-2018=1
+  letalidade_policial | MT | mortes decorrentes de intervencoes de po | 2017 | 2016-2017=13, 2017-2018=33
+  letalidade_policial | MT | mortes decorrentes de intervencoes de po | 2018 | 2017-2018=1, 2018-2019=0
+  letalidade_policial | MT | total | 2017 | 2016-2017=18, 2017-2018=43
+  letalidade_policial | PA | mortes decorrentes de intervencoes de po | 2023 | 2022-2023=7, 2023-2024=16
+  letalidade_policial | PB | mortes decorrentes de intervencoes de po | 2023 | 2022-2023=5, 2023-2024=1
+  letalidade_policial | PI | mortes decorrentes de intervencoes de po | 2022 | 2021-2022=0, 2022-2023=1
+  letalidade_policial | PI | mortes decorrentes de intervencoes de po | 2020 | 2019-2020=7, 2020-2021=3
+  letalidade_policial | PR | mortes decorrentes de intervencoes de po | 2020 | 2019-2020=0, 2020-2021=2
+  letalidade_policial | RO | mortes decorrentes de intervencoes de po | 2017 | 2016-2017=0, 2017-2018=1
+  letalidade_policial | RO | mortes decorrentes de intervencoes de po | 2017 | 2016-2017=2, 2017-2018=15
+  letalidade_policial | RO | mortes decorrentes de intervencoes de po | 2017 | 2016-2017=0, 2017-2018=4
+  letalidade_policial | RO | total | 2017 | 2016-2017=2, 2017-2018=20
+  letalidade_policial | TO | total | 2017 | 2016-2017=46, 2017-2018=7
+  mortes_violentas | ES | policiais civis e militares vitimas de c | 2024 | 2023-2024=1, 2024-2025=0
+  mortes_violentas | MS | policiais civis e militares vitimas de c | 2024 | 2023-2024=0, 2024-2025=1
+  roubo_furto_celular | MS | roubo de celulares | 2023 | 2022-2023=1129, 2023-2024=2317
+  roubo_furto_celular | PB | roubo de celulares | 2021 | 2020-2021=1386, 2021-2022=4397
+  roubo_furto_celular | PB | roubo e furto de celulares | 2021 | 2020-2021=1789, 2021-2022=4800
+  roubo_furto_celular | RO | furto de celulares | 2022 | 2021-2022=2091, 2022-2023=6778
+  roubo_furto_celular | RO | roubo de celulares | 2021 | 2020-2021=6051, 2021-2022=2992
+  roubo_furto_celular | RO | roubo de celulares | 2022 | 2021-2022=3488, 2022-2023=9776
+  roubo_furto_celular | RO | roubo e furto de celulares | 2022 | 2021-2022=5579, 2022-2023=16554
+  roubo_furto_celular | RR | roubo de celulares | 2021 | 2020-2021=1072, 2021-2022=2316
+  roubos | AC | roubo de carga | 2023 | 2022-2023=0, 2023-2024=2
+  roubos | AM | roubo a instituicao financeira | 2020 | 2019-2020=91, 2020-2021=3
+  roubos | AM | roubo de carga | 2016 | 2015-2016=0, 2016-2017=10
+  roubos | AM | roubo de carga | 2018 | 2017-2018=5, 2018-2019=0
+  roubos | AM | roubo de carga | 2021 | 2020-2021=33, 2021-2022=12
+  roubos | AP | roubo a instituicao financeira | 2022 | 2021-2022=6, 2022-2023=0
+  roubos | BA | roubo a instituicao financeira | 2020 | 2019-2020=5, 2020-2021=17
+  roubos | CE | roubo a transeunte | 2018 | 2017-2018=193, 2018-2019=46400
+  roubos | DF | roubo a instituicao financeira | 2017 | 2016-2017=2, 2017-2018=8
+  roubos | DF | roubo a instituicao financeira | 2019 | 2018-2019=2, 2019-2020=0
+  roubos | ES | roubo (total) | 2018 | 2017-2018=20873, 2018-2019=47994
+  roubos | ES | roubo a instituicao financeira | 2019 | 2018-2019=11, 2019-2020=40
+  roubos | ES | roubo a transeunte | 2018 | 2017-2018=12533, 2018-2019=32233
+  roubos | ES | roubo de carga | 2018 | 2017-2018=13, 2018-2019=36
+  roubos | MA | roubo a instituicao financeira | 2017 | 2016-2017=74, 2017-2018=12
+  roubos | MA | roubo a instituicao financeira | 2018 | 2017-2018=8, 2018-2019=45
+  roubos | MA | roubo de carga | 2022 | 2021-2022=36, 2022-2023=145
+  roubos | MS | roubo a instituicao financeira | 2019 | 2018-2019=6, 2019-2020=1
+  roubos | MS | roubo a instituicao financeira | 2024 | 2023-2024=0, 2024-2025=4
+  roubos | MS | roubo de carga | 2016 | 2015-2016=1, 2016-2017=0
+  roubos | MS | roubo de carga | 2021 | 2020-2021=1, 2021-2022=14
+  roubos | PA | roubo a estabelecimento comercial | 2024 | 2023-2024=740, 2024-2025=2035
+  roubos | PA | roubo a instituicao financeira | 2018 | 2017-2018=78, 2018-2019=34
+  roubos | PA | roubo a instituicao financeira | 2020 | 2019-2020=104, 2020-2021=5
+  roubos | PB | roubo a instituicao financeira | 2016 | 2015-2016=103, 2016-2017=3
+  roubos | PB | roubo de carga | 2016 | 2015-2016=0, 2016-2017=2
+  roubos | PE | roubo a instituicao financeira | 2016 | 2015-2016=27, 2016-2017=64
+  roubos | PI | roubo a instituicao financeira | 2018 | 2017-2018=8, 2018-2019=21
+  roubos | PI | roubo a transeunte | 2021 | 2020-2021=4119, 2021-2022=14238
+  roubos | PI | roubo de carga | 2021 | 2020-2021=8, 2021-2022=17
+  roubos | RJ | roubo a instituicao financeira | 2016 | 2015-2016=73, 2016-2017=148
+  roubos | RN | roubo a instituicao financeira | 2023 | 2022-2023=0, 2023-2024=2
+  roubos | RN | roubo de carga | 2023 | 2022-2023=5, 2023-2024=27
+  roubos | RO | roubo a estabelecimento comercial | 2017 | 2016-2017=1378, 2017-2018=206
+  roubos | RO | roubo a instituicao financeira | 2020 | 2019-2020=52, 2020-2021=2
+  roubos | RO | roubo a residencia | 2017 | 2016-2017=2156, 2017-2018=341
+  roubos | RO | roubo de carga | 2017 | 2016-2017=0, 2017-2018=2
+  roubos | RR | roubo de carga | 2022 | 2021-2022=0, 2022-2023=6
+  roubos | RS | roubo a instituicao financeira | 2017 | 2016-2017=62, 2017-2018=207
+  roubos | RS | roubo a instituicao financeira | 2018 | 2017-2018=218, 2018-2019=80
+  roubos | RS | roubo a instituicao financeira | 2020 | 2019-2020=9, 2020-2021=48
+  roubos | RS | roubo a instituicao financeira | 2021 | 2020-2021=41, 2021-2022=13
+  roubos | RS | roubo de carga | 2016 | 2015-2016=1202, 2016-2017=354
+  roubos | RS | roubo de carga | 2017 | 2016-2017=434, 2017-2018=1358
+  roubos | RS | roubo de carga | 2019 | 2018-2019=1025, 2019-2020=304
+  roubos | SC | roubo a instituicao financeira | 2018 | 2017-2018=34, 2018-2019=12
+  roubos | SE | roubo a instituicao financeira | 2020 | 2019-2020=1, 2020-2021=0
+  roubos | TO | roubo a instituicao financeira | 2022 | 2021-2022=13, 2022-2023=3
+  roubos | TO | roubo a transeunte | 2022 | 2021-2022=740, 2022-2023=1517
+
+MEDIDAS PADRONIZADAS (medida | tipo | anos | UFs)
+
+estelionato
+  - estelionato | absoluto | 2018-2025 | 28
+  - estelionato | taxa | 2018-2025 | 28
+  - estelionato por meio eletronico | absoluto | 2018-2025 | 25
+  - estelionato por meio eletronico | taxa | 2018-2025 | 25
+
+estupro
+  - estupro | absoluto | 2015-2017 | 28
+  - estupro | taxa | 2015-2017 | 28
+  - estupro e estupro de vulneravel | estupro | absoluto | 2019-2025 | 28
+  - estupro e estupro de vulneravel | estupro | taxa | 2019-2025 | 28
+  - estupro e estupro de vulneravel | estupro de vulneravel | absoluto | 2019-2025 | 28
+  - estupro e estupro de vulneravel | estupro de vulneravel | taxa | 2019-2025 | 28
+  - estupro e estupro de vulneravel | estupro e estupro de vulneravel | absoluto | 2019-2024 | 28
+  - estupro e estupro de vulneravel | estupro e estupro de vulneravel | taxa | 2019-2024 | 28
+  - estupro e estupro de vulneravel | somente vitimas mulheres | absoluto | 2018-2019 | 27
+  - estupro e estupro de vulneravel | somente vitimas mulheres | taxa | 2018-2019 | 27
+  - estupro e estupro de vulneravel | total de estupros | absoluto | 2024-2025 | 28
+  - estupro e estupro de vulneravel | total de estupros | taxa | 2024-2025 | 28
+  - estupro e estupro de vulneravel | total de vitimas | absoluto | 2018-2019 | 28
+  - estupro e estupro de vulneravel | total de vitimas | taxa | 2018-2019 | 28
+  - estupro | somente vitimas mulheres | absoluto | 2017-2018 | 24
+  - estupro | somente vitimas mulheres | taxa | 2017-2018 | 24
+  - estupro | total de vitimas | absoluto | 2017-2018 | 28
+  - estupro | total de vitimas | taxa | 2017-2018 | 28
+  - tentativa de estupro | absoluto | 2015-2019 | 28
+  - tentativa de estupro | taxa | 2015-2019 | 28
+
+feminicidio
+  - feminicidios | absoluto | 2016-2025 | 28
+  - feminicidios | taxa | 2016-2025 | 28
+  - homicidios | vitimas mulheres | absoluto | 2016-2025 | 28
+  - homicidios | vitimas mulheres | taxa | 2016-2025 | 28
+  - proporcao de feminicidios em relacao aos homicidios de mulheres | percentual | 2016-2025 | 28
+
+homicidio_doloso
+  - ocorrencias | absoluto | 2015-2025 | 28
+  - ocorrencias | taxa | 2015-2025 | 28
+  - vitimas | absoluto | 2015-2025 | 28
+  - vitimas | taxa | 2015-2025 | 28
+
+latrocinio
+  - ocorrencias | absoluto | 2015-2025 | 28
+  - ocorrencias | taxa | 2015-2025 | 28
+  - vitimas | absoluto | 2015-2025 | 28
+  - vitimas | taxa | 2015-2025 | 28
+
+letalidade_policial
+  - mortes decorrentes de intervencoes de policiais civis em servico | absoluto | 2015-2025 | 27
+  - mortes decorrentes de intervencoes de policiais civis fora de servico | absoluto | 2015-2025 | 26
+  - mortes decorrentes de intervencoes de policiais militares em servico | absoluto | 2015-2025 | 27
+  - mortes decorrentes de intervencoes de policiais militares fora de serv | absoluto | 2015-2025 | 25
+  - total | absoluto | 2015-2025 | 28
+  - total | taxa | 2015-2025 | 28
+
+mortes_violentas
+  - crimes violentos letais intencionais - cvli | homicidio doloso | absoluto | 2018-2025 | 28
+  - crimes violentos letais intencionais - cvli | latrocinio | absoluto | 2018-2025 | 28
+  - crimes violentos letais intencionais - cvli | lesao corporal seguida d | absoluto | 2018-2025 | 28
+  - morte decorrente de intervencao policial (em servico e fora de servico | absoluto | 2018-2025 | 28
+  - mortes violentas intencionais - mvi | absoluto | 2018-2025 | 28
+  - mortes violentas intencionais - mvi | taxa | 2018-2025 | 28
+  - policiais civis e militares vitimas de cvli | absoluto | 2018-2025 | 28
+
+roubo_furto_celular
+  - furto de celulares | absoluto | 2018-2025 | 28
+  - furto de celulares | taxa | 2018-2025 | 28
+  - roubo de celulares | absoluto | 2018-2025 | 28
+  - roubo de celulares | taxa | 2018-2025 | 28
+  - roubo e furto de celulares | absoluto | 2018-2025 | 28
+  - roubo e furto de celulares | taxa | 2018-2025 | 28
+
+roubo_furto_veiculos
+  - furto de veiculo | absoluto | 2015-2025 | 28
+  - furto de veiculo | taxa | 2015-2025 | 28
+  - roubo de veiculo | absoluto | 2015-2025 | 28
+  - roubo de veiculo | taxa | 2015-2025 | 28
+  - roubo e furto de veiculo | absoluto | 2015-2025 | 28
+  - roubo e furto de veiculo | taxa | 2015-2025 | 28
+
+roubos
+  - roubo (total) | absoluto | 2016-2025 | 28
+  - roubo (total) | taxa | 2016-2025 | 28
+  - roubo a estabelecimento comercial | absoluto | 2016-2025 | 28
+  - roubo a estabelecimento comercial | taxa | 2016-2025 | 28
+  - roubo a instituicao financeira | absoluto | 2015-2025 | 28
+  - roubo a instituicao financeira | taxa | 2015-2025 | 28
+  - roubo a residencia | absoluto | 2016-2025 | 28
+  - roubo a residencia | taxa | 2016-2025 | 28
+  - roubo a transeunte | absoluto | 2016-2025 | 28
+  - roubo a transeunte | taxa | 2016-2025 | 28
+  - roubo de carga | absoluto | 2015-2025 | 28
+  - roubo de carga | taxa | 2015-2025 | 28
+
+serie_historica_mvi
+  - mortes violentas intencionais - mvi | absoluto | 2011-2025 | 28
+  - mortes violentas intencionais - mvi | taxa | 2011-2025 | 28

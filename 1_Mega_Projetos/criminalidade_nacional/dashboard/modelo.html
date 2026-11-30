@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="claro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Criminalidade Nacional</title>
+<style>
+/*ESTILO*/
+</style>
+</head>
+<body>
+<header class="topo">
+  <div>
+    <h1>Criminalidade Nacional</h1>
+    <p class="subtitulo">Compare os estados brasileiros por indicador e por ano</p>
+  </div>
+  <button id="botaoTema" class="botao-tema" type="button">Tema escuro</button>
+</header>
+
+<main>
+  <section class="controles">
+    <label class="campo">Indicador
+      <select id="selIndicador"></select>
+    </label>
+    <div class="campo">Medida
+      <div class="grupo-botoes" id="grupoMedida">
+        <button type="button" data-medida="taxa" class="ativo">Taxa (por 100 mil)</button>
+        <button type="button" data-medida="absoluto">Número absoluto</button>
+      </div>
+    </div>
+    <div class="campo">Ano
+      <div class="grupo-botoes" id="grupoAnos"></div>
+    </div>
+  </section>
+
+  <p class="nota" id="notaIndicador"></p>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section class="painel">
+    <div class="cartao">
+      <h2 id="tituloMapa"></h2>
+      <div id="mapa"></div>
+      <div class="legenda">
+        <span id="legMin"></span>
+        <div class="barra-legenda"></div>
+        <span id="legMax"></span>
+      </div>
+    </div>
+    <div class="cartao">
+      <h2 id="tituloRanking"></h2>
+      <p class="nota" id="notaRanking"></p>
+      <div id="ranking"></div>
+    </div>
+  </section>
+
+  <section class="cartao">
+  <h2>Comparação de estados ao longo dos anos</h2>
+  <p class="nota">Clique em até 3 estados no mapa ou no ranking. Clique de novo para remover.</p>
+    <div class="legenda-linhas" id="legendaLinhas"></div>
+    <div id="grafLinha"></div>
+    <p class="resumo" id="textoDetalhe"></p>
+  </section>
+</main>
+
+<footer>
+  <p>Fonte dos dados: Anuário Brasileiro de Segurança Pública, Fórum Brasileiro de Segurança Pública (edições 2015-2016 a 2024-2025), extraídos em 29/11/2026. Contornos dos estados: IBGE.</p>
+  <p><strong>Metodologia e limitações</strong></p>
+  <p>Os números são ocorrências registradas pela polícia. Eles não representam todos os crimes que aconteceram, porque crimes não comunicados não entram, principalmente furtos e violência sexual.</p>
+  <p>As taxas seguem a base publicada pelo Anuário: por 100 mil habitantes na maioria dos indicadores, por 100 mil mulheres no feminicídio e por 100 mil veículos nos indicadores de veículos.</p>
+  <p>Celulares e veículos: os valores são ocorrências, e não a quantidade de aparelhos ou de veículos.</p>
+  <p>Mortes violentas intencionais incluem homicídio doloso, latrocínio, lesão corporal seguida de morte e mortes por intervenção policial. O estupro soma vítimas de estupro e estupro de vulnerável (definição usada desde 2018).</p>
+  <p>Os estados classificam os roubos de formas diferentes. Por isso, os tipos de roubo (transeunte, residência e comércio) não são comparáveis entre estados como o roubo total. O ranking e a soma de vários anos são cálculos do próprio painel.</p>
+  <p>Quando um ano aparece em mais de uma edição do Anuário, usa-se a mais recente. O sinal "!" marca valores que mudam mais de 50% entre edições.</p>
+</footer>
+
+<div id="dica" class="dica" hidden></div>
+
+<script>
+/*DADOS*/
+</script>
+<script>
+/*SCRIPT*/
+</script>
+</body>
+</html>
