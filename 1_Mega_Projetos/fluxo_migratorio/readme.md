@@ -12,8 +12,6 @@ Este projeto é um experimento de **desenvolvimento No-Code assistido por Inteli
 
 ## 📸 Visual do Painel
 
-## 📸 Visual do Painel
-
 O dashboard é 100% interativo. Clique na imagem abaixo para abrir o painel no navegador.
 
 [![Visual do Painel](./Dashboard.png)](https://matheusbarbosadados.github.io/portfolio-dados/1_Mega_Projetos/fluxo_migratorio/index.html)
@@ -73,6 +71,6 @@ Os dados utilizados são públicos e oficiais, extraídos diretamente dos relat�
 
 ## 👨‍💻 Autor
 
-**Matheus**
+**Matheus Barbosa**
 * Estudante de Banco de Dados focado em Engenharia de Dados e BI.
 * Este projeto faz parte do portfólio de dashboards executivos, explorando a fronteira entre Análise de Dados e Inteligência Artificial Generativa.
