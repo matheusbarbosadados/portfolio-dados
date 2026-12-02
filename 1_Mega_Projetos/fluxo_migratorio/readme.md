@@ -12,10 +12,14 @@ Este projeto é um experimento de **desenvolvimento No-Code assistido por Inteli
 
 ## 📸 Visual do Painel
 
-O dashboard é 100% interativo. Para visualizá-lo, basta abrir o arquivo `index.html` no seu navegador. 
+## 📸 Visual do Painel
 
-*(Aqui você pode colocar o print da tela inteira que você tirou, salvando a imagem na pasta como `painel.png`)*
-`![Visual do Painel](./painel.png)`
+O dashboard é 100% interativo. Clique na imagem abaixo para abrir o painel no navegador.
+
+[![Visual do Painel](./Dashboard.png)](https://matheusbarbosadados.github.io/portfolio-dados/1_Mega_Projetos/fluxo_migratorio/index.html)
+
+- **Versão interativa no navegador (via GitHub Pages):** [Abrir Painel Interativo](https://matheusbarbosadados.github.io/portfolio-dados/1_Mega_Projetos/fluxo_migratorio/index.html)
+- **Código do arquivo no repositório:** [Ver index.html](https://github.com/matheusbarbosadados/portfolio-dados/blob/main/1_Mega_Projetos/fluxo_migratorio/index.html)
 
 ---
 
