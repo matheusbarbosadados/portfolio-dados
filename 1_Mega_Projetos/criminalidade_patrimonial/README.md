@@ -12,7 +12,7 @@ Projeto de Análise de Dados e visualização executiva dos registros de furtos,
 
 ## 📸 Visual do Painel - Simples (Gemini)
 
-![Painel da Criminalidade no Rio de Janeiro](./Dashboard.png)
+[![Painel da Criminalidade no Rio de Janeiro](./Dashboard.png)](https://matheusbarbosadados.github.io/portfolio-dados/1_Mega_Projetos/criminalidade_patrimonial/index.html)
 
 ## Visual do Painel (Interativo) - HTML/CSS/JS
 
