@@ -40,6 +40,8 @@ O projeto combina **Python para o tratamento dos dados** e **IA generativa como 
 3. **Conferência dos números:** os dados de pesquisas (OCDE, FGV, Challenger, Cetic.br, Mobile Time) foram conferidos nas próprias fontes antes de entrar nos painéis.
 4. **Geração dos dashboards:** scripts Python leem o JSON e escrevem os arquivos `index1.html` (Dashboard 1) e `index2.html` (Dashboard 2), cada um em um único arquivo, responsivo e com Dark Mode.
 
+> 🤝 **Desenvolvimento com IA:** este projeto foi construído em parceria com IA generativa. O **Claude** (Anthropic) e o **DeepSeek** ajudaram na estrutura dos painéis, na tradução das ocupações e na redação dos textos. A escolha das fontes, a conferência dos números nos documentos originais, as correções e a análise final foram feitas por mim.
+
 ---
 
 ## 🧩 O que os Painéis Mostram
