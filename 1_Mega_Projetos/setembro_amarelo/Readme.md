@@ -50,6 +50,8 @@ O fluxo de trabalho reuniu boas práticas de engenharia de dados com o suporte a
 
 3. **Construção do Dashboard (`3_gerar_dashboard.py`):**
    * Script Python responsável por ler os dados tratados, consolidar métricas de KPI e estruturar dinamicamente os gráficos interativos do Plotly em uma interface HTML com alternância de tema gráfico em tempo real (Light/Dark).
+  
+> 🤝 **Desenvolvimento com IA:** este projeto foi construído em parceria com IA generativa. O **Claude** me auxilou na estrutura dos painéis, na tradução das ocupações e na redação dos textos. A escolha das fontes, a conferência dos números nos documentos originais, as correções e a análise final foram feitas por mim.
 ---
 
 [![Preview do Dashboard Interativo](./dashboard.png)](https://matheusbarbosadados.github.io/portfolio-dados/1_mega_projetos/datasus_mortalidade/index.html)
@@ -79,3 +81,11 @@ O fluxo de trabalho reuniu boas práticas de engenharia de dados com o suporte a
 ├── 3_gerar_dashboard.py     # Script gerador do dashboard interativo HTML
 ├── index.html               # Aplicação web estática com o painel final
 └── README.md                # Documentação técnica do projeto
+```
+
+## 👨‍💻 Autor
+
+**Matheus Barbosa**
+* Estudante de Banco de Dados focado em Analise e Banco de Dados + BI.
+* Este projeto faz parte do portfólio de dashboards executivos, explorando a combinação entre Python, Análise de Dados e Inteligência Artificial Generativa.
+ 
