@@ -30,6 +30,9 @@ A premissa do projeto foi testar o limite da 4ª Forma de gerar dashboards (No-C
 3. **Prompt Engineering:** Estruturação lógica para que a IA interpretasse os dados, sugerisse as melhores visualizações (gráficos de linha, barras e KPIs) e gerasse o código HTML/CSS/JS.
 4. **Geração do Código:** A IA gerou um arquivo único (`index.html`) com Chart.js embutido, responsivo e com Dark Mode.
 
+> 🤝 **Desenvolvimento com IA:** este projeto foi construído em parceria com IA generativa. O **DeepSeek** ajudou na estrutura dos painéis, na tradução das ocupações e na redação dos textos. A escolha das fontes, a conferência dos números nos documentos originais, as correções e a análise final foram feitas por mim.
+
+
 ---
 
 ## 🔗 Fonte dos Dados
