@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impacto da IA no Mercado de Trabalho</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // O tema passa a seguir o botão da página, e não o tema do Windows
+    tailwind.config = { darkMode: 'class' };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0"></script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+    }
+    .dark {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: #334155;
+    }
+    body { background-color: var(--bg); color: var(--text); transition: background-color 0.3s, color 0.3s; font-family: 'Segoe UI', system-ui, sans-serif; }
+    .card-bg { background-color: var(--card); border: 1px solid var(--border); transition: background-color 0.3s; }
+    .text-muted { color: var(--text-muted); }
+    .lista-bg { background-color: var(--bg); color: var(--text); border: 1px solid var(--border); }
+    .custom-scrollbar::-webkit-scrollbar { width: 6px; height: 6px; }
+    .custom-scrollbar::-webkit-scrollbar-thumb { background: var(--text-muted); border-radius: 3px; }
+  </style>
+</head>
+<body class="p-4 md:p-6 min-h-screen custom-scrollbar">
+
+  <header class="flex flex-col lg:flex-row lg:items-center justify-between pb-6 border-b border-slate-200 dark:border-slate-800 gap-4 mb-6">
+    <div>
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-3 h-3 rounded-full bg-cyan-500 animate-pulse"></span>
+        <h1 class="text-xl md:text-2xl font-bold tracking-wide">IMPACTO DA IA NO MERCADO DE TRABALHO</h1>
+      </div>
+      <p class="text-xs md:text-sm text-muted mt-1">Profissões expostas e o comportamento dos jovens brasileiros</p>
+    </div>
+    <div class="flex items-center gap-4">
+      <p class="text-xs text-muted hidden md:block">OIT, FGV, OCDE, Cetic.br, Mobile Time</p>
+      <button id="themeToggle" class="card-bg px-4 py-2 rounded-lg text-sm font-semibold hover:opacity-80 transition">
+        Alternar Tema
+      </button>
+    </div>
+  </header>
+
+  <section class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+    <div class="card-bg p-4 rounded-xl border-l-4 border-red-500">
+      <span class="text-xs font-semibold text-muted uppercase tracking-wider">Profissão Mais Exposta</span>
+      <div class="text-lg md:text-xl font-bold text-red-500 mt-1">Digitadores de Dados</div>
+      <span class="text-[10px] text-muted">Score 0,70 (escala 0-1)</span>
+    </div>
+    <div class="card-bg p-4 rounded-xl border-l-4 border-emerald-500">
+      <span class="text-xs font-semibold text-muted uppercase tracking-wider">Profissão Menos Exposta</span>
+      <div class="text-lg md:text-xl font-bold text-emerald-500 mt-1">Pedreiros</div>
+      <span class="text-[10px] text-muted">Score 0,09 (escala 0-1)</span>
+    </div>
+    <div class="card-bg p-4 rounded-xl border-l-4 border-yellow-500">
+      <span class="text-xs font-semibold text-muted uppercase tracking-wider">A IA está demitindo?</span>
+      <div class="text-lg md:text-xl font-bold text-yellow-500 mt-1">Cerca de 1%</div>
+      <span class="text-[10px] text-muted">das empresas que usam IA reduziram o quadro tendo a IA como motivo principal (OCDE)</span>
+    </div>
+  </section>
+
+  <section class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+    <div class="card-bg p-4 rounded-xl">
+      <h2 class="text-base font-bold mb-1">Profissões Mais Expostas à IA</h2>
+      <p class="text-xs text-muted mb-1">Escala de 0 a 1: quanto maior, maior a exposição das tarefas à automação.</p>
+      <p class="text-xs text-slate-500 mb-4">Fonte: OIT (2025).</p>
+      <div class="h-[500px]">
+        <canvas id="chartTop"></canvas>
+      </div>
+    </div>
+    <div class="card-bg p-4 rounded-xl">
+      <h2 class="text-base font-bold mb-1">Profissões Menos Expostas à IA</h2>
+      <p class="text-xs text-muted mb-1">Escala de 0 a 1: quanto menor, menor a exposição das tarefas à automação.</p>
+      <p class="text-xs text-slate-500 mb-4">Fonte: OIT (2025).</p>
+      <div class="h-[500px]">
+        <canvas id="chartBottom"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <section class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+    <div class="card-bg p-4 rounded-xl flex flex-col">
+      <h2 class="text-base font-bold mb-1">Distribuição por Nível de Exposição</h2>
+      <p class="text-xs text-muted mb-1">Clique nas barras para ver as profissões.</p>
+      <p class="text-xs text-slate-500 mb-4">Fonte: OIT (2025).</p>
+      <div class="h-64">
+        <canvas id="chartDistribuicao"></canvas>
+      </div>
+      <div id="listaProfissoes" class="lista-bg mt-4 p-3 rounded-lg text-sm max-h-64 overflow-y-auto custom-scrollbar hidden">
+        <!-- Lista preenchida via JS -->
+      </div>
+    </div>
+
+    <div class="card-bg p-4 rounded-xl flex flex-col">
+      <h2 class="text-base font-bold mb-1">O Impacto Real no Emprego</h2>
+      <p class="text-xs text-slate-500 mb-4">Fontes: OCDE (2026), FGV (2026), Challenger Gray (2026).</p>
+
+      <div class="bg-emerald-50 dark:bg-emerald-900/20 p-4 rounded-lg mb-3 flex items-center gap-4 w-full max-w-sm mx-auto">
+        <div class="text-4xl font-bold text-emerald-600 dark:text-emerald-400">39%</div>
+        <div class="text-sm text-muted">das empresas que usam IA <strong>aumentaram</strong> o quadro (não necessariamente por causa da IA)</div>
+      </div>
+
+      <div class="bg-red-50 dark:bg-red-900/20 p-4 rounded-lg mb-3 flex items-center gap-4 w-full max-w-sm mx-auto">
+        <div class="text-4xl font-bold text-red-600 dark:text-red-400">11%</div>
+        <div class="text-sm text-muted">das empresas que usam IA <strong>reduziram</strong> o quadro. Só 9% delas apontam a IA como causa principal (cerca de 1% do total)</div>
+      </div>
+
+      <div class="mt-8 w-full bg-yellow-50 dark:bg-yellow-900/20 p-4 rounded-lg text-sm text-left  text-black dark:text-white border border-yellow-200 dark:border-yellow-800 space-y-2"> </p>
+        <p><strong>Alerta FGV (2026):</strong>
+        <p> No Brasil, jovens de 18 a 29 anos em ocupações mais expostas à IA tiveram queda relativa na chance de estar ocupado e na renda.</p>
+        <p>Entre 30 e 59 anos, o efeito é próximo de zero.</p>
+        <p>Nos EUA, a Challenger registrou 193.226 cortes anunciados citando IA como motivo desde 2023.</p>
+      </div>
+  </section>
+
+  <section class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+    <div class="card-bg p-4 rounded-xl">
+      <h2 class="text-base font-bold mb-1">Ferramentas de IA por Faixa Etária</h2>
+      <p class="text-xs text-slate-500 mb-4">Fonte: Cetic.br - Painel TIC 2025.</p>
+      <div class="h-80">
+        <canvas id="chartFerramentas"></canvas>
+      </div>
+    </div>
+    <div class="card-bg p-4 rounded-xl">
+      <h2 class="text-base font-bold mb-1">Evolução do Uso do ChatGPT</h2>
+      <p class="text-xs text-slate-500 mb-4">Fonte: Mobile Time/Opinion Box (2024-2025).</p>
+      <div class="h-80">
+        <canvas id="chartEvolucao"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <footer class="mt-8 text-center text-muted text-xs max-w-4xl mx-auto leading-relaxed border-t border-slate-200 dark:border-slate-800 pt-6">
+    <p><strong>Nota metodológica:</strong> O índice da OIT (2025) mede o potencial de automação de tarefas, não a substituição integral da profissão. A OCDE (2026) ouviu 8 mil empresas e 22 mil trabalhadores em 13 países da OCDE, sem o Brasil. O número da Challenger conta cortes anunciados por empresas dos EUA que citam a IA como motivo. Não são demissões confirmadas e não incluem vagas que deixaram de ser abertas. O estudo da FGV mostra associação, não prova causa, e o autor afirma que não há colapso generalizado do emprego. Os dados de uso de ferramentas variam conforme o recorte de cada pesquisa (Cetic.br e Mobile Time).</p>
+    <p class="mt-3">Desenvolvido por Matheus Barbosa | Projeto Python + IA |
+      <a href="https://github.com/matheusbarbosadados" target="_blank" class="text-cyan-600 hover:underline">Acesse meu GitHub</a>
+    </p>
+  </footer>
+
+  <script>
+    const dados = {"top15": [{"ISCO_08": 4132, "titulo_pt": "Digitadores de Dados", "mean_score_2025": 0.7, "nivel": "Exposição Alta"}, {"ISCO_08": 4131, "titulo_pt": "Datilógrafos e Operadores de Texto", "mean_score_2025": 0.65, "nivel": "Exposição Alta"}, {"ISCO_08": 4311, "titulo_pt": "Auxiliares de Contabilidade", "mean_score_2025": 0.64, "nivel": "Exposição Alta"}, {"ISCO_08": 4312, "titulo_pt": "Auxiliares de Estatística e Finanças", "mean_score_2025": 0.64, "nivel": "Exposição Alta"}, {"ISCO_08": 3311, "titulo_pt": "Corretores de Valores e Finanças", "mean_score_2025": 0.63, "nivel": "Exposição Alta"}, {"ISCO_08": 4419, "titulo_pt": "Apoio Administrativo Não Classificado", "mean_score_2025": 0.63, "nivel": "Exposição Alta"}, {"ISCO_08": 2413, "titulo_pt": "Analistas Financeiros", "mean_score_2025": 0.62, "nivel": "Exposição Alta"}, {"ISCO_08": 4313, "titulo_pt": "Auxiliares de Folha de Pagamento", "mean_score_2025": 0.61, "nivel": "Exposição Alta"}, {"ISCO_08": 5244, "titulo_pt": "Vendedores de Contact Center", "mean_score_2025": 0.61, "nivel": "Exposição Alta"}, {"ISCO_08": 2513, "titulo_pt": "Desenvolvedores Web e Multimídia", "mean_score_2025": 0.6, "nivel": "Exposição Alta"}, {"ISCO_08": 3312, "titulo_pt": "Agentes de Crédito e Empréstimos", "mean_score_2025": 0.6, "nivel": "Exposição Alta"}, {"ISCO_08": 4110, "titulo_pt": "Escriturários de Escritório", "mean_score_2025": 0.6, "nivel": "Exposição Alta"}, {"ISCO_08": 4416, "titulo_pt": "Auxiliares de Pessoal", "mean_score_2025": 0.6, "nivel": "Exposição Alta"}, {"ISCO_08": 2643, "titulo_pt": "Tradutores e Intérpretes", "mean_score_2025": 0.59, "nivel": "Exposição Alta"}, {"ISCO_08": 4120, "titulo_pt": "Secretários (Geral)", "mean_score_2025": 0.58, "nivel": "Exposição Alta"}], "bottom15": [{"ISCO_08": 7112, "titulo_pt": "Pedreiros", "mean_score_2025": 0.09, "nivel": "Não Exposto"}, {"ISCO_08": 7119, "titulo_pt": "Trabalhadores de Estrutura de Edifícios", "mean_score_2025": 0.09, "nivel": "Não Exposto"}, {"ISCO_08": 7133, "titulo_pt": "Limpadores de Estruturas de Edifícios", "mean_score_2025": 0.09, "nivel": "Não Exposto"}, {"ISCO_08": 9122, "titulo_pt": "Lavadores de Veículos", "mean_score_2025": 0.09, "nivel": "Não Exposto"}, {"ISCO_08": 9312, "titulo_pt": "Trabalhadores de Engenharia Civil", "mean_score_2025": 0.09, "nivel": "Não Exposto"}, {"ISCO_08": 9313, "titulo_pt": "Trabalhadores de Construção Civil", "mean_score_2025": 0.09, "nivel": "Não Exposto"}, {"ISCO_08": 9611, "titulo_pt": "Coletores de Lixo e Recicláveis", "mean_score_2025": 0.09, "nivel": "Não Exposto"}, {"ISCO_08": 9613, "titulo_pt": "Varredores de Rua", "mean_score_2025": 0.09, "nivel": "Não Exposto"}, {"ISCO_08": 7114, "titulo_pt": "Acabadores de Concreto", "mean_score_2025": 0.1, "nivel": "Não Exposto"}, {"ISCO_08": 7122, "titulo_pt": "Assentadores de Pisos e Azulejos", "mean_score_2025": 0.1, "nivel": "Não Exposto"}, {"ISCO_08": 9129, "titulo_pt": "Outros Trabalhadores de Limpeza", "mean_score_2025": 0.1, "nivel": "Não Exposto"}, {"ISCO_08": 7113, "titulo_pt": "Pedreiros de Pedra, Cortadores, Fendedores e Entalhadores de Pedra", "mean_score_2025": 0.11, "nivel": "Não Exposto"}, {"ISCO_08": 7123, "titulo_pt": "Gesseiros", "mean_score_2025": 0.11, "nivel": "Não Exposto"}, {"ISCO_08": 7214, "titulo_pt": "Preparadores e Montadores de Estruturas Metálicas", "mean_score_2025": 0.11, "nivel": "Não Exposto"}, {"ISCO_08": 7535, "titulo_pt": "Curtidores e Preparadores de Peles", "mean_score_2025": 0.11, "nivel": "Não Exposto"}], "distribuicao": {"Não Exposto": 227, "Exposição Mínima": 84, "Exposição Média": 61, "Exposição Alta": 51}, "profissoes_por_nivel": {"Não Exposto": ["Acabadores de Concreto", "Acompanhantes e Criados Pessoais", "Agentes Comunitários de Saúde", "Agentes Funerários e Embalsamadores", "Agentes Penitenciários", "Agricultores de Subsistência", "Agricultores de Subsistência de Culturas e Pecuária Mistas", "Ajudantes de Cozinha", "Alfaiates, Costureiras, Peleteiros e Chapeleiros", "Apicultores e Sericicultores", "Artesãos de Madeira, Cestaria e Materiais Afins", "Artesãos de Têxteis, Couro e Materiais Afins", "Artesãos e Trabalhadores Afins Não Classificados em Outra Parte", "Artistas Criativos e Performáticos Não Classificados em Outra Parte", "Artistas Visuais", "Assentadores de Pisos e Azulejos", "Atendentes de Balcão de Serviços de Alimentação", "Atletas e Jogadores Esportivos", "Audiologistas e Fonoaudiólogos", "Auxiliares de Professores", "Auxiliares de Saúde", "Auxiliares e Terapeutas Dentários", "Avicultores", "Açougueiros, Peixeiros e Preparadores de Alimentos Afins", "Bartenders", "Bombeiros", "Cabeleireiros", "Carpinteiros e Marceneiros de Esquadrias", "Carregadores de Carga", "Ceramistas e Trabalhadores Afins", "Chefes Tradicionais e Líderes de Vilarejos", "Chefs", "Coletores de Lixo e Recicláveis", "Comissários e Atendentes de Viagem", "Condutores de Veículos de Mão e Pedal", "Condutores de Veículos e Máquinas de Tração Animal", "Conservadores de Frutas, Hortaliças e Afins", "Construtores de Casas", "Consultores Agrícolas, Florestais e Pesqueiros", "Controladores de Usinas de Processamento Químico", "Cozinheiros", "Cuidadores de Crianças", "Curtidores e Preparadores de Peles", "Dançarinos e Coreógrafos", "Dentistas", "Educadores da Primeira Infância", "Eletricistas de Edificações e Afins", "Embaladores Manuais", "Encanadores", "Engenheiros Civis", "Engenheiros Eletricistas", "Engenheiros Mecânicos", "Engenheiros de Minas, Metalurgistas e Profissionais Afins", "Engenheiros de Máquinas de Navios", "Esteticistas", "Estofadores e Trabalhadores Afins", "Fabricantes de Laticínios", "Fabricantes e Afinadores de Instrumentos Musicais", "Fabricantes e Reparadores de Instrumentos de Precisão", "Fabricantes, Cortadores, Polidores e Acabadores de Vidro", "Faxineiros e Auxiliares Domésticos", "Faxineiros e Auxiliares em Escritórios, Hotéis e Outros Estabelecimentos", "Faz-tudo", "Ferramenteiros e Trabalhadores Afins", "Ferreiros, Forjadores e Operadores de Prensas de Forjar", "Fumigadores e Outros Controladores de Pragas e Ervas Daninhas", "Gerentes de Políticas e Planejamento", "Gerentes de Produção de Aquicultura e Pesca", "Gesseiros", "Governantas Domésticas", "Impressores", "Inspetores e Associados de Saúde Ambiental e Ocupacional", "Inspetores e Detetives de Polícia", "Instaladores e Reparadores de Linhas Elétricas", "Instaladores e Técnicos de Manutenção de Tecnologia da Informação e Comunicações", "Instrutores de Direção", "Instrutores de Fitness e Recreação e Líderes de Programas", "Isoladores Térmicos", "Jardineiros, Horticultores e Viveiristas", "Joalheiros e Trabalhadores de Metais Preciosos", "Juízes", "Lavadores Manuais", "Lavadores de Veículos", "Legisladores", "Letristas, Pintores Decorativos, Gravadores e Entalhadores", "Limpadores de Estruturas de Edifícios", "Limpadores de Janelas", "Maquinistas de Locomotivas", "Marceneiros e Trabalhadores Afins", "Mecânicos de Ar-Condicionado e Refrigeração", "Mecânicos e Ajustadores Eletricistas", "Mecânicos e Reparadores de Motores de Aeronaves", "Mecânicos e Reparadores de Máquinas Agrícolas e Industriais", "Mecânicos e Reparadores de Veículos Automotores", "Mecânicos e Técnicos de Eletrônica", "Mergulhadores Subaquáticos", "Mineiros e Pedreiros de Pedra", "Modelistas e Cortadores de Vestuário e Afins", "Modelos de Moda e Outros Modelos", "Moldadores e Macheiros de Metal", "Montadores de Cordame e Emendadores de Cabos", "Motoristas de Ônibus e Bonde", "Médicos Especialistas", "Médicos Generalistas", "Músicos, Cantores e Compositores", "Oficiais de Convés e Práticos de Navios", "Operadores de Detonação e Explosivos", "Operadores de Empilhadeiras", "Operadores de Freios, Sinais e Chaves Ferroviárias", "Operadores de Guindastes, Içadores e Equipamentos Afins", "Operadores de Incineradores e Estações de Tratamento de Água", "Operadores de Máquinas Agrícolas e Florestais Móveis", "Operadores de Máquinas a Vapor e Caldeiras", "Operadores de Máquinas de Acabamento, Galvanização e Revestimento de Metais", "Operadores de Máquinas de Alimentos e Produtos Afins", "Operadores de Máquinas de Branqueamento, Tingimento e Limpeza de Tecidos", "Operadores de Máquinas de Calçados e Afins", "Operadores de Máquinas de Costura", "Operadores de Máquinas de Embalagem, Engarrafamento e Rotulagem", "Operadores de Máquinas de Lavanderia", "Operadores de Máquinas de Preparação de Peles e Couro", "Operadores de Máquinas de Preparação, Fiação e Bobinagem de Fibras", "Operadores de Máquinas de Produtos Fotográficos", "Operadores de Máquinas de Produtos Plásticos", "Operadores de Máquinas de Produtos Têxteis, de Pele e Couro Não Classificados em Outra Parte", "Operadores de Máquinas de Produtos de Borracha", "Operadores de Máquinas de Produtos de Cimento, Pedra e Outros Minerais", "Operadores de Máquinas de Produtos de Papel", "Operadores de Máquinas de Tecelagem e Malharia", "Operadores de Máquinas de Terraplenagem e Afins", "Operadores de Usinas de Geração de Energia", "Operadores de Usinas de Processamento de Madeira", "Operadores de Usinas de Processamento de Metais", "Operadores de Usinas de Processamento de Minerais e Pedras", "Operadores de Usinas de Refino de Petróleo e Gás Natural", "Operadores de Usinas de Vidro e Cerâmica", "Operadores de Usinas e Máquinas de Produtos Químicos", "Optometristas e Ópticos Oftálmicos", "Outros Trabalhadores de Limpeza", "Padeiros, Confeiteiros e Fabricantes de Doces", "Pecuaristas de Subsistência", "Pedreiros", "Pedreiros de Pedra, Cortadores, Fendedores e Entalhadores de Pedra", "Perfuradores de Poços e Trabalhadores Afins", "Pescadores de Alto-Mar", "Pescadores de Águas Interiores e Costeiras", "Pescadores, Caçadores, Armadilheiros e Coletores de Subsistência", "Pilotos de Aeronaves e Profissionais Associados", "Pintores a Pistola e Envernizadores", "Pintores de Construção", "Policiais", "Polidores de Metal, Esmerilhadores e Afiadores de Ferramentas", "Preparadores de Fast Food", "Preparadores de Tabaco e Fabricantes de Produtos de Tabaco", "Preparadores e Montadores de Estruturas Metálicas", "Preparadores e Operadores de Máquinas-Ferramenta para Madeira", "Preparadores e Operadores de Máquinas-Ferramenta para Metais", "Produtores de Animais Não Classificados em Outra Parte", "Produtores de Culturas Mistas", "Produtores de Culturas de Campo e Hortaliças", "Produtores de Culturas e Animais Mistos", "Produtores de Gado e Laticínios", "Produtores de Árvores e Arbustos", "Professores de Educação Especial", "Professores do Ensino Fundamental (Anos Iniciais)", "Professores do Ensino Médio", "Profissionais Associados Religiosos", "Profissionais Associados de Medicina Tradicional e Complementar", "Profissionais Associados de Obstetrícia", "Profissionais Paramédicos", "Profissionais Religiosos", "Profissionais de Enfermagem", "Profissionais de Engenharia Não Classificados em Outra Parte", "Profissionais de Saúde Ambiental e Ocupacional e de Higiene", "Profissionais de Saúde Não Classificados em Outra Parte", "Profissionais de Serviço Social e Aconselhamento", "Reparadores de Bicicletas e Similares", "Repositores de Estoque", "Sapateiros e Trabalhadores Afins", "Seguranças", "Separadores de Resíduos", "Soldadores e Oxicortadores", "Supervisores de Construção", "Supervisores de Limpeza e Governança em Escritórios, Hotéis e Outros Estabelecimentos", "Supervisores de Mineração", "Telhadistas", "Tosadores e Cuidadores de Animais de Estimação", "Trabalhadores Braçais da Indústria Não Classificados em Outra Parte", "Trabalhadores Braçais de Fazendas de Culturas e Pecuária Mistas", "Trabalhadores Braçais de Fazendas de Pecuária", "Trabalhadores Braçais de Jardinagem e Horticultura", "Trabalhadores Florestais e Afins", "Trabalhadores de Acabamento e Encadernação Gráfica", "Trabalhadores de Ambulância", "Trabalhadores de Aquicultura", "Trabalhadores de Chapas Metálicas", "Trabalhadores de Construção Civil", "Trabalhadores de Costura, Bordado e Afins", "Trabalhadores de Cuidados Pessoais em Serviços de Saúde Não Classificados em Outra Parte", "Trabalhadores de Engenharia Civil", "Trabalhadores de Estrutura de Edifícios", "Trabalhadores de Mineração", "Trabalhadores de Pesca", "Trabalhadores de Serviços Pessoais Não Classificados em Outra Parte", "Trabalhadores de Serviços de Proteção Não Classificados em Outra Parte", "Trabalhadores de Serviços de Rua e Afins", "Tratadores de Madeira", "Tripulações de Convés de Navios e Trabalhadores Afins", "Técnicos Agrícolas", "Técnicos Florestais", "Técnicos de Equipamentos de Imagem Médica e Terapêuticos", "Técnicos de Mineração e Metalurgia", "Técnicos de Próteses Médicas e Dentárias", "Técnicos e Auxiliares Veterinários", "Técnicos e Auxiliares de Fisioterapia", "Técnicos em Ciências Físicas e Engenharia Não Classificados em Outra Parte", "Técnicos em Ciências Químicas e Físicas", "Técnicos em Engenharia Civil", "Técnicos em Engenharia Elétrica", "Técnicos em Engenharia Mecânica", "Técnicos em Engenharia Química", "Varredores de Rua", "Vendedores Ambulantes", "Vendedores de Comida de Rua", "Veterinários", "Vidraceiros", "Ópticos"], "Exposição Mínima": ["Advogados", "Agentes e Contratadores de Emprego", "Altos Dirigentes de Organizações de Interesse Especial", "Altos Funcionários do Governo", "Arquitetos Paisagistas", "Arquitetos de Edificações", "Astrólogos, Adivinhos e Trabalhadores Afins", "Atores", "Auxiliares de Estoque", "Classificadores e Testadores de Produtos (exceto Alimentos e Bebidas)", "Compradores", "Condutores de Transporte", "Controladores de Processos de Produção de Metais", "Controladores de Tráfego Aéreo", "Corretores de Imóveis e Administradores de Propriedades", "Degustadores e Classificadores de Alimentos e Bebidas", "Desenhistas Técnicos", "Designers de Interiores e Decoradores", "Designers de Produtos e Vestuário", "Dietistas e Nutricionistas", "Diretores Executivos e Presidentes", "Diretores e Produtores de Cinema, Teatro e Afins", "Engenheiros Ambientais", "Engenheiros Industriais e de Produção", "Engenheiros Químicos", "Farmacêuticos", "Fisioterapeutas", "Frentistas", "Garçons", "Gerentes Financeiros", "Gerentes de Bem-Estar Social", "Gerentes de Centros Esportivos, Recreativos e Culturais", "Gerentes de Construção", "Gerentes de Educação", "Gerentes de Mineração", "Gerentes de Pesquisa e Desenvolvimento", "Gerentes de Produção Agropecuária e Florestal", "Gerentes de Produção Industrial", "Gerentes de Publicidade e Relações Públicas", "Gerentes de Recursos Humanos", "Gerentes de Restaurantes", "Gerentes de Serviços Profissionais Não Classificados em Outra Parte", "Gerentes de Serviços de Cuidado Infantil", "Gerentes de Serviços de Saúde", "Gerentes de Serviços para Idosos", "Gerentes de Suprimentos, Distribuição e Afins", "Geólogos e Geofísicos", "Guias de Turismo", "Inspetores de Alfândega e Fronteira", "Montadores Não Classificados em Outra Parte", "Montadores de Equipamentos Elétricos e Eletrônicos", "Montadores de Máquinas Mecânicas", "Motociclistas", "Motoristas de Caminhões Pesados", "Operadores de Usinas de Celulose e Papel", "Outros Professores de Música", "Professores Universitários e do Ensino Superior", "Professores de Educação Profissional", "Professores de Outras Artes", "Professores de Outros Idiomas", "Profissionais Associados de Enfermagem", "Profissionais Associados de Regulação Governamental Não Classificados em Outra Parte", "Profissionais Associados de Saúde Não Classificados em Outra Parte", "Profissionais Associados de Serviço Social", "Profissionais de Administração de Políticas Públicas", "Profissionais de Ensino Não Classificados em Outra Parte", "Profissionais de Medicina Tradicional e Complementar", "Profissionais de Obstetrícia", "Profissionais de Proteção Ambiental", "Profissionais do Direito Não Classificados em Outra Parte", "Químicos", "Supervisores de Lojas", "Supervisores de Produção Industrial", "Trabalhadores Elementares Não Classificados em Outra Parte", "Trabalhadores de Cuidados Pessoais Domiciliares", "Treinadores, Instrutores e Árbitros Esportivos", "Técnicos de Laboratório Médico e de Patologia", "Técnicos de Radiodifusão e Audiovisual", "Técnicos e Auxiliares de Farmácia", "Técnicos em Eletrônica de Segurança do Tráfego Aéreo", "Técnicos em Engenharia Eletrônica", "Técnicos em Engenharia de Telecomunicações", "Urbanistas e Planejadores de Tráfego", "Zeladores"], "Exposição Média": ["Agentes de Serviços Empresariais Não Classificados em Outra Parte", "Analistas de Gestão e Organização", "Analistas de Sistemas", "Arquivistas e Curadores", "Assistentes Médicos", "Auxiliares de Arquivo e Reprografia", "Auxiliares de Biblioteca", "Auxiliares de Produção", "Avaliadores e Peritos de Sinistros", "Biólogos, Botânicos, Zoólogos e Profissionais Afins", "Bookmakers, Crupiês e Trabalhadores de Jogos Afins", "Caixas e Bilheteiros", "Carteiros e Auxiliares de Triagem de Correio", "Cartógrafos e Agrimensores", "Cobradores de Dívidas e Trabalhadores Afins", "Corretores Comerciais", "Demonstradores de Vendas", "Designers Gráficos e Multimídia", "Engenheiros Eletrônicos", "Engenheiros de Telecomunicações", "Especialistas em Métodos de Ensino", "Filósofos, Historiadores e Cientistas Políticos", "Fotógrafos", "Funcionários de Benefícios Sociais do Governo", "Funcionários de Impostos e Tributos do Governo", "Funcionários de Licenciamento do Governo", "Físicos e Astrônomos", "Gerentes de Agências Financeiras e de Seguros", "Gerentes de Comércio Varejista e Atacadista", "Gerentes de Hotel", "Gerentes de Serviços Empresariais e Administração Não Classificados em Outra Parte", "Gerentes de Serviços de TIC", "Gerentes de Vendas e Marketing", "Instrutores de Tecnologia da Informação", "Leituristas de Medidores e Coletores de Máquinas de Venda Automática", "Locutores de Rádio, Televisão e Outras Mídias", "Lojistas", "Motoboys e Entregadores", "Motoristas de Carros, Táxis e Vans", "Organizadores de Conferências e Eventos", "Prestamistas e Agentes de Penhor", "Profissionais Associados de Contabilidade", "Profissionais Associados do Direito e Afins", "Profissionais de Bancos de Dados e Redes Não Classificados em Outra Parte", "Profissionais de Pessoal e Carreira", "Profissionais de Relações Públicas", "Profissionais de Treinamento e Desenvolvimento de Pessoal", "Psicólogos", "Representantes Comerciais", "Sociólogos, Antropólogos e Profissionais Afins", "Supervisores de Escritório", "Trabalhadores de Informação ao Cliente Não Classificados em Outra Parte", "Técnicos de Galerias, Museus e Bibliotecas", "Técnicos de Operações de TIC", "Técnicos de Pré-impressão", "Técnicos de Redes e Sistemas de Computadores", "Técnicos de Suporte ao Usuário de TIC", "Técnicos em Ciências da Vida (exceto Médicos)", "Vendedores Porta a Porta", "Vendedores de Barracas e Feiras", "Vendedores de Loja"], "Exposição Alta": ["Administradores de Sistemas", "Agentes de Crédito e Empréstimos", "Analistas Financeiros", "Apoio Administrativo Não Classificado", "Atendentes de Consultas", "Atendentes de Informação de Central de Contato", "Autores e Escritores Afins", "Auxiliares de Codificação, Revisão e Afins", "Auxiliares de Contabilidade", "Auxiliares de Estatística e Finanças", "Auxiliares de Folha de Pagamento", "Auxiliares de Pessoal", "Auxiliares de Transporte", "Bibliotecários e Profissionais de Informação Afins", "Caixas de Banco e Auxiliares Afins", "Consultores Financeiros e de Investimentos", "Consultores e Auxiliares de Viagem", "Contadores", "Corretores de Valores e Finanças", "Datilógrafos e Operadores de Texto", "Desenvolvedores Web e Multimídia", "Desenvolvedores de Software", "Desenvolvedores e Analistas de Software e Aplicações Não Classificados em Outra Parte", "Despachantes e Agentes de Expedição", "Digitadores de Dados", "Economistas", "Entrevistadores de Pesquisas e Pesquisa de Mercado", "Escribas e Trabalhadores Afins", "Escriturários de Escritório", "Jornalistas", "Matemáticos, Atuários e Estatísticos", "Meteorologistas", "Profissionais Associados de Estatística, Matemática e Afins", "Profissionais de Publicidade e Marketing", "Profissionais de Redes de Computadores", "Profissionais de Vendas Técnicas e Médicas (exceto TIC)", "Profissionais de Vendas de TIC", "Programadores de Aplicações", "Projetistas e Administradores de Bancos de Dados", "Recepcionistas (Geral)", "Recepcionistas de Hotel", "Representantes de Seguros", "Secretários (Geral)", "Secretários Administrativos e Executivos", "Secretários Jurídicos", "Secretários Médicos", "Telefonistas", "Tradutores e Intérpretes", "Técnicos Web", "Técnicos de Registros Médicos e Informações de Saúde", "Vendedores de Contact Center"]}, "extras": {"ferramentas_idade": {"faixas": ["16-24 anos", "25-34 anos", "35-44 anos"], "ChatGPT": [63, 54, 50], "Meta AI (WhatsApp)": [56, 45, 42], "Gemini": [34, 40, 33], "Copilot": [15, 15, 19]}, "evolucao_chatgpt": {"labels": ["Jan/2024", "Jan/2025"], "valores": [34, 56]}, "impacto_emprego": {"ocde_contrataram": 39, "ocde_demitiram": 11, "fgv_ocupados_expostos_milhoes": 30, "fgv_gradiente_maximo_milhoes": 5.2, "fgv_efeito_idade": {"faixas": ["18-29 anos", "30-44 anos", "45-59 anos"], "valores": [-4.5, 0.0, 0.0]}}}};
+
+    // Configuração para usar o plugin de rótulos
+    Chart.register(ChartDataLabels);
+
+    // Funções de tema (usadas pelos rótulos, que mudam de cor conforme o tema)
+    const ehEscuro = () => document.documentElement.classList.contains('dark');
+    const corRotulo = () => ehEscuro() ? '#E2E8F0' : '#0F172A';
+
+    // Lógica do Tema
+    const themeBtn = document.getElementById('themeToggle');
+    themeBtn.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      const textColor = ehEscuro() ? '#94A3B8' : '#64748B';
+
+      Chart.defaults.color = textColor;
+      Object.values(Chart.instances).forEach(chart => {
+        if (chart.options.scales) {
+          if (chart.options.scales.x) chart.options.scales.x.ticks.color = textColor;
+          if (chart.options.scales.y) chart.options.scales.y.ticks.color = textColor;
+        }
+        chart.update();
+      });
+    });
+
+    // Cor inicial dos textos
+    Chart.defaults.color = '#64748B';
+
+    // ================= GRÁFICO TOP 15 =================
+    const ctxTop = document.getElementById('chartTop').getContext('2d');
+    new Chart(ctxTop, {
+      type: 'bar',
+      data: {
+        labels: dados.top15.map(d => d.titulo_pt),
+        datasets: [{
+          label: 'Score de Exposição',
+          data: dados.top15.map(d => d.mean_score_2025),
+          backgroundColor: '#EF4444',
+          borderRadius: 4
+        }]
+      },
+      options: {
+        indexAxis: 'y',
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: { callbacks: { label: (ctx) => `Score: ${ctx.raw.toFixed(2)}` } },
+          datalabels: { display: false }
+        },
+        scales: {
+          x: { min: 0, max: 1, grid: { color: 'rgba(0,0,0,0.05)' }, ticks: { color: '#64748B' } },
+          y: { grid: { display: false }, ticks: { font: { size: 12, weight: 'bold' } } }
+        }
+      }
+    });
+
+    // ================= GRÁFICO BOTTOM 15 =================
+    const ctxBottom = document.getElementById('chartBottom').getContext('2d');
+    new Chart(ctxBottom, {
+      type: 'bar',
+      data: {
+        labels: dados.bottom15.map(d => d.titulo_pt),
+        datasets: [{
+          label: 'Score de Exposição',
+          data: dados.bottom15.map(d => d.mean_score_2025),
+          backgroundColor: '#10B981',
+          borderRadius: 4
+        }]
+      },
+      options: {
+        indexAxis: 'y',
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: { callbacks: { label: (ctx) => `Score: ${ctx.raw.toFixed(2)}` } },
+          datalabels: { display: false }
+        },
+        scales: {
+          x: { min: 0, max: 1, grid: { color: 'rgba(0,0,0,0.05)' }, ticks: { color: '#64748B' } },
+          y: { grid: { display: false }, ticks: { font: { size: 12, weight: 'bold' } } }
+        }
+      }
+    });
+
+    // ================= GRÁFICO DISTRIBUIÇÃO COM DRILL-DOWN =================
+    const ctxDist = document.getElementById('chartDistribuicao').getContext('2d');
+    const labelsDist = Object.keys(dados.distribuicao);
+    const valoresDist = Object.values(dados.distribuicao);
+
+    new Chart(ctxDist, {
+      type: 'bar',
+      data: {
+        labels: labelsDist,
+        datasets: [{
+          data: valoresDist,
+          backgroundColor: ['#10B981', '#FACC15', '#F97316', '#EF4444'],
+          borderRadius: 4
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        layout: { padding: { top: 20 } },
+        onClick: (e, elements) => {
+          const divLista = document.getElementById('listaProfissoes');
+          if (elements.length > 0) {
+            const index = elements[0].index;
+            const nivel = labelsDist[index];
+            const lista = dados.profissoes_por_nivel[nivel];
+
+            let html = `<strong class="block mb-2 text-lg">Profissões em ${nivel} (${lista.length}):</strong><ul class="list-disc pl-5">`;
+            lista.forEach(p => { html += `<li class="mb-1 text-sm">${p}</li>`; });
+            html += '</ul>';
+
+            divLista.innerHTML = html;
+            divLista.classList.remove('hidden');
+          } else {
+            divLista.classList.add('hidden');
+          }
+        },
+        plugins: {
+          legend: { display: false },
+          tooltip: { callbacks: { label: (ctx) => `${ctx.raw} profissões` } },
+          datalabels: {
+            color: () => corRotulo(),
+            anchor: 'end',
+            align: 'end',
+            offset: 2,
+            font: { weight: 'bold', size: 12 },
+            formatter: (value) => value + ' profissões'
+          }
+        },
+        scales: {
+          x: { grid: { display: false }, ticks: { color: '#64748B', font: { size: 11 } } },
+          y: { grace: '10%', grid: { color: 'rgba(0,0,0,0.05)' }, ticks: { color: '#64748B' } }
+        }
+      }
+    });
+
+    // ================= GRÁFICO FERRAMENTAS POR IDADE =================
+    const ctxFerr = document.getElementById('chartFerramentas').getContext('2d');
+    new Chart(ctxFerr, {
+      type: 'bar',
+      data: {
+        labels: dados.extras.ferramentas_idade.faixas,
+        datasets: [
+          { label: 'ChatGPT', data: dados.extras.ferramentas_idade.ChatGPT, backgroundColor: '#06B6D4' },
+          { label: 'Meta AI', data: dados.extras.ferramentas_idade["Meta AI (WhatsApp)"], backgroundColor: '#3B82F6' },
+          { label: 'Gemini', data: dados.extras.ferramentas_idade.Gemini, backgroundColor: '#8B5CF6' },
+          { label: 'Copilot', data: dados.extras.ferramentas_idade.Copilot, backgroundColor: '#F59E0B' }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { position: 'bottom', labels: { boxWidth: 12, padding: 15 } },
+          tooltip: { callbacks: { label: (ctx) => `${ctx.dataset.label}: ${ctx.raw}%` } },
+          datalabels: {
+            color: () => corRotulo(),
+            anchor: 'end',
+            align: 'end',
+            offset: 2,
+            font: { weight: 'bold', size: 10 },
+            formatter: (value) => value + '%'
+          }
+        },
+        scales: {
+          x: { grid: { display: false }, ticks: { color: '#64748B' } },
+          y: { beginAtZero: true, max: 80, grid: { color: 'rgba(0,0,0,0.05)' }, ticks: { color: '#64748B', callback: (v) => v + '%' } }
+        }
+      }
+    });
+
+    // ================= GRÁFICO EVOLUÇÃO =================
+    const ctxEvo = document.getElementById('chartEvolucao').getContext('2d');
+    new Chart(ctxEvo, {
+      type: 'line',
+      data: {
+        labels: dados.extras.evolucao_chatgpt.labels,
+        datasets: [{
+          label: 'Uso do ChatGPT',
+          data: dados.extras.evolucao_chatgpt.valores,
+          borderColor: '#06B6D4',
+          backgroundColor: 'rgba(6, 182, 212, 0.1)',
+          borderWidth: 4,
+          pointRadius: 6,
+          pointBackgroundColor: '#06B6D4',
+          fill: true,
+          tension: 0.3
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          datalabels: {
+            color: '#06B6D4',
+            anchor: 'end',
+            align: 'top',
+            offset: 6,
+            font: { weight: 'bold', size: 14 },
+            formatter: (value) => value + '%'
+          }
+        },
+        scales: {
+          x: { grid: { display: false }, ticks: { color: '#64748B', font: { size: 14 } } },
+          y: { beginAtZero: true, max: 80, grid: { color: 'rgba(0,0,0,0.05)' }, ticks: { color: '#64748B', callback: (v) => v + '%' } }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
