@@ -26,6 +26,8 @@ O relatório está dividido em **4 páginas**, com modelagem relacional estrutur
 3. **Desempenho Comercial e Categorias (`Dashboard 3.png`):** Tabela de vendedores com vendas concluídas, faturamento e lucro, indicadores de periféricos e média de itens por venda, gráfico de área empilhada, pizza por categoria e matriz de análise.
 4. **Análise por Produto e Evolução Anual (`Dashboard 4.png`):** Ranking de faturamento por produto, participação por grupo de produto ao longo dos anos, comparativo de lucro e faturamento por categoria e visão geográfica por estado.
 
+> 🤝 **Desenvolvimento com IA:** este projeto foi construído em parceria com IA generativa. O **Claude** e o **Gemini** me ajudaram na estrutura dos painéis, na tradução das ocupações e na redação dos textos. A escolha das fontes, a conferência dos números nos documentos originais, as correções e a análise final foram feitas por mim.
+
 ---
 
 ## 🖼️ Prévia das Páginas
@@ -65,5 +67,14 @@ O relatório está dividido em **4 páginas**, com modelagem relacional estrutur
 1. Baixe o arquivo `Projeto_Vendas - Concluido.pbix` (junto com as planilhas `.xlsx` e `tema_tecnologico.json`, caso queira atualizar ou inspecionar as fontes).
 2. Abra o arquivo `.pbix` no **Power BI Desktop**.
 3. Navegue entre as páginas **Dashboard de Vendas**, **Resumo de Vendas e Rentabilidade**, **Desempenho Comercial e Categorias** e **Análise por Produto e Evolução Anual**.
+   
+ 
+> [!WARNING]
+> Este projeto foi desenvolvido com base em um roteiro próprio de estudos em Power BI, utilizando bases de vendas estruturadas para praticar modelagem relacional, medidas em DAX e construção de painéis visuais.
 
-## ⚠️ Este projeto foi desenvolvido com base em um roteiro próprio de estudos em Power BI, utilizando bases de vendas estruturadas para praticar modelagem relacional, medidas em DAX e construção de painéis visuais.
+## 👨‍💻 Autor
+
+**Matheus Barbosa**
+* Estudante de Banco de Dados focado em Engenharia de Dados e BI.
+* Este projeto faz parte do portfólio de dashboards executivos, explorando a combinação entre Python, Análise de Dados e Inteligência Artificial Generativa.
+ 
