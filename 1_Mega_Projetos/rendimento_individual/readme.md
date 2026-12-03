@@ -38,6 +38,8 @@ Os dados são públicos e oficiais, obtidos diretamente no FTP do IBGE.
 * Filtros de visão de rendimento (trabalho / aposentadoria / ambos) e faixa mínima
 * Tema claro ou escuro, escolhido pelo menu do Streamlit (canto superior direito)
 
+> 🤝 **Desenvolvimento com IA:** este projeto foi construído em parceria com IA generativa. O **DeepSeek** me auxilou na estrutura dos painéis, na tradução das ocupações e na redação dos textos. A escolha das fontes, a conferência dos números nos documentos originais, as correções e a análise final foram feitas por mim.
+
 ---
 
 ## 📂 Estrutura do Repositório
@@ -56,9 +58,6 @@ Os dados são públicos e oficiais, obtidos diretamente no FTP do IBGE.
 ├── Dashboard.png                     # Print do painel
 └── README.md                         # Documentação do projeto
 ```
-
-Você tem razão, bug meu. Aqui vai só o trecho **do "Como Executar" para baixo**, sem a cerca de código externa, para você colar direto no `README.md` depois da seção "Estrutura do Repositório":
-
 ---
 
 ## ▶️ Como Executar
