@@ -34,6 +34,8 @@ Para conferência dos totais, foram usados como referência os números do [Anu�
 * Aviso automático dos estados e anos com meses sem registro
 * Tema claro ou escuro, escolhido pelo menu do Streamlit (canto superior direito)
 
+> 🤝 **Desenvolvimento com IA:** este projeto foi construído em parceria com IA generativa. **Claude** e **Gemini** me auxilaram na estrutura dos painéis, na tradução das ocupações e na redação dos textos. A escolha das fontes, a conferência dos números nos documentos originais, as correções e a análise final foram feitas por mim.
+
 ---
 
 ## 📂 Estrutura do Repositório
@@ -79,6 +81,13 @@ python -m streamlit run app.py
 * A base só tem duas faixas etárias (0 a 17 e 18 ou mais), por isso o gráfico não detalha mais
 
 ---
+
+## 👨‍💻 Autor
+
+**Matheus Barbosa**
+* Estudante de Banco de Dados focado em Analise e Banco de Dados + BI.
+* Este projeto faz parte do portfólio de dashboards executivos, explorando a combinação entre Python, Análise de Dados e Inteligência Artificial Generativa.
+
 
 ## 🚀 Possíveis Melhorias
 
