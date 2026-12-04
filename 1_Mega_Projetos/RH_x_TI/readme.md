@@ -147,7 +147,6 @@ rh-vs-ti/
 ├── saidas/ # CSVs e relatórios gerados pelas etapas
 ├── docs/
 │ ├── comparativo_caged.docx # Comparativo de referência
-│ └── screenshots/ # Prints dos dois painéis
 └── .gitignore
 ```
 
