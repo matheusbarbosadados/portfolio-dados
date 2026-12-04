@@ -127,3 +127,83 @@ Divide a área de TI em 4 grupos, para isolar o que é especificamente de dados 
 ---
 
 ## 📁 Estrutura do Projeto
+
+```
+rh-vs-ti/
+├── app_rh_vs_ti.py # Painel 1 (RH versus TI)
+├── app_dados_bi_vs_rh.py # Painel 2 (Dados e BI versus RH)
+├── etapas/
+│ ├── 01_filtrar_cursos_e_caged.py # Filtra cursos por CINE e CAGED por família CBO
+│ ├── 02_caged_completo.py # Limpa e prepara o arquivo do BigQuery
+│ ├── 03_empilhar_cursos.py # Junta os 3 anos de cursos limpos
+│ ├── 04_listar_ocupacoes_ti.py # Lista ocupações de TI no CAGED
+│ ├── 05_relatorio_dados_vs_rh.py # Relatório comparativo (núcleo Dados vs RH)
+│ ├── 06_relatorio_dados_bi.py # Relatório com códigos específicos de Dados/BI
+│ └── 07_gerar_dados_bi_vs_rh.py # Gera o dataset do Painel 2
+├── dados/
+│ ├── caged_bigquery.csv # Extração do BigQuery (~10 MB)
+│ ├── caged_com_nomes.csv # CAGED com nomes de ocupação (~8 MB)
+│ └── dicionario_2023/24/25.xlsx # Dicionários do Censo INEP
+├── saidas/ # CSVs e relatórios gerados pelas etapas
+├── docs/
+│ ├── comparativo_caged.docx # Comparativo de referência
+│ └── screenshots/ # Prints dos dois painéis
+└── .gitignore
+```
+
+
+Os CSVs grandes do Censo (`cursos_2023.csv`, `cursos_2024.csv` e `cursos_2025.csv`, ~850 MB no total) **não estão no repositório**. Baixe direto do INEP.
+
+---
+
+## 🚀 Como Executar
+
+**Para ver os painéis:**
+
+1. Clone o repositório.
+2. Instale as dependências:
+   
+```
+**pip install pandas numpy plotly streamlit**
+```
+
+3. Rode os scripts na ordem para gerar os CSVs de `saidas/`:
+```
+python etapas/01_filtrar_cursos_e_caged.py
+python etapas/02_caged_completo.py
+python etapas/03_empilhar_cursos.py
+python etapas/04_listar_ocupacoes_ti.py
+python etapas/05_relatorio_dados_vs_rh.py
+python etapas/06_relatorio_dados_bi.py
+python etapas/07_gerar_dados_bi_vs_rh.py
+```
+
+⚠️ A etapa `01` precisa dos CSVs do INEP em `dados/`. Se você não baixou, pule ela e use um `saidas/` já pronto.
+4. Abra os painéis:
+
+```
+streamlit run app_rh_vs_ti.py
+streamlit run app_dados_bi_vs_rh.py
+```
+---
+
+## ⚠️ Limitações Metodológicas
+
+- **Exposição não é demissão:** admissões e saldo indicam oportunidade, não facilidade de entrar na área.
+- **CAGED cobre só contratos formais (CLT):** não inclui PJ, autônomos nem vagas abertas.
+- **CAGED não separa nível:** júnior, pleno e sênior ficam no mesmo código.
+- **CAGED não tem estado:** o filtro por estado vale só para os cursos.
+- **2026 é parcial:** o CAGED do ano corrente tem só 4 meses. Por isso os gráficos de comparação usam a média mensal.
+- **A CBO não tem código específico de BI:** o grupo "Negócios" (CBO 142330) mistura analistas comerciais, de estratégia e Product Owners. É aproximação, não o número exato de vagas de BI.
+- **Cientista de Dados (211220) só existe a partir de 2023:** o ano pode estar incompleto.
+- **Projeção usa só 3 pontos por área:** deve ser lida como direção, não como previsão.
+- **O Censo 2025 vem com menos linhas** por ser mais agregado, mas os totais conferem.
+
+---
+
+## 👨‍💻 Autor
+
+**Matheus Barbosa**
+- Estudante de Banco de Dados, focado em Engenharia de Dados e BI.
+- Este projeto faz parte do portfólio de dashboards executivos, explorando a combinação entre Python, Análise de Dados e Inteligência Artificial Generativa.
+- GitHub: [@matheusbarbosadados](https://github.com/matheusbarbosadados)
