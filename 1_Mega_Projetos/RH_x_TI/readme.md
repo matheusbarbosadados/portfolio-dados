@@ -21,33 +21,33 @@ Clique nas imagens para abrir em tamanho real.
 
 ### Painel 1 — RH versus TI: interesse e oportunidades
 
-[![Painel 1](./docs/screenshots/DashboardTI_1.png)](./docs/screenshots/DashboardTI_1.png)
+[![Painel 1](./DashboardTI_1.png)](./DashboardTI_1.png)
 
 **RH versus TI — Interesse (Cursos):** matrículas e ingressantes por ano em cursos de TI e RH, inscrições por vaga e os 8 estados com mais matrículas.
 
-[![Painel 1](./docs/screenshots/DashboardTI_2.png)](./docs/screenshots/DashboardTI_2.png)
+[![Painel 1](./DashboardTI_2.png)](./DashboardTI_2.png)
 
 **RH versus TI — Mercado (CAGED):** média mensal de admissões, saldo anual, admissões mês a mês e as 10 ocupações de cada área com mais admissões e mais desligamentos.
 
-[![Painel 1](./docs/screenshots/DashboardTI_3.png)](./docs/screenshots/DashboardTI_3.png)
+[![Painel 1](./DashboardTI_3.png)](./DashboardTI_3.png)
 
 **RH versus TI — Projeção:** tendência linear simples para 2026 e 2027, com base nos anos completos de cada série.
 
-[![Painel 1](./docs/screenshots/DashboardTI_4.png)](./docs/screenshots/DashboardTI_4.png)
+[![Painel 1](./DashboardTI_4.png)](./DashboardTI_4.png)
 
 **RH versus TI — Metodologia:** notas de leitura, fontes, e o que o painel não mede.
 
 ### Painel 2 — Dados e BI versus RH
 
-[![Painel 2](./docs/screenshots/DashboardBI_1.png)](./docs/screenshots/DashboardBI_1.png)
+[![Painel 2](./DashboardBI_1.png)](./DashboardBI_1.png)
 
 **Dados e BI versus RH — Mercado (CAGED):** saldo em % das admissões (anos completos), média mensal de admissões e saldo anual, divididos em 4 grupos: Dados técnico, Negócios, Desenvolvimento e RH.
 
-[![Painel 2](./docs/screenshots/DashboardBI_2.png)](./docs/screenshots/DashboardBI_2.png)
+[![Painel 2](./DashboardBI_2.png)](./DashboardBI_2.png)
 
 **Dados e BI versus RH — Ocupações:** top ocupações por admissões em cada grupo, com tabela detalhada (admissões, desligamentos e saldo por CBO).
 
-[![Painel 2](./docs/screenshots/DashboardBI_3.png)](./docs/screenshots/DashboardBI_3.png)
+[![Painel 2](./DashboardBI_3.png)](./DashboardBI_3.png)
 
 **Dados e BI versus RH — Metodologia:** os grupos, o que a página não mede e os cuidados com os dados.
 
