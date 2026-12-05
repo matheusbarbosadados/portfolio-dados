@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Computadores em Casa no Brasil (2020-2025)</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0"></script>
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--text:#f8fafc;--muted:#94a3b8;--accent:#00e5ff;--grid:rgba(255,255,255,.08);--shadow:rgba(0,0,0,.3)}
+[data-theme="light"]{--bg:#f1f5f9;--card:#ffffff;--text:#0f172a;--muted:#475569;--accent:#0284c7;--grid:rgba(15,23,42,.1);--shadow:rgba(15,23,42,.12)}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif}
+body{background:var(--bg);color:var(--text);padding:2rem;display:flex;flex-direction:column;align-items:center}
+.topo{width:100%;max-width:1400px;display:flex;justify-content:flex-end;margin-bottom:.5rem}
+header{text-align:center;margin-bottom:2rem}
+h1{font-size:2rem;margin-bottom:.5rem}
+p.subtitle{color:var(--muted);font-size:.9rem;max-width:850px;margin:0 auto .2rem}
+.btn{background:transparent;color:var(--accent);border:1px solid var(--accent);padding:.45rem 1rem;border-radius:6px;cursor:pointer;font-size:.85rem}
+.btn:hover{background:var(--grid)}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;width:100%;max-width:1400px;margin-bottom:2rem}
+.kpi-card{background:var(--card);padding:1.5rem;border-radius:12px;border-left:4px solid var(--accent);box-shadow:0 4px 6px var(--shadow)}
+.kpi-card.alert{border-left-color:#ef4444}
+.kpi-card.warn{border-left-color:#f59e0b}
+.kpi-title{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:.5rem}
+.kpi-value{font-size:1.8rem;font-weight:bold}
+.kpi-desc{color:var(--muted);font-size:.82rem;margin-top:.5rem}
+.chart-grid{display:grid;grid-template-columns:1fr;gap:2rem;width:100%;max-width:1400px}
+.chart-card{background:var(--card);padding:1.5rem;border-radius:12px;box-shadow:0 4px 6px var(--shadow)}
+.chart-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;flex-wrap:wrap;gap:1rem}
+h2{font-size:1.2rem}
+.chart-subtitle{font-size:.8rem;color:var(--muted);margin-bottom:1rem;line-height:1.4}
+.filter-select{background:transparent;color:var(--text);border:1px solid var(--accent);padding:.4rem 1rem;border-radius:6px;cursor:pointer;font-size:.85rem;outline:none}
+.filter-select option{background:var(--card);color:var(--text)}
+.chart-container{position:relative;height:450px;width:100%}
+.chart-container.grande{height:500px}
+footer{margin-top:3rem;text-align:center;color:var(--muted);font-size:.8rem;max-width:900px;line-height:1.5}
+footer a{color:var(--accent)}
+@media(min-width:1000px){.chart-grid{grid-template-columns:1fr 1fr}.full-width{grid-column:1/-1}.chart-container.grande{height:550px}}
+</style>
+</head>
+<body>
+
+<div class="topo"><button id="btnTema" class="btn">☀️ Tema claro</button></div>
+
+<header>
+  <h1>Computadores em Casa no Brasil</h1>
+  <p class="subtitle">Evolução do percentual de domicílios com computador (de mesa, notebook ou tablet) entre 2020 e 2025</p>
+  <p class="subtitle">Fonte: CGI.br/NIC.br, Cetic.br, pesquisa TIC Domicílios (2020 a 2025)</p>
+</header>
+
+<section class="kpi-grid">
+  <div class="kpi-card warn">
+    <div class="kpi-title">Com computador em 2020</div>
+    <div class="kpi-value" id="kpi2020">-</div>
+    <div class="kpi-desc" id="kpi2020d"></div>
+  </div>
+  <div class="kpi-card">
+    <div class="kpi-title">Com computador em 2025</div>
+    <div class="kpi-value" id="kpi2025">-</div>
+    <div class="kpi-desc" id="kpi2025d"></div>
+  </div>
+  <div class="kpi-card alert">
+    <div class="kpi-title">Variação 2020 → 2025</div>
+    <div class="kpi-value" id="kpiVar">-</div>
+    <div class="kpi-desc">Pontos percentuais (p.p.). Atenção: 2020 teve metodologia adaptada (COVID-19)</div>
+  </div>
+  <div class="kpi-card alert">
+    <div class="kpi-title">Variação 2021 → 2025</div>
+    <div class="kpi-value" id="kpiVar21">-</div>
+    <div class="kpi-desc">Comparação sem o ano de 2020</div>
+  </div>
+  <div class="kpi-card alert">
+    <div class="kpi-title">Maior queda entre regiões</div>
+    <div class="kpi-value" id="kpiReg">-</div>
+    <div class="kpi-desc" id="kpiRegD"></div>
+  </div>
+</section>
+
+<section class="chart-grid">
+
+  <div class="chart-card">
+    <div class="chart-header"><h2>Brasil: % de domicílios com computador</h2></div>
+    <div class="chart-subtitle">A faixa sombreada é a margem de erro divulgada pelo Cetic.br (valor provável entre o limite de baixo e o de cima).</div>
+    <div class="chart-container"><canvas id="graficoTotal"></canvas></div>
+  </div>
+
+  <div class="chart-card">
+    <div class="chart-header">
+      <h2>Tipo de computador</h2>
+      <select id="filtroBase" class="filter-select">
+        <option value="entre">Entre domicílios com computador</option>
+        <option value="todos">Em todos os domicílios (estimado)</option>
+      </select>
+    </div>
+    <div class="chart-subtitle" id="subTipo"></div>
+    <div class="chart-container"><canvas id="graficoTipo"></canvas></div>
+  </div>
+
+  <div class="chart-card full-width">
+    <div class="chart-header">
+      <h2>Evolução por território</h2>
+      <select id="selTerr" class="filter-select">
+        <option value="Região" selected>Região</option>
+        <option value="Área">Área (urbana x rural)</option>
+      </select>
+    </div>
+    <div class="chart-subtitle" id="subTerr"></div>
+    <div class="chart-container grande"><canvas id="graficoTerr"></canvas></div>
+  </div>
+
+  <div class="chart-card full-width">
+    <div class="chart-header">
+      <h2>Evolução por perfil socioeconômico</h2>
+      <select id="selPerfil" class="filter-select">
+        <option value="Renda familiar" selected>Renda familiar</option>
+        <option value="Classe social">Classe social</option>
+      </select>
+    </div>
+    <div class="chart-subtitle" id="subPerfil"></div>
+    <div class="chart-container grande"><canvas id="graficoPerfil"></canvas></div>
+  </div>
+
+</section>
+
+<footer>
+  <p><strong>Nota metodológica:</strong> o Cetic.br considera domicílio com computador aquele que tem ao menos um entre computador de mesa, notebook e tablet. O dashboard mostra quantos domicílios declaram ter esses aparelhos, e não se as pessoas deixaram de usá-los. Os percentuais por tipo são calculados sobre os domicílios que têm computador; a opção "em todos os domicílios" é uma estimativa (% com computador × % do tipo). A edição de 2020 usou metodologia adaptada por causa da pandemia, o que pode afetar a comparação com os outros anos. A pesquisa sorteia domicílios diferentes a cada ano (não acompanha as mesmas famílias). SM = salário mínimo. Grupos pequenos (como "mais de 10 SM" e "sem renda") têm margem de erro grande, e suas oscilações devem ser lidas com cautela. Foram omitidas as categorias "não sabe" e "não respondeu" de renda.</p>
+  <p style="margin-top:1.5rem;font-weight:bold;color:var(--accent);">
+    Desenvolvido por Matheus Barbosa | Projeto No-Code com IA (Claude) e Chart.js
+    <a href="https://github.com/matheusbarbosadados" target="_blank">Acesse meu GitHub</a>
+  </p>
+</footer>
+
+<script>
+Chart.register(ChartDataLabels);
+Chart.defaults.plugins.datalabels.display = false;
+
+const anos = [2020, 2021, 2022, 2023, 2024, 2025];
+const fmt = (n, d = 1) => n.toLocaleString('pt-BR', { minimumFractionDigits: d, maximumFractionDigits: d });
+
+// ===== DADOS (TIC Domicílios, tabela A1: domicílios com computador, %) =====
+// v = percentual; m = margem de erro (p.p.)
+const A1 = [
+ {g:'Total', d:'Total', v:[45.38,39.24,39.39,40.61,33.77,31.68], m:[1.458,1.991,2.078,2.228,1.676,1.338]},
+ {g:'Urbana', d:'Área', v:[49.59,42.06,42.19,43.25,36.38,33.83], m:[1.738,2.242,2.31,2.442,1.918,1.506]},
+ {g:'Rural', d:'Área', v:[16.85,20.46,20.13,22,14.23,14.75], m:[3.61,2.874,3.475,4.336,2.166,2.125]},
+ {g:'Sudeste', d:'Região', v:[51.95,45.52,44.1,47.34,39.18,37.68], m:[3.073,4.078,4.08,4.407,3.636,2.934]},
+ {g:'Nordeste', d:'Região', v:[28.83,27.01,30.3,27.18,22.79,21.73], m:[4.146,1.804,2.309,2.305,1.573,1.466]},
+ {g:'Sul', d:'Região', v:[56.11,46.46,46.69,49.63,43.33,37.06], m:[4.427,3.686,4.834,3.918,3.136,2.775]},
+ {g:'Norte', d:'Região', v:[38.71,29.02,28.46,32.62,24.42,25.39], m:[6.501,3.127,3.293,5.653,2.531,2.695]},
+ {g:'Centro-Oeste', d:'Região', v:[48.29,40.59,40,38.67,32.01,27.89], m:[5.101,3.248,3.5,3.074,3.06,2.304]},
+ {g:'Até 1 SM', d:'Renda familiar', v:[17.95,19.12,17.95,16.4,16.07,13.94], m:[2.337,2.487,2.041,2.182,3.541,1.361]},
+ {g:'1 a 2 SM', d:'Renda familiar', v:[40.173,31.57,30.85,31.21,29.3,26.01], m:[3.719,3.161,3.181,2.768,3.629,2.127]},
+ {g:'2 a 3 SM', d:'Renda familiar', v:[61.086,51.46,47.1,50.01,46.84,41.37], m:[4.416,4.52,4.165,5.217,4.566,3.88]},
+ {g:'3 a 5 SM', d:'Renda familiar', v:[77.263,64.6,67.74,71.85,58.52,57.48], m:[5.669,4.218,4.251,4.966,6.387,5.153]},
+ {g:'5 a 10 SM', d:'Renda familiar', v:[93.242,81.84,81.49,85.95,76.22,77.45], m:[3.047,4.947,4.533,4.284,6.5,5.045]},
+ {g:'Mais de 10 SM', d:'Renda familiar', v:[95.99,88.37,88.75,83.42,84.48,63.09], m:[2.897,6.465,6.993,12.722,10.213,9.995]},
+ {g:'Sem renda', d:'Renda familiar', v:[13.43,15.78,18.42,29,19.54,29.56], m:[7.774,6.387,8.456,10.74,10.566,10.852]},
+ {g:'Classe A', d:'Classe social', v:[99.5752,99.4984,96.154,98.571,97.4,96.767], m:[0.791,0.5986,5.017,1.547,3.34,2.5338]},
+ {g:'Classe B', d:'Classe social', v:[84.876,82.9402,80.397,84.216,85.48,78.113], m:[5.662,3.4817,3.144,3.266,2.69,6.2878]},
+ {g:'Classe C', d:'Classe social', v:[50.0747,40.7707,41.145,42.209,36.61,33.806], m:[2.517,2.6347,2.798,2.721,2.233,1.8084]},
+ {g:'Classes D/E', d:'Classe social', v:[13.1303,10.4668,10.79,10.992,10.9,9.587], m:[1.684,1.1571,1.28,1.401,2.076,0.9498]}
+];
+
+// Tabela A2: % por tipo, entre os domicílios com computador
+const A2 = [
+ {g:'Computador de mesa', v:[46.1407,41.3096,41.4845,36.863,34.4954,38.633], m:[3.1931,3.2758,2.8339,3.5776,2.7704,2.7441]},
+ {g:'Notebook', v:[71.41,71.6392,71.4674,75.5682,72.3606,71.6554], m:[2.791,2.5019,2.3602,2.8064,2.2561,2.4631]},
+ {g:'Tablet', v:[31.8,30.3738,29.0622,26.0758,28.0464,25.5721], m:[2.826,3.1256,2.4236,2.922,3.1031,2.3848]}
+];
+
+const tot = A1[0];
+const G = {};
+let C = {};
+const raiz = document.documentElement;
+try { if (localStorage.getItem('tema') === 'light') raiz.dataset.theme = 'light'; } catch (e) {}
+
+function lerTema() {
+  const s = getComputedStyle(raiz);
+  const claro = raiz.dataset.theme === 'light';
+  C = {
+    texto: s.getPropertyValue('--text').trim(),
+    muted: s.getPropertyValue('--muted').trim(),
+    grade: s.getPropertyValue('--grid').trim(),
+    azul: claro ? '#0284c7' : '#00e5ff',
+    banda: claro ? 'rgba(2,132,199,0.15)' : 'rgba(0,229,255,0.12)',
+    bandaLinha: claro ? 'rgba(2,132,199,0.4)' : 'rgba(0,229,255,0.35)',
+    tipos: claro ? ['#d97706', '#0284c7', '#7c3aed'] : ['#f59e0b', '#00e5ff', '#b388ff'],
+    pal: claro
+      ? ['#0284c7', '#7c3aed', '#059669', '#d97706', '#db2777', '#dc2626', '#ca8a04']
+      : ['#00e5ff', '#b388ff', '#10b981', '#f59e0b', '#ec4899', '#ef4444', '#facc15']
+  };
+  Chart.defaults.color = C.muted;
+  Chart.defaults.borderColor = C.grade;
+}
+
+// ===== KPIs =====
+function kpis() {
+  document.getElementById('kpi2020').textContent = fmt(tot.v[0], 1) + '%';
+  document.getElementById('kpi2020d').textContent = '± ' + fmt(tot.m[0], 1) + ' p.p. (edição COVID-19, metodologia adaptada)';
+  document.getElementById('kpi2025').textContent = fmt(tot.v[5], 1) + '%';
+  document.getElementById('kpi2025d').textContent = '± ' + fmt(tot.m[5], 1) + ' p.p.';
+  document.getElementById('kpiVar').textContent = fmt(tot.v[5] - tot.v[0], 1) + ' p.p.';
+  document.getElementById('kpiVar21').textContent = fmt(tot.v[5] - tot.v[1], 1) + ' p.p.';
+  const regs = A1.filter(x => x.d === 'Região').map(x => ({ g: x.g, dif: x.v[5] - x.v[0] })).sort((a, b) => a.dif - b.dif);
+  document.getElementById('kpiReg').textContent = regs[0].g;
+  document.getElementById('kpiRegD').textContent = fmt(regs[0].dif, 1) + ' p.p. entre 2020 e 2025';
+}
+
+// ===== GRÁFICO 1: TOTAL COM MARGEM DE ERRO =====
+function desenhaTotal() {
+  if (G.total) G.total.destroy();
+  G.total = new Chart(document.getElementById('graficoTotal'), {
+    type: 'line',
+    data: {
+      labels: anos,
+      datasets: [
+        { label: 'Limite inferior', data: tot.v.map((x, i) => x - tot.m[i]), borderColor: C.bandaLinha, borderDash: [4, 4], pointRadius: 0, fill: false },
+        { label: 'Margem de erro', data: tot.v.map((x, i) => x + tot.m[i]), borderColor: C.bandaLinha, borderDash: [4, 4], pointRadius: 0, backgroundColor: C.banda, fill: '-1' },
+        { label: 'Domicílios com computador (%)', data: tot.v, borderColor: C.azul, backgroundColor: C.azul, borderWidth: 3, pointRadius: 5, tension: 0.2, fill: false,
+          datalabels: { display: true, color: C.texto, align: 'top', anchor: 'end', offset: 6, font: { weight: 'bold' }, formatter: v => fmt(v, 1) + '%' } }
+      ]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: {
+        legend: { labels: { color: C.texto, filter: item => item.datasetIndex !== 0 } },
+        tooltip: { filter: item => item.datasetIndex === 2, callbacks: { label: c => `${fmt(c.raw, 2)}% (± ${fmt(tot.m[c.dataIndex], 2)} p.p.)` } }
+      },
+      scales: { y: { min: 20, max: 60, ticks: { callback: v => v + '%' } } }
+    }
+  });
+}
+
+// ===== GRÁFICO 2: TIPO DE COMPUTADOR =====
+function desenhaTipo() {
+  const entre = document.getElementById('filtroBase').value === 'entre';
+  document.getElementById('subTipo').textContent = entre
+    ? 'Percentual de cada tipo entre os domicílios que têm computador (um domicílio pode ter mais de um tipo, por isso soma mais de 100%).'
+    : 'Estimativa do percentual de TODOS os domicílios do Brasil que têm cada tipo (% com computador × % do tipo).';
+  const ds = A2.map((t, k) => ({
+    label: t.g, borderColor: C.tipos[k], backgroundColor: C.tipos[k], borderWidth: 3, pointRadius: 5, tension: 0.2,
+    data: t.v.map((x, i) => entre ? x : x * tot.v[i] / 100),
+    margens: entre ? t.m : null,
+    datalabels: { display: true, color: C.texto, align: 'top', anchor: 'end', offset: 4, font: { size: 10, weight: 'bold' }, formatter: v => fmt(v, 1) + '%' }
+  }));
+  if (G.tipo) G.tipo.destroy();
+  G.tipo = new Chart(document.getElementById('graficoTipo'), {
+    type: 'line',
+    data: { labels: anos, datasets: ds },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: {
+        legend: { labels: { color: C.texto } },
+        tooltip: { callbacks: { label: c => c.dataset.margens
+          ? `${c.dataset.label}: ${fmt(c.raw, 1)}% (± ${fmt(c.dataset.margens[c.dataIndex], 1)} p.p.)`
+          : `${c.dataset.label}: ${fmt(c.raw, 1)}%` } }
+      },
+      scales: { y: { min: 0, max: entre ? 90 : 40, ticks: { callback: v => v + '%' } } }
+    }
+  });
+}
+
+// ===== GRÁFICOS 3 e 4: EVOLUÇÃO POR GRUPO =====
+function desenhaEvolucao(chave, canvasId, selId, subId) {
+  const dim = document.getElementById(selId).value;
+  document.getElementById(subId).textContent =
+    'A linha tracejada é o total do Brasil. Passe o mouse para ver a margem de erro.' +
+    (dim === 'Renda familiar' ? ' SM = salário mínimo. Grupos como "mais de 10 SM" e "sem renda" têm margem de erro grande.' : '');
+  const ds = A1.filter(x => x.d === dim).map((x, i) => ({
+    label: x.g, data: x.v, margens: x.m, borderColor: C.pal[i % C.pal.length], backgroundColor: C.pal[i % C.pal.length],
+    borderWidth: 3, pointRadius: 4, tension: 0.2
+  }));
+  ds.push({ label: 'Total Brasil', data: tot.v, margens: tot.m, borderColor: C.texto, backgroundColor: C.texto, borderDash: [6, 6], borderWidth: 2, pointRadius: 0, tension: 0.2 });
+  if (G[chave]) G[chave].destroy();
+  G[chave] = new Chart(document.getElementById(canvasId), {
+    type: 'line',
+    data: { labels: anos, datasets: ds },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      interaction: { mode: 'index', intersect: false },
+      plugins: {
+        legend: { labels: { color: C.texto } },
+        tooltip: { callbacks: { label: c => `${c.dataset.label}: ${fmt(c.raw, 1)}% (± ${fmt(c.dataset.margens[c.dataIndex], 1)} p.p.)` } }
+      },
+      scales: { y: { min: 0, max: 100, ticks: { callback: v => v + '%' } } }
+    }
+  });
+}
+
+// ===== TEMA E INICIALIZAÇÃO =====
+function renderTudo() {
+  lerTema();
+  kpis();
+  desenhaTotal();
+  desenhaTipo();
+  desenhaEvolucao('terr', 'graficoTerr', 'selTerr', 'subTerr');
+  desenhaEvolucao('perfil', 'graficoPerfil', 'selPerfil', 'subPerfil');
+  document.getElementById('btnTema').textContent = raiz.dataset.theme === 'light' ? '🌙 Tema escuro' : '☀️ Tema claro';
+}
+
+document.getElementById('btnTema').addEventListener('click', () => {
+  raiz.dataset.theme = raiz.dataset.theme === 'light' ? 'dark' : 'light';
+  try { localStorage.setItem('tema', raiz.dataset.theme); } catch (e) {}
+  renderTudo();
+});
+document.getElementById('filtroBase').addEventListener('change', desenhaTipo);
+document.getElementById('selTerr').addEventListener('change', () => desenhaEvolucao('terr', 'graficoTerr', 'selTerr', 'subTerr'));
+document.getElementById('selPerfil').addEventListener('change', () => desenhaEvolucao('perfil', 'graficoPerfil', 'selPerfil', 'subPerfil'));
+
+renderTudo();
+</script>
+</body>
+</html>

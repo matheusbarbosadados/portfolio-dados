@@ -1,0 +1,683 @@
+### 2020 | PROPORCAO | ABA A1
+A1 - DOMICÍLIOS COM COMPUTADOR¹;;;
+Total de domicílios;;;
+Percentual (%);;Sim;Não
+;;Sim;Não
+TOTAL;Total;45.38;54.62
+ÁREA;Urbana;49.59;50.41
+ÁREA;Rural;16.85;83.15
+REGIÃO;Sudeste;51.95;48.05
+REGIÃO;Nordeste;28.83;71.17
+REGIÃO;Sul;56.11;43.89
+REGIÃO;Norte;38.71;61.29
+REGIÃO;Centro-Oeste;48.29;51.71
+RENDA FAMILIAR;Até 1 SM;17.95;82.05
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;40.173;59.827
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;61.086;38.914
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;77.263;22.737
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;93.242;6.758
+RENDA FAMILIAR;Mais de 10 SM;95.99;4.01
+RENDA FAMILIAR;Não tem renda;13.43;86.57
+RENDA FAMILIAR;Não sabe;46.317;53.683
+RENDA FAMILIAR;Não respondeu;54.22;45.78
+CLASSE SOCIAL;A;99.5752;0.4248
+CLASSE SOCIAL;B;84.876;15.124
+CLASSE SOCIAL;C;50.0747;49.9253
+CLASSE SOCIAL;DE;13.1303;86.8697
+Fonte: CGI.br/NIC.br, Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br), Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros - TIC Domicílios 2020 (Edição COVID-19 - Metodologia adaptada).;;;
+¹ Considera-se um domicílio com acesso a computador todo aquele que menciona ao menos um entre os seguintes tipos: computador de mesa, notebook e tablet.;;;
+
+### 2020 | PROPORCAO | ABA A2
+A2 - DOMICÍLIOS COM COMPUTADOR, POR TIPO DE COMPUTADOR;;;;;;;;;;;;;
+Total de domicílios com computador;;;;;;;;;;;;;
+Percentual (%);;Computador de mesa;Computador de mesa;Computador de mesa;Computador de mesa;Notebook;Notebook;Notebook;Notebook;Tablet;Tablet;Tablet;Tablet
+;;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu
+TOTAL;Total;46.1407;53.8581;0.0012;-;71.41;28.59;-;-;31.8;68.2;0;-
+ÁREA;Urbana;46.5475;53.4512;0.0012;-;71.8;28.2;-;-;32.13;67.87;0;-
+ÁREA;Rural;38.0267;61.9733;0;-;63.46;36.54;-;-;25.17;74.83;0;-
+REGIÃO;Sudeste;51.4306;48.5694;0;-;69.11;30.89;-;-;31.9;68.1;0;-
+REGIÃO;Nordeste;34.6249;65.3679;0.0073;-;65.41;34.59;-;-;33.75;66.25;0;-
+REGIÃO;Sul;40.1203;59.8797;0;-;85.23;14.77;-;-;31.5;68.5;0;-
+REGIÃO;Norte;41.9348;58.0652;0;-;71.96;28.04;-;-;22.13;77.87;0;-
+REGIÃO;Centro-Oeste;53.4727;46.5273;0;-;65.46;34.54;-;-;35.53;64.47;0;-
+RENDA FAMILIAR;Até 1 SM;41.8848;58.1152;0;-;48.324;51.676;-;-;34.76;65.24;0;-
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;43.4645;56.5302;0.0053;-;55.232;44.768;-;-;30.86;69.14;0;-
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;47.0447;52.9553;0;-;73.733;26.267;-;-;21.82;78.18;0;-
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;43.7472;56.2528;0;-;85.296;14.704;-;-;34.49;65.51;0;-
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;55.9192;44.0808;0;-;83.674;16.326;-;-;37.39;62.61;0;-
+RENDA FAMILIAR;Mais de 10 SM;60.5942;39.4058;0;-;97.688;2.312;-;-;48.39;51.61;0;-
+RENDA FAMILIAR;Não tem renda;49.4903;50.5097;0;-;43.008;56.992;-;-;33.1;66.9;0;-
+RENDA FAMILIAR;Não sabe;42.023;57.977;0;-;70.957;29.043;-;-;22.97;77.03;0;-
+RENDA FAMILIAR;Não respondeu;29.048;70.952;0;-;84.872;15.128;-;-;33.06;66.94;0;-
+CLASSE SOCIAL;A;92.9925;7.0075;0;-;99.2307;0.7693;-;-;62.5;37.5;0;-
+CLASSE SOCIAL;B;53.6575;46.3425;0;-;88.254;11.746;-;-;33.51;66.49;0;-
+CLASSE SOCIAL;C;35.8847;64.1129;0.0025;-;61.8227;38.1773;-;-;26.68;73.32;0;-
+CLASSE SOCIAL;DE;37.1516;62.8484;0;-;38.3058;61.6942;-;-;29.8;70.2;0;-
+Fonte: CGI.br/NIC.br, Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br), Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros - TIC Domicílios 2020 (Edição COVID-19 - Metodologia adaptada).;;;;;;;;;;;;;
+
+### 2020 | MARGEM DE ERRO | ABA A1
+A1 - DOMICÍLIOS COM COMPUTADOR¹;;;
+Total de domicílios;;;
+Margem de erro (%);;Sim;Não
+;;Sim;Não
+TOTAL;Total;1.458;1.458
+ÁREA;Urbana;1.738;1.738
+ÁREA;Rural;3.61;3.61
+REGIÃO;Sudeste;3.073;3.073
+REGIÃO;Nordeste;4.146;4.146
+REGIÃO;Sul;4.427;4.427
+REGIÃO;Norte;6.501;6.501
+REGIÃO;Centro-Oeste;5.101;5.101
+RENDA FAMILIAR;Até 1 SM;2.337;2.337
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;3.719;3.719
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;4.416;4.416
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;5.669;5.669
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;3.047;3.047
+RENDA FAMILIAR;Mais de 10 SM;2.897;2.897
+RENDA FAMILIAR;Não tem renda;7.774;7.774
+RENDA FAMILIAR;Não sabe;8.539;8.539
+RENDA FAMILIAR;Não respondeu;12.107;12.107
+CLASSE SOCIAL;A;0.791;0.791
+CLASSE SOCIAL;B;5.662;5.662
+CLASSE SOCIAL;C;2.517;2.517
+CLASSE SOCIAL;DE;1.684;1.684
+Fonte: CGI.br/NIC.br, Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br), Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros - TIC Domicílios 2020 (Edição COVID-19 - Metodologia adaptada).;;;
+¹ Considera-se um domicílio com acesso a computador todo aquele que menciona ao menos um entre os seguintes tipos: computador de mesa, notebook e tablet.;;;
+
+### 2020 | MARGEM DE ERRO | ABA A2
+A2 - DOMICÍLIOS COM COMPUTADOR, POR TIPO DE COMPUTADOR;;;;;;;;;;;;;
+Total de domicílios com computador;;;;;;;;;;;;;
+Margem de erro (%);;Computador de mesa;Computador de mesa;Computador de mesa;Computador de mesa;Notebook;Notebook;Notebook;Notebook;Tablet;Tablet;Tablet;Tablet
+;;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu
+TOTAL;Total;3.1931;3.193;0.002;-;2.791;2.791;-;-;2.826;2.826;0;-
+ÁREA;Urbana;3.2717;3.2716;0.0021;-;2.949;2.949;-;-;2.895;2.895;0;-
+ÁREA;Rural;11.4471;11.4471;0;-;11.45;11.45;-;-;10.091;10.091;0;-
+REGIÃO;Sudeste;5.02;5.02;0;-;4.32;4.32;-;-;5.149;5.149;0;-
+REGIÃO;Nordeste;4.6306;4.6295;0.0123;-;6.267;6.267;-;-;5.015;5.015;0;-
+REGIÃO;Sul;6.1712;6.1712;0;-;3.855;3.855;-;-;5.526;5.526;0;-
+REGIÃO;Norte;6.2695;6.2695;0;-;5.382;5.382;-;-;4.913;4.913;0;-
+REGIÃO;Centro-Oeste;10.705;10.705;0;-;13.999;13.999;-;-;7.057;7.057;0;-
+RENDA FAMILIAR;Até 1 SM;7.0962;7.0962;0;-;6.21;6.21;-;-;6.45;6.45;0;-
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;6.3648;6.3645;0.0089;-;6.038;6.038;-;-;5.598;5.598;0;-
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;6.2376;6.2376;0;-;4.519;4.519;-;-;4.926;4.926;0;-
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;8.1176;8.1176;0;-;4.345;4.345;-;-;8.805;8.805;0;-
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;8.5775;8.5775;0;-;7.947;7.947;-;-;7.835;7.835;0;-
+RENDA FAMILIAR;Mais de 10 SM;12.4419;12.4419;0;-;2.276;2.276;-;-;12.53;12.53;0;-
+RENDA FAMILIAR;Não tem renda;28.7943;28.7943;0;-;27.282;27.282;-;-;23.281;23.281;0;-
+RENDA FAMILIAR;Não sabe;15.6125;15.6125;0;-;14.625;14.625;-;-;14.351;14.351;0;-
+RENDA FAMILIAR;Não respondeu;14.5577;14.5577;0;-;8.858;8.858;-;-;15.491;15.491;0;-
+CLASSE SOCIAL;A;5.6193;5.6193;0;-;0.7351;0.7351;-;-;14.093;14.093;0;-
+CLASSE SOCIAL;B;4.5274;4.5274;0;-;2.7499;2.7499;-;-;4.883;4.883;0;-
+CLASSE SOCIAL;C;4.3074;4.3067;0.0042;-;4.7376;4.7376;-;-;3.569;3.569;0;-
+CLASSE SOCIAL;DE;7.4553;7.4553;0;-;7.1489;7.1489;-;-;6.236;6.236;0;-
+Fonte: CGI.br/NIC.br, Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br), Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros - TIC Domicílios 2020 (Edição COVID-19 - Metodologia adaptada).;;;;;;;;;;;;;
+
+### 2021 | PROPORCAO | ABA A1
+A1 - DOMICÍLIOS COM COMPUTADOR¹;;;
+Total de domicílios;;;
+Percentual (%);;Sim;Não
+;;Sim;Não
+TOTAL;Total;39.24;60.76
+ÁREA;Urbana;42.06;57.94
+ÁREA;Rural;20.46;79.54
+REGIÃO;Sudeste;45.52;54.48
+REGIÃO;Nordeste;27.01;72.99
+REGIÃO;Sul;46.46;53.54
+REGIÃO;Norte;29.02;70.98
+REGIÃO;Centro-Oeste;40.59;59.41
+RENDA FAMILIAR;Até 1 SM;19.12;80.88
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;31.57;68.43
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;51.46;48.54
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;64.6;35.4
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;81.84;18.16
+RENDA FAMILIAR;Mais de 10 SM;88.37;11.63
+RENDA FAMILIAR;Não tem renda;15.78;84.22
+RENDA FAMILIAR;Não sabe;31.7;68.3
+RENDA FAMILIAR;Não respondeu;42.27;57.73
+CLASSE SOCIAL;A;99.4984;0.5016
+CLASSE SOCIAL;B;82.9402;17.0598
+CLASSE SOCIAL;C;40.7707;59.2293
+CLASSE SOCIAL;DE;10.4668;89.5332
+Fonte: CGI.br/NIC.br, Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br), Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros - TIC Domicílios 2021.;;;
+¹ Considera-se um domicílio com acesso a computador todo aquele que menciona ao menos um entre os seguintes tipos: computador de mesa, notebook e tablet.;;;
+
+### 2021 | PROPORCAO | ABA A2
+A2 - DOMICÍLIOS COM COMPUTADOR, POR TIPO DE COMPUTADOR;;;;;;;;;;;;;
+Total de domicílios com computador;;;;;;;;;;;;;
+Percentual (%);;Computador de mesa;Computador de mesa;Computador de mesa;Computador de mesa;Notebook;Notebook;Notebook;Notebook;Tablet;Tablet;Tablet;Tablet
+;;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu
+TOTAL;Total;41.3096;58.6522;0.0372;0.001;71.6392;28.3317;0.0291;0;30.3738;69.5616;0.0636;0.001
+ÁREA;Urbana;41.7111;58.2479;0.0399;0.0011;71.9221;28.0466;0.0312;0;30.5259;69.4048;0.0683;0.0011
+ÁREA;Rural;35.8121;64.1879;0;0;67.7652;32.2348;0;0;28.2922;71.7078;0;0
+REGIÃO;Sudeste;45.6071;54.3487;0.0442;0;69.9709;29.9848;0.0442;0;31.8599;68.1401;0;0
+REGIÃO;Nordeste;33.1857;66.8088;0;0.0055;67.8822;32.1178;0;0;27.3383;72.6274;0.0288;0.0055
+REGIÃO;Sul;38.7191;61.2296;0.0513;0;77.7644;22.2356;0;0;29.6341;70.3146;0.0513;0
+REGIÃO;Norte;31.2885;68.7115;0;0;73.7011;26.2989;0;0;30.8243;69.1404;0.0354;0
+REGIÃO;Centro-Oeste;44.9385;54.9914;0.0701;0;75.4742;24.4425;0.0833;0;29.0449;70.364;0.5911;0
+RENDA FAMILIAR;Até 1 SM;39.3894;60.6038;0;0.0068;46.3927;53.6073;0;0;31.683;68.2364;0.0738;0.0068
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;33.6519;66.3481;0;0;65.8788;34.1212;0;0;29.161;70.8318;0.0071;0
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;38.0757;61.8778;0.0465;0;71.8817;28.1183;0;0;28.0277;71.9258;0.0465;0
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;44.9456;55.0381;0.0164;0;77.6949;22.3051;0;0;27.0135;72.9865;0;0
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;48.4599;51.5181;0.022;0;86.066;13.934;0;0;30.223;69.583;0.194;0
+RENDA FAMILIAR;Mais de 10 SM;51.9689;48.0311;0;0;95.6954;4.3046;0;0;54.9735;45.0265;0;0
+RENDA FAMILIAR;Não tem renda;48.2929;51.7071;0;0;56.6431;43.3569;0;0;30.4036;68.053;1.5433;0
+RENDA FAMILIAR;Não sabe;46.2599;53.1948;0.5453;0;71.52;27.9346;0.5453;0;25.6311;74.3689;0;0
+RENDA FAMILIAR;Não respondeu;40.1124;59.8876;0;0;80.3006;19.5494;0.1501;0;23.1783;76.6717;0.1501;0
+CLASSE SOCIAL;A;83.3914;16.6087;0;0;98.9396;1.0604;0;0;62.2232;37.7768;0;0
+CLASSE SOCIAL;B;51.499;48.501;0;0;86.7301;13.2515;0.0184;0;31.2678;68.6466;0.0856;0
+CLASSE SOCIAL;C;32.6461;67.2794;0.0745;0;61.5651;38.39;0.045;0;26.1056;73.8394;0.055;0
+CLASSE SOCIAL;DE;24.0774;75.9114;0;0.0112;50.731;49.269;0;0;32.5206;67.4096;0.0586;0.0112
+Fonte: CGI.br/NIC.br, Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br), Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros - TIC Domicílios 2021.;;;;;;;;;;;;;
+
+### 2021 | MARGEM DE ERRO | ABA A1
+A1 - DOMICÍLIOS COM COMPUTADOR¹;;;
+Total de domicílios;;;
+Margem de erro (%);;Sim;Não
+;;Sim;Não
+TOTAL;Total;1.991;1.991
+ÁREA;Urbana;2.242;2.242
+ÁREA;Rural;2.874;2.874
+REGIÃO;Sudeste;4.078;4.078
+REGIÃO;Nordeste;1.804;1.804
+REGIÃO;Sul;3.686;3.686
+REGIÃO;Norte;3.127;3.127
+REGIÃO;Centro-Oeste;3.248;3.248
+RENDA FAMILIAR;Até 1 SM;2.487;2.487
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;3.161;3.161
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;4.52;4.52
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;4.218;4.218
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;4.947;4.947
+RENDA FAMILIAR;Mais de 10 SM;6.465;6.465
+RENDA FAMILIAR;Não tem renda;6.387;6.387
+RENDA FAMILIAR;Não sabe;9.952;9.952
+RENDA FAMILIAR;Não respondeu;7.001;7.001
+CLASSE SOCIAL;A;0.5986;0.5986
+CLASSE SOCIAL;B;3.4817;3.4817
+CLASSE SOCIAL;C;2.6347;2.6347
+CLASSE SOCIAL;DE;1.1571;1.1571
+Fonte: CGI.br/NIC.br, Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br), Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros - TIC Domicílios 2021.;;;
+¹ Considera-se um domicílio com acesso a computador todo aquele que menciona ao menos um entre os seguintes tipos: computador de mesa, notebook e tablet.;;;
+
+### 2021 | MARGEM DE ERRO | ABA A2
+A2 - DOMICÍLIOS COM COMPUTADOR, POR TIPO DE COMPUTADOR;;;;;;;;;;;;;
+Total de domicílios com computador;;;;;;;;;;;;;
+Margem de erro (%);;Computador de mesa;Computador de mesa;Computador de mesa;Computador de mesa;Notebook;Notebook;Notebook;Notebook;Tablet;Tablet;Tablet;Tablet
+;;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu
+TOTAL;Total;3.2758;3.2744;0.0483;0.0019;2.5019;2.5021;0.046;0;3.1256;3.125;0.0583;0.0019
+ÁREA;Urbana;3.5008;3.4994;0.0518;0.0021;2.6653;2.6656;0.0494;0;3.2819;3.2812;0.0626;0.0021
+ÁREA;Rural;5.3703;5.3703;0;0;4.4574;4.4574;0;0;9.6866;9.6866;0;0
+REGIÃO;Sudeste;6.0058;6.0047;0.0871;0;4.4591;4.4595;0.0871;0;5.7231;5.7231;0;0
+REGIÃO;Nordeste;3.512;3.5121;0;0.0108;3.0711;3.0711;0;0;3.1544;3.1541;0.0437;0.0108
+REGIÃO;Sul;4.9374;4.9283;0.1003;0;4.5028;4.5028;0;0;5.1398;5.1401;0.1003;0
+REGIÃO;Norte;4.7474;4.7474;0;0;3.7346;3.7346;0;0;4.3345;4.332;0.0694;0
+REGIÃO;Centro-Oeste;4.5117;4.5079;0.0975;0;3.3047;3.3092;0.1651;0;4.3844;4.3396;0.6878;0
+RENDA FAMILIAR;Até 1 SM;7.9074;7.907;0;0.0134;6.5736;6.5736;0;0;7.6389;7.6405;0.0889;0.0134
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;5.6722;5.6722;0;0;5.5005;5.5005;0;0;5.5732;5.5728;0.014;0
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;6.9895;6.9902;0.0912;0;6.6273;6.6273;0;0;7.088;7.0924;0.0912;0
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;6.2088;6.2085;0.0321;0;5.6814;5.6814;0;0;4.8072;4.8072;0;0
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;7.3132;7.3129;0.0433;0;4.7727;4.7727;0;0;8.8544;8.866;0.3821;0
+RENDA FAMILIAR;Mais de 10 SM;17.1681;17.1681;0;0;3.8883;3.8883;0;0;16.7917;16.7917;0;0
+RENDA FAMILIAR;Não tem renda;21.3862;21.3862;0;0;21.0812;21.0812;0;0;16.9703;17.2628;3.0553;0
+RENDA FAMILIAR;Não sabe;12.2756;12.3571;1.0713;0;11.2764;11.1683;1.0713;0;9.497;9.497;0;0
+RENDA FAMILIAR;Não respondeu;12.0162;12.0162;0;0;7.0851;7.0721;0.2974;0;8.6096;8.6166;0.2974;0
+CLASSE SOCIAL;A;12.0718;12.0718;0;0;1.005;1.005;0;0;16.0777;16.0777;0;0
+CLASSE SOCIAL;B;5.5635;5.5635;0;0;3.4778;3.4778;0.0362;0;4.5785;4.5825;0.1356;0
+CLASSE SOCIAL;C;3.3613;3.3566;0.0969;0;3.6007;3.6019;0.0884;0;3.6533;3.6539;0.0611;0
+CLASSE SOCIAL;DE;4.4663;4.4665;0;0.022;5.6128;5.6128;0;0;5.1042;5.1045;0.0891;0.022
+Fonte: CGI.br/NIC.br, Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br), Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros - TIC Domicílios 2021.;;;;;;;;;;;;;
+
+### 2022 | PROPORCAO | ABA A1
+A1 - DOMICÍLIOS COM COMPUTADOR¹;;;
+Total de domicílios;;;
+Percentual (%);;Sim;Não
+;;Sim;Não
+TOTAL;Total;39.39;60.61
+ÁREA;Urbana;42.19;57.81
+ÁREA;Rural;20.13;79.87
+REGIÃO;Sudeste;44.1;55.9
+REGIÃO;Nordeste;30.3;69.7
+REGIÃO;Sul;46.69;53.31
+REGIÃO;Norte;28.46;71.54
+REGIÃO;Centro-Oeste;40;60
+RENDA FAMILIAR;Até 1 SM;17.95;82.05
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;30.85;69.15
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;47.1;52.9
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;67.74;32.26
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;81.49;18.51
+RENDA FAMILIAR;Mais de 10 SM;88.75;11.25
+RENDA FAMILIAR;Não tem renda;18.42;81.58
+RENDA FAMILIAR;Não sabe;39.07;60.93
+RENDA FAMILIAR;Não respondeu;44.4;55.6
+CLASSE SOCIAL;A;96.154;3.846
+CLASSE SOCIAL;B;80.397;19.603
+CLASSE SOCIAL;C;41.145;58.855
+CLASSE SOCIAL;DE;10.79;89.21
+Fonte: CGI.br/NIC.br, Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br), Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros - TIC Domicílios 2022.;;;
+¹ Considera-se um domicílio com acesso a computador todo aquele que menciona ao menos um entre os seguintes tipos: computador de mesa, notebook e tablet.;;;
+
+### 2022 | PROPORCAO | ABA A2
+A2 - DOMICÍLIOS COM COMPUTADOR, POR TIPO DE COMPUTADOR;;;;;;;;;;;;;
+Total de domicílios com computador;;;;;;;;;;;;;
+Percentual (%);;Computador de mesa;Computador de mesa;Computador de mesa;Computador de mesa;Notebook;Notebook;Notebook;Notebook;Tablet;Tablet;Tablet;Tablet
+;;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu
+TOTAL;Total;41.4845;58.3419;0;0.1737;71.4674;28.4116;0.1131;0.0079;29.0622;70.9187;0.0191;-
+ÁREA;Urbana;42.3764;57.4379;0;0.1857;71.618;28.2606;0.1129;0.0085;28.9174;71.0621;0.0205;-
+ÁREA;Rural;28.6148;71.3852;0;0;69.2941;30.5906;0.1153;0;31.1503;68.8497;0;-
+REGIÃO;Sudeste;47.8854;51.7587;0;0.3558;70.6831;29.3169;0;0;29.8222;70.1445;0.0333;-
+REGIÃO;Nordeste;34.0007;65.9993;0;0;67.0898;32.8478;0.0228;0.0396;31.2143;68.7713;0.0144;-
+REGIÃO;Sul;35.8285;64.1715;0;0;78.2965;21.0915;0.612;0;25.7653;74.2347;0;-
+REGIÃO;Norte;28.7434;71.2566;0;0;73.3873;26.6127;0;0;24.9587;75.0413;0;-
+REGIÃO;Centro-Oeste;42.4217;57.5783;0;0;70.7382;29.2618;0;0;29.172;70.828;0;-
+RENDA FAMILIAR;Até 1 SM;38.7914;61.2086;0;0;52.4261;47.5117;0;0.0622;33.1317;66.8683;0;-
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;43.5369;56.4631;0;0;58.2557;41.7443;0;0;25.046;74.954;0;-
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;40.8177;58.205;0;0.9773;71.3862;28.5623;0.0515;0;24.1853;75.7985;0.0163;-
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;43.0456;56.9544;0;0;78.1824;21.8176;0;0;28.1486;71.7737;0.0778;-
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;42.9288;57.0712;0;0;88.9174;11.0826;0;0;34.5683;65.4317;0;-
+RENDA FAMILIAR;Mais de 10 SM;53.8791;46.1209;0;0;88.15;9.8356;2.0144;0;41.8102;58.1898;0;-
+RENDA FAMILIAR;Não tem renda;57.0095;42.9905;0;0;51.2238;48.7762;0;0;5.1119;94.8881;0;-
+RENDA FAMILIAR;Não sabe;33.3282;66.6718;0;0;76.3583;23.595;0.0467;0;32.8606;67.1394;0;-
+RENDA FAMILIAR;Não respondeu;28.7364;71.2636;0;0;79.9476;20.0525;0;0;27.7267;72.2733;0;-
+CLASSE SOCIAL;A;75.3335;24.6665;0;0;94.477;3.215;2.308;0;54.5432;45.4568;0;-
+CLASSE SOCIAL;B;51.7563;48.2437;0;0;85.695;14.2843;0.0207;0;29.292;70.663;0.045;-
+CLASSE SOCIAL;C;33.074;66.5835;0;0.3424;63.8955;36.0855;0.0033;0.0156;25.9157;74.0843;0;-
+CLASSE SOCIAL;DE;30.8581;69.1419;0;0;45.0553;54.9119;0.0328;0;33.6045;66.3625;0.033;-
+Fonte: CGI.br/NIC.br, Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br), Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros - TIC Domicílios 2022.;;;;;;;;;;;;;
+
+### 2022 | MARGEM DE ERRO | ABA A1
+A1 - DOMICÍLIOS COM COMPUTADOR¹;;;
+Total de domicílios;;;
+Margem de erro (%);;Sim;Não
+;;Sim;Não
+TOTAL;Total;2.078;2.078
+ÁREA;Urbana;2.31;2.31
+ÁREA;Rural;3.475;3.475
+REGIÃO;Sudeste;4.08;4.08
+REGIÃO;Nordeste;2.309;2.309
+REGIÃO;Sul;4.834;4.834
+REGIÃO;Norte;3.293;3.293
+REGIÃO;Centro-Oeste;3.5;3.5
+RENDA FAMILIAR;Até 1 SM;2.041;2.041
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;3.181;3.181
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;4.165;4.165
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;4.251;4.251
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;4.533;4.533
+RENDA FAMILIAR;Mais de 10 SM;6.993;6.993
+RENDA FAMILIAR;Não tem renda;8.456;8.456
+RENDA FAMILIAR;Não sabe;7.885;7.885
+RENDA FAMILIAR;Não respondeu;8.816;8.816
+CLASSE SOCIAL;A;5.017;5.017
+CLASSE SOCIAL;B;3.144;3.144
+CLASSE SOCIAL;C;2.798;2.798
+CLASSE SOCIAL;DE;1.28;1.28
+Fonte: CGI.br/NIC.br, Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br), Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros - TIC Domicílios 2022.;;;
+¹ Considera-se um domicílio com acesso a computador todo aquele que menciona ao menos um entre os seguintes tipos: computador de mesa, notebook e tablet.;;;
+
+### 2022 | MARGEM DE ERRO | ABA A2
+A2 - DOMICÍLIOS COM COMPUTADOR, POR TIPO DE COMPUTADOR;;;;;;;;;;;;;
+Total de domicílios com computador;;;;;;;;;;;;;
+Margem de erro (%);;Computador de mesa;Computador de mesa;Computador de mesa;Computador de mesa;Notebook;Notebook;Notebook;Notebook;Tablet;Tablet;Tablet;Tablet
+;;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu
+TOTAL;Total;2.8339;2.8238;0;0.3419;2.3602;2.3661;0.1984;0.0155;2.4236;2.4227;0.0324;-
+ÁREA;Urbana;3.0129;3.0031;0;0.3658;2.4836;2.4903;0.2115;0.0166;2.5451;2.5441;0.0347;-
+ÁREA;Rural;5.6802;5.6802;0;0;6.7924;6.7693;0.2282;0;6.9848;6.9848;0;-
+REGIÃO;Sudeste;5.296;5.298;0;0.7044;4.1994;4.1994;0;0;4.2747;4.2724;0.0656;-
+REGIÃO;Nordeste;4.0836;4.0836;0;0;3.6114;3.6074;0.0327;0.0778;3.4481;3.4477;0.0283;-
+REGIÃO;Sul;5.8334;5.8334;0;0;4.5963;4.6644;1.1092;0;5.0202;5.0202;0;-
+REGIÃO;Norte;4.4142;4.4142;0;0;5.0809;5.0809;0;0;4.8089;4.8089;0;-
+REGIÃO;Centro-Oeste;4.3467;4.3467;0;0;3.5552;3.5552;0;0;4.0791;4.0791;0;-
+RENDA FAMILIAR;Até 1 SM;6.385;6.385;0;0;5.183;5.1768;0;0.1221;5.6792;5.6792;0;-
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;5.815;5.815;0;0;5.8499;5.8499;0;0;4.1163;4.1163;0;-
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;6.66;6.67;0;1.924;5.2905;5.2934;0.0848;0;5.4225;5.4224;0.0319;-
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;5.651;5.651;0;0;4.818;4.818;0;0;4.8971;4.8969;0.1531;-
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;9.69;9.69;0;0;4.2349;4.2349;0;0;9.2983;9.2983;0;-
+RENDA FAMILIAR;Mais de 10 SM;12.211;12.211;0;0;7.036;6.2268;3.9433;0;12.6416;12.6416;0;-
+RENDA FAMILIAR;Não tem renda;24.486;24.486;0;0;26.3845;26.3845;0;0;5.2226;5.2226;0;-
+RENDA FAMILIAR;Não sabe;9.737;9.737;0;0;10.1922;10.1883;0.0924;0;12.7848;12.7848;0;-
+RENDA FAMILIAR;Não respondeu;13.994;13.994;0;0;10.3269;10.3269;0;0;11.4526;11.4526;0;-
+CLASSE SOCIAL;A;13.1396;13.1396;0;0;5.644;3.6412;4.511;0;14.3998;14.3998;0;-
+CLASSE SOCIAL;B;5.0527;5.0527;0;0;3.4595;3.4592;0.0406;0;4.0519;4.0475;0.0884;-
+CLASSE SOCIAL;C;3.5466;3.5682;0;0.6716;3.0827;3.0826;0.0065;0.0307;3.2211;3.2211;0;-
+CLASSE SOCIAL;DE;6.9922;6.9922;0;0;6.4961;6.4976;0.0644;0;5.59;5.5916;0.0647;-
+Fonte: CGI.br/NIC.br, Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br), Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros - TIC Domicílios 2022.;;;;;;;;;;;;;
+
+### 2023 | PROPORCAO | ABA A1
+A1 - DOMICÍLIOS COM COMPUTADOR¹;;;
+Total de domicílios;;;
+Percentual (%);;Sim;Não
+;;Sim;Não
+TOTAL;Total;40.61;59.39
+ÁREA;Urbana;43.25;56.75
+ÁREA;Rural;22;78
+REGIÃO;Sudeste;47.34;52.66
+REGIÃO;Nordeste;27.18;72.82
+REGIÃO;Sul;49.63;50.37
+REGIÃO;Norte;32.62;67.38
+REGIÃO;Centro-Oeste;38.67;61.33
+RENDA FAMILIAR;Até 1 SM;16.4;83.6
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;31.21;68.79
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;50.01;49.99
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;71.85;28.15
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;85.95;14.05
+RENDA FAMILIAR;Mais de 10 SM;83.42;16.58
+RENDA FAMILIAR;Não tem renda;29;71
+RENDA FAMILIAR;Não sabe;37.16;62.84
+RENDA FAMILIAR;Não respondeu;50.34;49.66
+CLASSE SOCIAL;A;98.571;1.429
+CLASSE SOCIAL;B;84.216;15.784
+CLASSE SOCIAL;C;42.209;57.791
+CLASSE SOCIAL;DE;10.992;89.008
+Fonte: CGI.br/NIC.br, Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br), Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros - TIC Domicílios 2023.;;;
+¹ Considera-se um domicílio com acesso a computador todo aquele que menciona ao menos um entre os seguintes tipos: computador de mesa, notebook e tablet.;;;
+
+### 2023 | PROPORCAO | ABA A2
+A2 - DOMICÍLIOS COM COMPUTADOR, POR TIPO DE COMPUTADOR;;;;;;;;;;;;;
+Total de domicílios com computador;;;;;;;;;;;;;
+Percentual (%);;Computador de mesa;Computador de mesa;Computador de mesa;Computador de mesa;Notebook;Notebook;Notebook;Notebook;Tablet;Tablet;Tablet;Tablet
+;;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu
+TOTAL;Total;36.863;63.1357;0.0013;0;75.5682;24.4049;0.0269;0;26.0758;73.8343;0.09;0
+ÁREA;Urbana;37.8574;62.1412;0.0014;0;75.5195;24.4516;0.0288;0;26.4539;73.4707;0.0754;0
+ÁREA;Rural;23.0955;76.9045;0;0;76.2417;23.7583;0;0;20.8398;78.8684;0.2918;0
+REGIÃO;Sudeste;40.0596;59.9404;0;0;76.7241;23.2759;0;0;25.5417;74.3448;0.1135;0
+REGIÃO;Nordeste;29.456;70.544;0;0;71.1286;28.8473;0.0241;0;33.5702;66.3801;0.0497;0
+REGIÃO;Sul;37.1053;62.8947;0;0;77.2061;22.6939;0.1;0;20.5763;79.3237;0.1;0
+REGIÃO;Norte;29.5024;70.4762;0.0215;0;79.118;20.8379;0.044;0;25.0892;74.9108;0;0
+REGIÃO;Centro-Oeste;37.99;62.0101;0;0;71.248;28.7288;0.0232;0;26.3741;73.5514;0.0745;0
+RENDA FAMILIAR;Até 1 SM;32.0014;67.9986;0;0;60.9679;39.0321;0;0;29.2395;70.7605;0;0
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;36.4841;63.5159;0;0;65.9428;34.0572;0;0;22.7692;76.9307;0.3002;0
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;37.1592;62.8408;0;0;74.3989;25.5921;0.009;0;20.9901;78.9714;0.0385;0
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;33.9881;66.0057;0.0061;0;82.4352;17.5648;0;0;22.3085;77.6915;0;0
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;34.9302;65.0698;0;0;89.9794;10.0206;0;0;39.5487;60.4513;0;0
+RENDA FAMILIAR;Mais de 10 SM;55.5624;44.4376;0;0;76.8971;23.1029;0;0;25.6322;74.3678;0;0
+RENDA FAMILIAR;Não tem renda;42.8586;57.1414;0;0;69.2114;30.7886;0;0;26.2137;73.7863;0;0
+RENDA FAMILIAR;Não sabe;41.5974;58.4026;0;0;83.4251;15.8342;0.7406;0;21.5577;77.7407;0.7017;0
+RENDA FAMILIAR;Não respondeu;46.9084;53.0916;0;0;74.8562;25.1438;0;0;31.5181;68.4819;0;0
+CLASSE SOCIAL;A;86.2617;13.7383;0;0;94.9162;5.0838;0;0;56.0852;43.9148;0;0
+CLASSE SOCIAL;B;48.9445;51.0555;0;0;86.0559;13.8898;0.0543;0;26.7265;73.2262;0.0473;0
+CLASSE SOCIAL;C;26.4843;73.5157;0;0;69.2028;30.7851;0.0121;0;23.0284;76.8987;0.073;0
+CLASSE SOCIAL;DE;22.4975;77.4877;0.0148;0;57.6425;42.3575;0;0;28.4027;71.1923;0.405;0
+Fonte: CGI.br/NIC.br, Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br), Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros - TIC Domicílios 2023.;;;;;;;;;;;;;
+
+### 2023 | MARGEM DE ERRO | ABA A1
+A1 - DOMICÍLIOS COM COMPUTADOR¹;;;
+Total de domicílios;;;
+Margem de erro (%);;Sim;Não
+;;Sim;Não
+TOTAL;Total;2.228;2.228
+ÁREA;Urbana;2.442;2.442
+ÁREA;Rural;4.336;4.336
+REGIÃO;Sudeste;4.407;4.407
+REGIÃO;Nordeste;2.305;2.305
+REGIÃO;Sul;3.918;3.918
+REGIÃO;Norte;5.653;5.653
+REGIÃO;Centro-Oeste;3.074;3.074
+RENDA FAMILIAR;Até 1 SM;2.182;2.182
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;2.768;2.768
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;5.217;5.217
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;4.966;4.966
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;4.284;4.284
+RENDA FAMILIAR;Mais de 10 SM;12.722;12.722
+RENDA FAMILIAR;Não tem renda;10.74;10.74
+RENDA FAMILIAR;Não sabe;6.304;6.304
+RENDA FAMILIAR;Não respondeu;9.167;9.167
+CLASSE SOCIAL;A;1.547;1.547
+CLASSE SOCIAL;B;3.266;3.266
+CLASSE SOCIAL;C;2.721;2.721
+CLASSE SOCIAL;DE;1.401;1.401
+Fonte: CGI.br/NIC.br, Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br), Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros - TIC Domicílios 2023.;;;
+¹ Considera-se um domicílio com acesso a computador todo aquele que menciona ao menos um entre os seguintes tipos: computador de mesa, notebook e tablet.;;;
+
+### 2023 | MARGEM DE ERRO | ABA A2
+A2 - DOMICÍLIOS COM COMPUTADOR, POR TIPO DE COMPUTADOR;;;;;;;;;;;;;
+Total de domicílios com computador;;;;;;;;;;;;;
+Margem de erro (%);;Computador de mesa;Computador de mesa;Computador de mesa;Computador de mesa;Notebook;Notebook;Notebook;Notebook;Tablet;Tablet;Tablet;Tablet
+;;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu
+TOTAL;Total;3.5776;3.5776;0.0026;0;2.8064;2.8066;0.0373;0;2.922;2.9262;0.0828;0
+ÁREA;Urbana;3.7948;3.7948;0.0028;0;2.9773;2.9775;0.04;0;3.0829;3.088;0.0786;0
+ÁREA;Rural;5.0737;5.0737;0;0;5.9767;5.9767;0;0;6.6987;6.6852;0.5767;0
+REGIÃO;Sudeste;6.5811;6.5811;0;0;4.9028;4.9028;0;0;5.2304;5.2358;0.1418;0
+REGIÃO;Nordeste;3.7833;3.7833;0;0;3.0159;3.0155;0.0472;0;4.1264;4.1215;0.0975;0
+REGIÃO;Sul;5.6141;5.6141;0;0;5.9392;5.9569;0.1971;0;4.1535;4.1796;0.1971;0
+REGIÃO;Norte;6.5646;6.5685;0.0421;0;5.5928;5.5865;0.0868;0;5.5128;5.5128;0;0
+REGIÃO;Centro-Oeste;4.9775;4.9775;0;0;4.8207;4.8203;0.0457;0;4.6757;4.6884;0.1468;0
+RENDA FAMILIAR;Até 1 SM;6.6579;6.6579;0;0;6.9054;6.9054;0;0;5.6931;5.6931;0;0
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;6.3311;6.3311;0;0;5.3908;5.3908;0;0;4.1306;4.1933;0.3689;0
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;8.7052;8.7052;0;0;5.7922;5.7923;0.0177;0;5.3782;5.3794;0.0758;0
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;7.6873;7.6876;0.0121;0;4.6271;4.6271;0;0;6.3573;6.3573;0;0
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;9.4571;9.4571;0;0;4.5764;4.5764;0;0;12.3458;12.3458;0;0
+RENDA FAMILIAR;Mais de 10 SM;17.517;17.517;0;0;23.6042;23.6042;0;0;11.7951;11.7951;0;0
+RENDA FAMILIAR;Não tem renda;25.8322;25.8322;0;0;20.5754;20.5754;0;0;16.8688;16.8688;0;0
+RENDA FAMILIAR;Não sabe;12.3032;12.3032;0;0;7.005;6.9021;1.098;0;10.0074;10.0217;1.107;0
+RENDA FAMILIAR;Não respondeu;14.7643;14.7643;0;0;10.9919;10.9919;0;0;13.7317;13.7317;0;0
+CLASSE SOCIAL;A;10.7371;10.7371;0;0;5.9347;5.9347;0;0;19.579;19.579;0;0
+CLASSE SOCIAL;B;6.383;6.383;0;0;4.2278;4.2283;0.0939;0;4.6748;4.6786;0.0928;0
+CLASSE SOCIAL;C;3.4943;3.4943;0;0;3.6124;3.6125;0.0182;0;4.9345;4.934;0.0911;0
+CLASSE SOCIAL;DE;4.91;4.9103;0.0291;0;6.018;6.018;0;0;4.8713;4.8712;0.6767;0
+Fonte: CGI.br/NIC.br, Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br), Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros - TIC Domicílios 2023.;;;;;;;;;;;;;
+
+### 2024 | PROPORCAO | ABA A1
+A1 - DOMICÍLIOS COM COMPUTADOR¹;;;
+Total de domicílios;;;
+Percentual (%);;Sim;Não
+;;Sim;Não
+TOTAL;Total;33.77;66.23
+ÁREA;Urbana;36.38;63.62
+ÁREA;Rural;14.23;85.77
+REGIÃO;Sudeste;39.18;60.82
+REGIÃO;Nordeste;22.79;77.21
+REGIÃO;Sul;43.33;56.67
+REGIÃO;Norte;24.42;75.58
+REGIÃO;Centro-Oeste;32.01;67.99
+RENDA FAMILIAR;Até 1 SM;16.07;83.93
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;29.3;70.7
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;46.84;53.16
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;58.52;41.48
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;76.22;23.78
+RENDA FAMILIAR;Mais de 10 SM;84.48;15.52
+RENDA FAMILIAR;Não tem renda;19.54;80.46
+RENDA FAMILIAR;Não sabe;32.95;67.05
+RENDA FAMILIAR;Não respondeu;40.72;59.28
+CLASSE SOCIAL;A;97.4;2.6
+CLASSE SOCIAL;B;85.48;14.52
+CLASSE SOCIAL;C;36.61;63.39
+CLASSE SOCIAL;DE;10.9;89.1
+Fonte: Núcleo de Informação e Coordenação do Ponto BR. (2024). Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros: TIC Domicílios 2024 [Tabelas].;;;
+¹ Considera-se um domicílio com acesso a computador todo aquele que menciona ao menos um entre os seguintes tipos: computador de mesa, notebook e tablet.;;;
+
+### 2024 | PROPORCAO | ABA A2
+A2 - DOMICÍLIOS COM COMPUTADOR, POR TIPO DE COMPUTADOR;;;;;;;;;;;;;
+Total de domicílios com computador;;;;;;;;;;;;;
+Percentual (%);;Computador de mesa;Computador de mesa;Computador de mesa;Computador de mesa;Notebook;Notebook;Notebook;Notebook;Tablet;Tablet;Tablet;Tablet
+;;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu
+TOTAL;Total;34.4954;65.504;0.0006;0;72.3606;27.6332;0.0063;-;28.0464;71.9254;0.0281;0
+ÁREA;Urbana;34.973;65.0264;0.0006;0;72.4674;27.526;0.0066;-;28.2015;71.7689;0.0296;0
+ÁREA;Rural;25.369;74.631;0;0;70.319;29.681;0;-;25.0839;74.9161;0;0
+REGIÃO;Sudeste;36.8975;63.1025;0;0;72.3295;27.6581;0.0123;-;29.6949;70.3051;0;0
+REGIÃO;Nordeste;25.6046;74.3954;0;0;66.8173;33.1827;0;-;33.0886;66.8381;0.0733;0
+REGIÃO;Sul;39.4732;60.5268;0;0;78.148;21.852;0;-;19.3944;80.5294;0.0761;0
+REGIÃO;Norte;26.8441;73.1454;0.0106;0;72.8074;27.1912;0.0014;-;27.449;72.539;0.012;0
+REGIÃO;Centro-Oeste;32.6228;67.3772;0;0;70.7722;29.2278;0;-;27.3554;72.6446;0;0
+RENDA FAMILIAR;Até 1 SM;31.5154;68.4846;0;0;54.529;45.4311;0.0399;-;38.4938;61.4138;0.0924;0
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;25.616;74.384;0;0;69.2411;30.7589;0;-;33.2062;66.7938;0;0
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;37.1;62.9;0;0;71.8347;28.1653;0;-;19.1101;80.89;0;0
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;40.2553;59.7447;0;0;78.991;21.009;0;-;23.2789;76.7211;0;0
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;34.3902;65.6098;0;0;90.1939;9.8061;0;-;26.4099;73.5901;0;0
+RENDA FAMILIAR;Mais de 10 SM;42.4109;57.5891;0;0;90.011;9.989;0;-;31.8874;68.1126;0;0
+RENDA FAMILIAR;Não tem renda;44.0049;55.9951;0;0;88.835;11.165;0;-;7.9475;92.0525;0;0
+RENDA FAMILIAR;Não sabe;46.6227;53.3618;0.0154;0;60.8483;39.1517;0;-;26.0727;73.5683;0.359;0
+RENDA FAMILIAR;Não respondeu;41.1742;58.8258;0;0;85.6728;14.3272;0;-;30.4445;69.5555;0;0
+CLASSE SOCIAL;A;71.3158;28.6842;0;0;98.7374;1.2626;0;-;39.6242;60.3758;0;0
+CLASSE SOCIAL;B;49.1851;50.8149;0;0;87.1687;12.8313;0;-;27.3611;72.5937;0.0452;0
+CLASSE SOCIAL;C;28.5586;71.4403;0.0011;0;68.6001;31.3884;0.0115;-;25.1023;74.8726;0.0251;0
+CLASSE SOCIAL;DE;16.859;83.141;0;0;45.7953;54.2047;0;-;41.9189;58.0811;0;0
+Fonte: Núcleo de Informação e Coordenação do Ponto BR. (2024). Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros: TIC Domicílios 2024 [Tabelas].;;;;;;;;;;;;;
+
+### 2024 | MARGEM DE ERRO | ABA A1
+A1 - DOMICÍLIOS COM COMPUTADOR¹;;;
+Total de domicílios;;;
+Margem de erro (%);;Sim;Não
+;;Sim;Não
+TOTAL;Total;1.676;1.676
+ÁREA;Urbana;1.918;1.918
+ÁREA;Rural;2.166;2.166
+REGIÃO;Sudeste;3.636;3.636
+REGIÃO;Nordeste;1.573;1.573
+REGIÃO;Sul;3.136;3.136
+REGIÃO;Norte;2.531;2.531
+REGIÃO;Centro-Oeste;3.06;3.06
+RENDA FAMILIAR;Até 1 SM;3.541;3.541
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;3.629;3.629
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;4.566;4.566
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;6.387;6.387
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;6.5;6.5
+RENDA FAMILIAR;Mais de 10 SM;10.213;10.213
+RENDA FAMILIAR;Não tem renda;10.566;10.566
+RENDA FAMILIAR;Não sabe;6.973;6.973
+RENDA FAMILIAR;Não respondeu;7.942;7.942
+CLASSE SOCIAL;A;3.34;3.34
+CLASSE SOCIAL;B;2.69;2.69
+CLASSE SOCIAL;C;2.233;2.233
+CLASSE SOCIAL;DE;2.076;2.076
+Fonte: Núcleo de Informação e Coordenação do Ponto BR. (2024). Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros: TIC Domicílios 2024 [Tabelas].;;;
+¹ Considera-se um domicílio com acesso a computador todo aquele que menciona ao menos um entre os seguintes tipos: computador de mesa, notebook e tablet.;;;
+
+### 2024 | MARGEM DE ERRO | ABA A2
+A2 - DOMICÍLIOS COM COMPUTADOR, POR TIPO DE COMPUTADOR;;;;;;;;;;;;;
+Total de domicílios com computador;;;;;;;;;;;;;
+Margem de erro (%);;Computador de mesa;Computador de mesa;Computador de mesa;Computador de mesa;Notebook;Notebook;Notebook;Notebook;Tablet;Tablet;Tablet;Tablet
+;;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu
+TOTAL;Total;2.7704;2.7703;0.0012;0;2.2561;2.2566;0.012;-;3.1031;3.1026;0.0406;0
+ÁREA;Urbana;2.8782;2.8781;0.0012;0;2.376;2.3767;0.0126;-;3.2462;3.2458;0.0428;0
+ÁREA;Rural;5.5194;5.5194;0;0;6.1253;6.1253;0;-;5.7139;5.7139;0;0
+REGIÃO;Sudeste;5.0277;5.0277;0;0;4.312;4.3119;0.0241;-;5.7689;5.7689;0;0
+REGIÃO;Nordeste;3.4411;3.4411;0;0;3.6729;3.6729;0;-;3.6016;3.599;0.1392;0
+REGIÃO;Sul;4.6165;4.6165;0;0;3.904;3.904;0;-;4.3497;4.3669;0.1659;0
+REGIÃO;Norte;4.512;4.5142;0.0211;0;4.4697;4.4698;0.0031;-;4.6395;4.6351;0.0211;0
+REGIÃO;Centro-Oeste;4.3891;4.3891;0;0;3.3296;3.3296;0;-;3.9433;3.9433;0;0
+RENDA FAMILIAR;Até 1 SM;6.4176;6.4176;0;0;6.1044;6.1061;0.0798;-;7.568;7.513;0.216;0
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;4.8178;4.8178;0;0;5.9413;5.9413;0;-;8.25;8.25;0;0
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;8.1934;8.1934;0;0;7.9782;7.9782;0;-;4.156;4.156;0;0
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;6.6876;6.6876;0;0;5.0365;5.0365;0;-;5.252;5.252;0;0
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;8.6574;8.6574;0;0;4.161;4.161;0;-;8.094;8.094;0;0
+RENDA FAMILIAR;Mais de 10 SM;20.5413;20.5413;0;0;6.2333;6.2333;0;-;15.502;15.502;0;0
+RENDA FAMILIAR;Não tem renda;36.9771;36.9771;0;0;13.0343;13.0343;0;-;11.028;11.028;0;0
+RENDA FAMILIAR;Não sabe;12.2098;12.2078;0.0306;0;11.6276;11.6276;0;-;11.261;11.189;0.67;0
+RENDA FAMILIAR;Não respondeu;11.5628;11.5628;0;0;7.6907;7.6907;0;-;11.412;11.412;0;0
+CLASSE SOCIAL;A;17.8408;17.8408;0;0;2.1915;2.1915;0;-;17.4031;17.4031;0;0
+CLASSE SOCIAL;B;7.2223;7.2223;0;0;5.8275;5.8275;0;-;6.4614;6.4614;0.0984;0
+CLASSE SOCIAL;C;3.9893;3.9893;0.0021;0;3.4724;3.47;0.0218;-;3.8249;3.8303;0.0459;0
+CLASSE SOCIAL;DE;5.7146;5.7146;0;0;10.688;10.688;0;-;12.3245;12.3245;0;0
+Fonte: Núcleo de Informação e Coordenação do Ponto BR. (2024). Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros: TIC Domicílios 2024 [Tabelas].;;;;;;;;;;;;;
+
+### 2025 | PROPORCAO | ABA A1
+A1 - DOMICÍLIOS COM COMPUTADOR¹;;;
+Total de domicílios;;;
+Percentual (%);;Sim;Não
+;;Sim;Não
+TOTAL;Total;31.68;68.32
+ÁREA;Urbana;33.83;66.17
+ÁREA;Rural;14.75;85.25
+REGIÃO;Sudeste;37.68;62.32
+REGIÃO;Nordeste;21.73;78.27
+REGIÃO;Sul;37.06;62.94
+REGIÃO;Norte;25.39;74.61
+REGIÃO;Centro-Oeste;27.89;72.11
+RENDA FAMILIAR;Até 1 SM;13.94;86.06
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;26.01;73.99
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;41.37;58.63
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;57.48;42.52
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;77.45;22.55
+RENDA FAMILIAR;Mais de 10 SM;63.09;36.91
+RENDA FAMILIAR;Não tem renda;29.56;70.44
+RENDA FAMILIAR;Não sabe;37.3;62.7
+RENDA FAMILIAR;Não respondeu;31.83;68.17
+CLASSE SOCIAL;A;96.767;3.233
+CLASSE SOCIAL;B;78.113;21.887
+CLASSE SOCIAL;C;33.806;66.194
+CLASSE SOCIAL;DE;9.587;90.413
+Fonte: Núcleo de Informação e Coordenação do Ponto BR. (2025). Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros: TIC Domicílios 2025 [Tabelas].;;;
+¹ Considera-se um domicílio com acesso a computador todo aquele que menciona ao menos um entre os seguintes tipos: computador de mesa, notebook e tablet.;;;
+
+### 2025 | PROPORCAO | ABA A2
+A2 - DOMICÍLIOS COM COMPUTADOR, POR TIPO DE COMPUTADOR;;;;;;;;;;;;;
+Total de domicílios com computador;;;;;;;;;;;;;
+Percentual (%);;Computador de mesa;Computador de mesa;Computador de mesa;Computador de mesa;Notebook;Notebook;Notebook;Notebook;Tablet;Tablet;Tablet;Tablet
+;;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu
+TOTAL;Total;38.633;61.3462;0.0209;0;71.6554;28.2813;0.0633;-;25.5721;74.3468;0.0811;-
+ÁREA;Urbana;39.537;60.441;0.022;0;71.6551;28.3419;0.003;-;25.2515;74.6802;0.0683;-
+ÁREA;Rural;22.329;77.671;0;0;71.6603;27.1893;1.1504;-;31.351;68.3381;0.3109;-
+REGIÃO;Sudeste;44.6106;55.3894;0;0;70.9176;28.9641;0.1183;-;24.5077;75.4923;0;-
+REGIÃO;Nordeste;28.1947;71.6911;0.1142;0;67.3209;32.6633;0.0158;-;31.0929;68.6149;0.2922;-
+REGIÃO;Sul;35.5049;64.4951;0;0;77.0048;22.9952;0;-;23.8926;75.9874;0.1201;-
+REGIÃO;Norte;29.4212;70.5748;0.004;0;73.0035;26.9965;0;-;26.1616;73.808;0.0304;-
+REGIÃO;Centro-Oeste;37.8005;62.1995;0;0;73.4848;26.5152;0;-;22.8702;77.0557;0.0742;-
+RENDA FAMILIAR;Até 1 SM;31.3608;68.6374;0.0018;0;62.258;37.7216;0.0205;-;29.8508;70.1492;0;-
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;35.4828;64.5172;0;0;65.3998;34.6002;0;-;23.3438;76.5362;0.12;-
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;37.3825;62.6175;0;0;71.2999;28.7001;0;-;21.3188;78.6538;0.0274;-
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;41.2622;58.7378;0;0;76.0429;23.9571;0;-;25.7832;74.2168;0;-
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;50.1902;49.6416;0.1683;0;85.6081;14.3919;0;-;26.4172;73.4145;0.1683;-
+RENDA FAMILIAR;Mais de 10 SM;36.8137;63.1863;0;0;82.8229;17.1771;0;-;37.7856;62.2144;0;-
+RENDA FAMILIAR;Não tem renda;26.1013;73.8987;0;0;72.7849;27.2151;0;-;10.6379;89.3621;0;-
+RENDA FAMILIAR;Não sabe;43.9873;56.0127;0;0;66.223;32.698;1.0789;-;23.1298;76.37;0.5002;-
+RENDA FAMILIAR;Não respondeu;39.2936;60.7064;0;0;73.4043;26.5957;0;-;33.9294;66.0706;0;-
+CLASSE SOCIAL;A;88.5984;11.4016;0;0;96.9432;3.0568;0;-;50.3824;49.6176;0;-
+CLASSE SOCIAL;B;53.7596;46.2397;0.0008;0;85.6181;14.3819;0;-;27.4889;72.3732;0.1379;-
+CLASSE SOCIAL;C;30.9594;69.0029;0.0377;0;65.9051;33.979;0.1159;-;21.4501;78.4827;0.0672;-
+CLASSE SOCIAL;DE;19.7505;80.2495;0;0;52.5437;47.4563;0;-;34.8472;65.1528;0;-
+Fonte: Núcleo de Informação e Coordenação do Ponto BR. (2025). Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros: TIC Domicílios 2025 [Tabelas].;;;;;;;;;;;;;
+
+### 2025 | MARGEM DE ERRO | ABA A1
+A1 - DOMICÍLIOS COM COMPUTADOR¹;;;
+Total de domicílios;;;
+Margem de erro (%);;Sim;Não
+;;Sim;Não
+TOTAL;Total;1.338;1.338
+ÁREA;Urbana;1.506;1.506
+ÁREA;Rural;2.125;2.125
+REGIÃO;Sudeste;2.934;2.934
+REGIÃO;Nordeste;1.466;1.466
+REGIÃO;Sul;2.775;2.775
+REGIÃO;Norte;2.695;2.695
+REGIÃO;Centro-Oeste;2.304;2.304
+RENDA FAMILIAR;Até 1 SM;1.361;1.361
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;2.127;2.127
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;3.88;3.88
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;5.153;5.153
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;5.045;5.045
+RENDA FAMILIAR;Mais de 10 SM;9.995;9.995
+RENDA FAMILIAR;Não tem renda;10.852;10.852
+RENDA FAMILIAR;Não sabe;6.559;6.559
+RENDA FAMILIAR;Não respondeu;6.341;6.341
+CLASSE SOCIAL;A;2.5338;2.5338
+CLASSE SOCIAL;B;6.2878;6.2878
+CLASSE SOCIAL;C;1.8084;1.8084
+CLASSE SOCIAL;DE;0.9498;0.9498
+Fonte: Núcleo de Informação e Coordenação do Ponto BR. (2025). Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros: TIC Domicílios 2025 [Tabelas].;;;
+¹ Considera-se um domicílio com acesso a computador todo aquele que menciona ao menos um entre os seguintes tipos: computador de mesa, notebook e tablet.;;;
+
+### 2025 | MARGEM DE ERRO | ABA A2
+A2 - DOMICÍLIOS COM COMPUTADOR, POR TIPO DE COMPUTADOR;;;;;;;;;;;;;
+Total de domicílios com computador;;;;;;;;;;;;;
+Margem de erro (%);;Computador de mesa;Computador de mesa;Computador de mesa;Computador de mesa;Notebook;Notebook;Notebook;Notebook;Tablet;Tablet;Tablet;Tablet
+;;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu;Sim;Não;Não sabe;Não respondeu
+TOTAL;Total;2.7441;2.7413;0.041;0;2.4631;2.4622;0.1248;-;2.3848;2.3805;0.08;-
+ÁREA;Urbana;2.8636;2.8606;0.0433;0;2.6108;2.6117;0.0068;-;2.512;2.5106;0.0756;-
+ÁREA;Rural;5.39;5.39;0;0;6.4303;5.62;2.3422;-;6.4258;6.4544;0.6801;-
+REGIÃO;Sudeste;4.5801;4.5801;0;0;4.2534;4.2442;0.2456;-;4.0664;4.0664;0;-
+REGIÃO;Nordeste;3.2944;3.2642;0.228;0;3.1804;3.1783;0.0364;-;3.042;3.0429;0.3862;-
+REGIÃO;Sul;4.6257;4.6257;0;0;3.9524;3.9524;0;-;3.6958;3.6928;0.2008;-
+REGIÃO;Norte;4.5503;4.5503;0.0088;0;4.3854;4.3854;0;-;4.3659;4.3687;0.064;-
+REGIÃO;Centro-Oeste;4.1825;4.1825;0;0;3.5785;3.5785;0;-;3.5924;3.5888;0.1487;-
+RENDA FAMILIAR;Até 1 SM;5.877;5.8769;0.0038;0;5.9843;5.9919;0.0463;-;5.6194;5.6194;0;-
+RENDA FAMILIAR;Mais de 1 SM até 2 SM;4.6362;4.6362;0;0;4.2941;4.2941;0;-;3.5079;3.4864;0.1748;-
+RENDA FAMILIAR;Mais de 2 SM até 3 SM;6.1875;6.1875;0;0;5.5149;5.5149;0;-;4.7925;4.8038;0.058;-
+RENDA FAMILIAR;Mais de 3 SM até 5 SM;6.7021;6.7021;0;0;6.64;6.64;0;-;5.6567;5.6567;0;-
+RENDA FAMILIAR;Mais de 5 SM até 10 SM;8.1194;8.1297;0.3246;0;5.4293;5.4293;0;-;6.5716;6.6055;0.3246;-
+RENDA FAMILIAR;Mais de 10 SM;15.7394;15.7394;0;0;11.6669;11.6669;0;-;16.4268;16.4268;0;-
+RENDA FAMILIAR;Não tem renda;17.8187;17.8187;0;0;17.9119;17.9119;0;-;10.4778;10.4778;0;-
+RENDA FAMILIAR;Não sabe;12.4932;12.4932;0;0;13.3069;13.2743;2.259;-;8.8084;8.8963;1.0312;-
+RENDA FAMILIAR;Não respondeu;10.4314;10.4314;0;0;9.7401;9.7401;0;-;11.8474;11.8474;0;-
+CLASSE SOCIAL;A;12.6266;12.6266;0;0;3.7503;3.7503;0;-;14.7275;14.7275;0;-
+CLASSE SOCIAL;B;5.6835;5.6835;0.0017;0;4.3633;4.3633;0;-;5.0924;5.0922;0.2179;-
+CLASSE SOCIAL;C;3.2108;3.2062;0.0746;0;3.2535;3.2736;0.2301;-;2.5678;2.5745;0.0848;-
+CLASSE SOCIAL;DE;3.4693;3.4693;0;0;5.1913;5.1913;0;-;4.8764;4.8764;0;-
+Fonte: Núcleo de Informação e Coordenação do Ponto BR. (2025). Pesquisa sobre o uso das tecnologias de informação e comunicação nos domicílios brasileiros: TIC Domicílios 2025 [Tabelas].;;;;;;;;;;;;;
