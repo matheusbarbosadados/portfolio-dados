@@ -1,8 +1,8 @@
-###### **CORTAR VÍDEO**
+###### **EDITOR DE VÍDEO**
 
 
 
-Script que corta um trecho de um vídeo, escolhendo o início e o fim, e salva o resultado como um arquivo novo.
+Script que reúne, em um menu só, as principais ferramentas para editar um vídeo: cortar um trecho, girar, espelhar e comprimir para um tamanho escolhido. O resultado é sempre salvo como um arquivo novo.
 
 
 
@@ -10,9 +10,9 @@ Script que corta um trecho de um vídeo, escolhendo o início e o fim, e salva o
 
 
 
-**1_editor_video.py** - corta o trecho escolhido do vídeo
+**editor_video.py** - menu principal com cortar, girar, espelhar e comprimir
 
-**sons.py** - toca um aviso sonoro quando o corte termina (opcional)
+**sons.py** - toca um aviso sonoro quando cada ação termina (opcional)
 
 
 
@@ -22,7 +22,7 @@ Script que corta um trecho de um vídeo, escolhendo o início e o fim, e salva o
 
 1. Instale as bibliotecas: pip install imageio-ffmpeg pygame
 2. Se já tiver o FFmpeg instalado no Windows, o script usa ele automaticamente.
-3. Para o aviso sonoro, deixe o sons.py na mesma pasta do cortar_video.py.
+3. Para o aviso sonoro, deixe o sons.py na mesma pasta do editor_video.py.
 
 
 
@@ -31,10 +31,15 @@ Script que corta um trecho de um vídeo, escolhendo o início e o fim, e salva o
 
 
 1. Abra o script e clique no ícone de executar.
-2. Escolha o vídeo na janela que abre.
-3. Informe o início e o fim do corte no terminal. Se apertar Enter sem escolher nada, o corte começa no início ou vai até o final do vídeo.
-4. Escolha o modo: 1 (rápido) ou 2 (preciso).
+2. No menu, escolha uma opção: 1 (editar), 2 (girar), 3 (espelhar), 4 (comprimir) ou 0 (sair).
+3. Escolha o vídeo na janela que abre.
+4. Siga as perguntas no terminal:
+   - Editar: informe o início e o fim do corte (Enter sem escolher nada começa no início ou vai até o final) e escolha o modo, 1 (rápido) ou 2 (preciso).
+   - Girar: escolha 90 graus para a direita, 90 graus para a esquerda ou 180 graus.
+   - Espelhar: escolha horizontal ou vertical.
+   - Comprimir: informe o tamanho desejado em MB.
 5. Aguarde a mensagem de conclusão e abra o arquivo gerado.
+6. Ao terminar, o menu volta e você pode fazer outra ação. Digite 0 para sair.
 
 
 
@@ -43,13 +48,15 @@ Script que corta um trecho de um vídeo, escolhendo o início e o fim, e salva o
 
 
 1. Procura o FFmpeg instalado ou o que vem com o imageio-ffmpeg.
-2. Abre uma janela para escolher o vídeo.
-3. Aceita o tempo em minutos e segundos (5:01), só em segundos (301) ou em horas, minutos e segundos (1:01:00).
-4. Confere se o fim é maior que o início.
-5. No modo rápido, copia o trecho sem refazer o vídeo, sem perda de qualidade.
-6. No modo preciso, refaz o vídeo e corta no ponto exato, mas demora mais.
-7. Salva o resultado na mesma pasta do vídeo, com o final "_corte" no nome. Se o nome já existir, cria "_corte2", "_corte3" e assim por diante, sem apagar nada.
-8. No final, mostra o tempo total de execução e toca o aviso sonoro.
+2. Abre uma janela, na pasta do script, para escolher o vídeo.
+3. Editar: aceita o tempo em minutos e segundos (5:01), só em segundos (301) ou em horas, minutos e segundos (1:01:00), e confere se o fim é maior que o início.
+4. No modo rápido, copia o trecho sem refazer o vídeo, sem perda de qualidade.
+5. No modo preciso, refaz o vídeo e corta no ponto exato, mas demora mais.
+6. Girar e espelhar: refazem o vídeo com qualidade muito próxima da original e mostram a porcentagem de andamento.
+7. Comprimir: lê a duração do vídeo, calcula a taxa de bits necessária para chegar perto do tamanho escolhido e comprime em duas etapas (análise e compressão), o que mantém a melhor qualidade possível para aquele tamanho.
+8. Se o tamanho pedido for pequeno demais para a duração do vídeo, avisa que a imagem ficará ruim e pergunta se deve continuar.
+9. Salva o resultado na mesma pasta do vídeo, com o final "_corte", "_girado", "_espelhado" ou "_comprimido" no nome. Se o nome já existir, cria o número seguinte (2, 3 e assim por diante), sem apagar nada. O vídeo original nunca é alterado.
+10. A cada ação concluída, mostra o tempo gasto e toca o aviso sonoro. Ao sair, mostra o tempo total de execução.
 
 
 
@@ -57,7 +64,7 @@ Script que corta um trecho de um vídeo, escolhendo o início e o fim, e salva o
 
 
 
-imageio-ffmpeg, pygame (opcional), tkinter, subprocess, shutil, pathlib, time, os
+imageio-ffmpeg, pygame (opcional), tkinter, subprocess, shutil, pathlib, collections, re, time, os
 
 
 
@@ -66,7 +73,10 @@ imageio-ffmpeg, pygame (opcional), tkinter, subprocess, shutil, pathlib, time, o
 
 
 - Depende do FFmpeg.
-- No modo rápido, o corte pode variar alguns segundos em relação ao tempo informado.
+- No modo rápido do corte, o ponto de corte pode variar alguns segundos em relação ao tempo informado.
 - O modo preciso é mais lento, pois refaz o vídeo.
 - Corta apenas um trecho por vez.
+- Girar, espelhar e comprimir salvam o resultado sempre em formato MP4.
+- Comprimir sempre perde alguma qualidade, e o tamanho final fica próximo do pedido, mas não exatamente igual.
+- Em vídeos muito longos, tamanhos muito pequenos deixam a imagem com pouca qualidade.
 - Sem o pygame, o aviso sonoro usa um beep simples do Windows.
