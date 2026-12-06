@@ -21,6 +21,7 @@ Clique na imagem para abrir o painel no navegador.
 
 ---
 
+
 ## 🎯 O que o projeto descobriu
 
 - **Nas capitais, o diagnóstico informado de depressão subiu de 10,9% (2020) para 14,5% (2024).** Resultado do Vigitel, com peso.
