@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Depressão no Brasil</title>
+<script>try{var t=localStorage.getItem("tema_depressao");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<style>
+:root{color-scheme:dark;--bg:#0f0f10;--surface:#191919;--text:#efefef;--text2:#9c9c9c;--grid:#2c2c2c;--grid2:#4d4d4d;--faixa:#242424;--borda:#2a2a2a;--s1:#338ced;--s2:#e76624;--s3:#00a888;--accent:#5aa5f5}
+:root[data-theme="light"]{color-scheme:light;--bg:#f4f5f7;--surface:#ffffff;--text:#191919;--text2:#666666;--grid:#e6e6e6;--grid2:#b5b5b5;--faixa:#ececec;--borda:#e1e3e6;--s1:#257de0;--s2:#f47230;--s3:#00b894;--accent:#1a64bd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.5}
+header,main,footer{max-width:1080px;margin:0 auto;padding:0 18px}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding-top:32px;padding-bottom:8px}
+h1{font-size:30px;margin:0 0 6px}
+.sub{color:var(--text2);margin:0;max-width:760px}
+h2{font-size:18px;margin:0 0 4px}
+.card{background:var(--surface);border:1px solid var(--borda);border-radius:14px;padding:20px;margin:16px 0}
+.desc{color:var(--text2);font-size:14px;margin:0 0 12px}
+.nota{color:var(--text2);font-size:13px;margin:12px 0 0}
+.nota b{color:var(--text)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:16px 0}
+.kpi{background:var(--surface);border:1px solid var(--borda);border-radius:14px;padding:14px 16px}
+.kpi-n{display:block;font-size:26px;font-weight:700;line-height:1.1;white-space:nowrap}
+.kpi-t{display:block;font-size:13px;color:var(--text2);margin-top:4px}
+.frase{font-size:17px;margin:16px 0 0}
+.barra{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 4px;font-size:14px;color:var(--text2)}
+.botoes{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+button{font:inherit;font-size:14px;padding:6px 12px;border-radius:8px;border:1px solid var(--borda);background:var(--surface);color:var(--text);cursor:pointer}
+button.on{background:var(--text);color:var(--surface);border-color:var(--text)}
+button:focus-visible{outline:2px solid var(--s1);outline-offset:2px}
+.legenda{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;margin:0 0 8px}
+.leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:820px){.grade{grid-template-columns:1fr}}
+.grade .card{margin:0}
+svg{display:block;max-width:100%;overflow:visible}
+svg text{font-size:12px;fill:var(--text2);font-family:inherit}
+svg text.rot{font-size:12px;fill:var(--text)}
+svg text.val{font-size:11px}
+svg text.forte{fill:var(--text);font-weight:600}
+#tip{position:absolute;display:none;pointer-events:none;background:var(--surface);color:var(--text);border:1px solid var(--grid2);border-radius:10px;padding:8px 10px;font-size:13px;box-shadow:0 4px 14px rgba(0,0,0,.18);z-index:10;max-width:280px}
+.tl i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.tl .n{color:var(--text2);font-size:12px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin-top:10px}
+th,td{border-bottom:1px solid var(--borda);padding:6px 8px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+details{margin-top:12px;font-size:14px}
+summary{cursor:pointer;color:var(--text2)}
+ul{margin:8px 0 0;padding-left:20px;font-size:14px}
+li{margin:4px 0}
+footer{padding-bottom:40px;color:var(--text2);font-size:13px}
+footer a{color:var(--accent);margin-left:8px}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Depressão no Brasil</h1>
+    <p class="sub">O diagnóstico de depressão está aumentando? Os dados vêm do Vigitel (capitais, 2020 a 2024) e do Covitel 2023 (Brasil, com ansiedade e remédios).</p>
+  </div>
+  <button id="bTema" type="button"></button>
+</header>
+<main>
+  <p class="frase" id="frase"></p>
+  <div class="kpis" id="kpis"></div>
+  <div class="barra"><span>Forma de cálculo:</span><div class="botoes" id="bPeso" style="margin:0"></div></div>
+  <p class="nota" style="margin-top:0">"Com peso" ajusta a amostra para representar a população adulta de cada capital (recomendado). "Sem peso" é a contagem simples das respostas.</p>
+
+  <section class="card">
+    <h2>Diagnóstico de depressão ao longo do tempo</h2>
+    <p class="desc">Porcentagem de adultos das capitais que dizem ter recebido de um médico o diagnóstico de depressão.</p>
+    <div class="legenda" id="legT"></div>
+    <div id="gTempo"></div>
+    <p class="nota"><b>Sobre 2022:</b> o arquivo oficial do Vigitel não traz nenhuma entrevista de 2022, e a pergunta sobre depressão só existe a partir de 2020. Por isso o ano aparece como uma faixa vazia. O trecho tracejado liga 2021 a 2023 só para guiar o olhar, não é medição. <b>Celular:</b> até 2021 o Vigitel ligou apenas para telefones fixos, e de 2023 em diante inclui celulares. Essa mudança pode afetar a comparação entre 2021 e 2023.</p>
+    <details>
+      <summary>Ver os números em tabela</summary>
+      <div id="tabela"></div>
+    </details>
+  </section>
+
+  <div class="grade">
+    <section class="card">
+      <h2>Homens e mulheres</h2>
+      <p class="desc">Diagnóstico de depressão por sexo.</p>
+      <div class="legenda" id="legS"></div>
+      <div id="gSexo"></div>
+    </section>
+    <section class="card">
+      <h2>Remédios entre quem tem o diagnóstico</h2>
+      <p class="desc">Receberam receita (entre os diagnosticados) e estavam tomando o remédio na época da pesquisa (entre quem recebeu receita).</p>
+      <div class="legenda" id="legM"></div>
+      <div id="gMed"></div>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>Quem tem mais diagnóstico?</h2>
+    <p class="desc">Compare grupos em um ano. Escolha o recorte e o ano.</p>
+    <div class="botoes" id="bDimV"></div>
+    <div class="botoes" id="bAnoV"></div>
+    <div id="gGrupoV"></div>
+  </section>
+
+  <h2 style="margin:28px 0 0">Retrato de 2023 no Brasil (Covitel)</h2>
+  <p class="desc" style="margin-top:4px">O Covitel cobre o Brasil e as cinco regiões, mas é de um ano só. Serve para comparar diagnósticos e remédios, não para mostrar tendência.</p>
+
+  <div class="grade">
+    <section class="card">
+      <h2>Depressão, ansiedade e as duas</h2>
+      <p class="desc">Porcentagem de adultos com cada diagnóstico informado.</p>
+      <div id="gCovTotal"></div>
+    </section>
+    <section class="card">
+      <h2>Remédios entre quem tem o diagnóstico</h2>
+      <p class="desc">Porcentagem entre as pessoas com cada diagnóstico.</p>
+      <div class="legenda" id="legCM"></div>
+      <div id="gCovMed"></div>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>Quem tem mais diagnóstico? (Covitel 2023)</h2>
+    <p class="desc">Depressão, ansiedade e as duas juntas, por grupo.</p>
+    <div class="botoes" id="bDimC"></div>
+    <div class="legenda" id="legCG"></div>
+    <div id="gCovGrupo"></div>
+  </section>
+
+  <section class="card">
+    <h2>Referência: PNS 2019 (IBGE)</h2>
+    <p class="desc" style="margin:0">Cerca de <b>7,8 milhões</b> de adultos com diagnóstico de depressão usaram medicamento nas duas semanas anteriores à pesquisa. É um número único de 2019, usado só como referência de tamanho. Não mostra tendência e não é comparável diretamente com as porcentagens acima.</p>
+  </section>
+
+  <section class="card">
+    <h2>Como ler este painel</h2>
+    <ul id="avisos"></ul>
+  </section>
+</main>
+<footer>
+  <p id="rodape"></p>
+  <p style="margin-top:1.5rem;font-weight:bold;color:var(--accent);">
+    Desenvolvido por Matheus Barbosa | Projeto com IA (Claude), Python e JavaScript puro
+    <a href="https://github.com/matheusbarbosadados" target="_blank" rel="noopener">Acesse meu GitHub</a>
+  </p>
+</footer>
+<div id="tip" role="tooltip"></div>
+<script id="dados" type="application/json">{"gerado_em": "06/12/2026 01:22", "avisos": ["Diagnóstico informado pela própria pessoa: o aumento pode refletir mais diagnósticos, não necessariamente mais doença.", "Vigitel cobre as capitais e o Distrito Federal, não o Brasil inteiro.", "O Vigitel só tem a pergunta de depressão a partir de 2020 e não tem 2022.", "Até 2021 o Vigitel usou só telefone fixo; de 2023 em diante inclui celular, o que pode afetar a comparação.", "De 2020 a 2024 o Vigitel teve cerca de 22 a 27 mil respostas válidas por ano, menos que nas edições anteriores", "O Covitel é de 2023 (um ano só) e cobre o Brasil e suas cinco regiões."], "vigitel": {"arquivo": "vigitel-2006-2024-peso-rake_slabel.csv", "anos": [2020, 2021, 2023, 2024], "total": {"2020": {"depressao": {"n": 27049, "casos": 3335, "sem_peso": 12.33, "com_peso": 10.89}, "receita": {"n": 3322, "casos": 2967, "sem_peso": 89.31, "com_peso": 86.57}, "tomando": {"n": 2965, "casos": 1668, "sem_peso": 56.26, "com_peso": 51.01}}, "2021": {"depressao": {"n": 27054, "casos": 3540, "sem_peso": 13.08, "com_peso": 11.65}, "receita": {"n": 3526, "casos": 3059, "sem_peso": 86.76, "com_peso": 86.43}, "tomando": {"n": 3059, "casos": 1908, "sem_peso": 62.37, "com_peso": 55.6}}, "2023": {"depressao": {"n": 21672, "casos": 2972, "sem_peso": 13.71, "com_peso": 12.73}, "receita": {"n": 2968, "casos": 2561, "sem_peso": 86.29, "com_peso": 85.45}, "tomando": {"n": 2964, "casos": 1494, "sem_peso": 50.4, "com_peso": 52.09}}, "2024": {"depressao": {"n": 27022, "casos": 3872, "sem_peso": 14.33, "com_peso": 14.47}, "receita": {"n": 3866, "casos": 3346, "sem_peso": 86.55, "com_peso": 85.77}, "tomando": {"n": 3344, "casos": 1902, "sem_peso": 56.88, "com_peso": 58.05}}}, "por_sexo": {"2020": {"Feminino": {"n": 17302, "casos": 2694, "sem_peso": 15.57, "com_peso": 14.83}, "Masculino": {"n": 9747, "casos": 641, "sem_peso": 6.58, "com_peso": 6.02}}, "2021": {"Feminino": {"n": 17791, "casos": 2845, "sem_peso": 15.99, "com_peso": 15.24}, "Masculino": {"n": 9263, "casos": 695, "sem_peso": 7.5, "com_peso": 7.2}}, "2023": {"Feminino": {"n": 13544, "casos": 2368, "sem_peso": 17.48, "com_peso": 17.26}, "Masculino": {"n": 8128, "casos": 604, "sem_peso": 7.43, "com_peso": 7.25}}, "2024": {"Feminino": {"n": 15151, "casos": 2953, "sem_peso": 19.49, "com_peso": 19.62}, "Masculino": {"n": 11871, "casos": 919, "sem_peso": 7.74, "com_peso": 8.35}}}, "por_idade": {"2020": {"18 a 24": {"n": 2073, "casos": 184, "sem_peso": 8.88, "com_peso": 8.27}, "25 a 34": {"n": 2724, "casos": 247, "sem_peso": 9.07, "com_peso": 9.59}, "35 a 44": {"n": 3901, "casos": 443, "sem_peso": 11.36, "com_peso": 10.37}, "45 a 54": {"n": 4200, "casos": 519, "sem_peso": 12.36, "com_peso": 11.91}, "55 a 64": {"n": 5227, "casos": 683, "sem_peso": 13.07, "com_peso": 13.37}, "65 ou mais": {"n": 8924, "casos": 1259, "sem_peso": 14.11, "com_peso": 12.32}}, "2021": {"18 a 24": {"n": 1715, "casos": 194, "sem_peso": 11.31, "com_peso": 10.68}, "25 a 34": {"n": 2469, "casos": 234, "sem_peso": 9.48, "com_peso": 10.11}, "35 a 44": {"n": 3551, "casos": 420, "sem_peso": 11.83, "com_peso": 11.09}, "45 a 54": {"n": 3878, "casos": 493, "sem_peso": 12.71, "com_peso": 12.28}, "55 a 64": {"n": 5041, "casos": 733, "sem_peso": 14.54, "com_peso": 12.99}, "65 ou mais": {"n": 10400, "casos": 1466, "sem_peso": 14.1, "com_peso": 13.19}}, "2023": {"18 a 24": {"n": 1823, "casos": 211, "sem_peso": 11.57, "com_peso": 10.7}, "25 a 34": {"n": 3213, "casos": 338, "sem_peso": 10.52, "com_peso": 10.98}, "35 a 44": {"n": 4070, "casos": 529, "sem_peso": 13.0, "com_peso": 13.79}, "45 a 54": {"n": 3839, "casos": 542, "sem_peso": 14.12, "com_peso": 12.33}, "55 a 64": {"n": 3663, "casos": 574, "sem_peso": 15.67, "com_peso": 13.6}, "65 ou mais": {"n": 5064, "casos": 778, "sem_peso": 15.36, "com_peso": 14.71}}, "2024": {"18 a 24": {"n": 2291, "casos": 299, "sem_peso": 13.05, "com_peso": 11.82}, "25 a 34": {"n": 5159, "casos": 647, "sem_peso": 12.54, "com_peso": 13.86}, "35 a 44": {"n": 6417, "casos": 855, "sem_peso": 13.32, "com_peso": 13.65}, "45 a 54": {"n": 5614, "casos": 875, "sem_peso": 15.59, "com_peso": 16.46}, "55 a 64": {"n": 4121, "casos": 673, "sem_peso": 16.33, "com_peso": 16.41}, "65 ou mais": {"n": 3420, "casos": 523, "sem_peso": 15.29, "com_peso": 14.47}}}, "por_capital": {"2020": {"Aracaju": {"n": 1000, "casos": 111, "sem_peso": 11.1, "com_peso": 10.6}, "Belo Horizonte": {"n": 999, "casos": 182, "sem_peso": 18.22, "com_peso": 15.39}, "Belém": {"n": 1005, "casos": 79, "sem_peso": 7.86, "com_peso": 7.43}, "Boa Vista": {"n": 1002, "casos": 102, "sem_peso": 10.18, "com_peso": 7.92}, "Campo Grande": {"n": 1000, "casos": 135, "sem_peso": 13.5, "com_peso": 12.38}, "Cuiabá": {"n": 1001, "casos": 127, "sem_peso": 12.69, "com_peso": 11.68}, "Curitiba": {"n": 1004, "casos": 194, "sem_peso": 19.32, "com_peso": 18.0}, "Distrito Federal": {"n": 1001, "casos": 151, "sem_peso": 15.08, "com_peso": 13.89}, "Florianópolis": {"n": 1000, "casos": 165, "sem_peso": 16.5, "com_peso": 12.27}, "Fortaleza": {"n": 1001, "casos": 106, "sem_peso": 10.59, "com_peso": 8.34}, "Goiânia": {"n": 1006, "casos": 143, "sem_peso": 14.21, "com_peso": 12.47}, "João Pessoa": {"n": 999, "casos": 101, "sem_peso": 10.11, "com_peso": 9.57}, "Macapá": {"n": 1012, "casos": 90, "sem_peso": 8.89, "com_peso": 7.33}, "Maceió": {"n": 998, "casos": 130, "sem_peso": 13.03, "com_peso": 10.99}, "Manaus": {"n": 1000, "casos": 82, "sem_peso": 8.2, "com_peso": 7.31}, "Natal": {"n": 1000, "casos": 127, "sem_peso": 12.7, "com_peso": 11.19}, "Palmas": {"n": 999, "casos": 118, "sem_peso": 11.81, "com_peso": 11.62}, "Porto Alegre": {"n": 1003, "casos": 202, "sem_peso": 20.14, "com_peso": 17.63}, "Porto Velho": {"n": 1001, "casos": 111, "sem_peso": 11.09, "com_peso": 8.94}, "Recife": {"n": 1000, "casos": 108, "sem_peso": 10.8, "com_peso": 9.18}, "Rio Branco": {"n": 1001, "casos": 122, "sem_peso": 12.19, "com_peso": 10.81}, "Rio de Janeiro": {"n": 999, "casos": 121, "sem_peso": 12.11, "com_peso": 12.26}, "Salvador": {"n": 999, "casos": 80, "sem_peso": 8.01, "com_peso": 6.74}, "São Luís": {"n": 1005, "casos": 84, "sem_peso": 8.36, "com_peso": 7.48}, "São Paulo": {"n": 1008, "casos": 121, "sem_peso": 12.0, "com_peso": 9.45}, "Teresina": {"n": 1001, "casos": 111, "sem_peso": 11.09, "com_peso": 10.28}, "Vitória": {"n": 1005, "casos": 132, "sem_peso": 13.13, "com_peso": 12.53}}, "2021": {"Aracaju": {"n": 1001, "casos": 120, "sem_peso": 11.99, "com_peso": 11.17}, "Belo Horizonte": {"n": 997, "casos": 188, "sem_peso": 18.86, "com_peso": 16.84}, "Belém": {"n": 1009, "casos": 89, "sem_peso": 8.82, "com_peso": 7.47}, "Boa Vista": {"n": 999, "casos": 109, "sem_peso": 10.91, "com_peso": 10.8}, "Campo Grande": {"n": 999, "casos": 174, "sem_peso": 17.42, "com_peso": 16.15}, "Cuiabá": {"n": 1001, "casos": 124, "sem_peso": 12.39, "com_peso": 10.22}, "Curitiba": {"n": 1006, "casos": 181, "sem_peso": 17.99, "com_peso": 16.27}, "Distrito Federal": {"n": 1003, "casos": 134, "sem_peso": 13.36, "com_peso": 12.01}, "Florianópolis": {"n": 999, "casos": 189, "sem_peso": 18.92, "com_peso": 17.22}, "Fortaleza": {"n": 1006, "casos": 113, "sem_peso": 11.23, "com_peso": 11.96}, "Goiânia": {"n": 999, "casos": 145, "sem_peso": 14.51, "com_peso": 10.94}, "João Pessoa": {"n": 1002, "casos": 113, "sem_peso": 11.28, "com_peso": 11.12}, "Macapá": {"n": 1001, "casos": 92, "sem_peso": 9.19, "com_peso": 8.16}, "Maceió": {"n": 998, "casos": 126, "sem_peso": 12.63, "com_peso": 11.91}, "Manaus": {"n": 1002, "casos": 96, "sem_peso": 9.58, "com_peso": 9.56}, "Natal": {"n": 1001, "casos": 140, "sem_peso": 13.99, "com_peso": 12.32}, "Palmas": {"n": 1007, "casos": 143, "sem_peso": 14.2, "com_peso": 12.35}, "Porto Alegre": {"n": 1004, "casos": 182, "sem_peso": 18.13, "com_peso": 17.02}, "Porto Velho": {"n": 999, "casos": 129, "sem_peso": 12.91, "com_peso": 11.05}, "Recife": {"n": 994, "casos": 135, "sem_peso": 13.58, "com_peso": 13.41}, "Rio Branco": {"n": 1000, "casos": 129, "sem_peso": 12.9, "com_peso": 10.76}, "Rio de Janeiro": {"n": 1004, "casos": 134, "sem_peso": 13.35, "com_peso": 12.19}, "Salvador": {"n": 1000, "casos": 91, "sem_peso": 9.1, "com_peso": 8.1}, "São Luís": {"n": 1003, "casos": 87, "sem_peso": 8.67, "com_peso": 8.15}, "São Paulo": {"n": 1013, "casos": 131, "sem_peso": 12.93, "com_peso": 10.27}, "Teresina": {"n": 1000, "casos": 119, "sem_peso": 11.9, "com_peso": 10.99}, "Vitória": {"n": 1007, "casos": 127, "sem_peso": 12.61, "com_peso": 10.96}}, "2023": {"Aracaju": {"n": 805, "casos": 99, "sem_peso": 12.3, "com_peso": 11.14}, "Belo Horizonte": {"n": 801, "casos": 153, "sem_peso": 19.1, "com_peso": 17.69}, "Belém": {"n": 810, "casos": 83, "sem_peso": 10.25, "com_peso": 9.73}, "Boa Vista": {"n": 798, "casos": 87, "sem_peso": 10.9, "com_peso": 11.12}, "Campo Grande": {"n": 802, "casos": 138, "sem_peso": 17.21, "com_peso": 14.2}, "Cuiabá": {"n": 798, "casos": 98, "sem_peso": 12.28, "com_peso": 10.89}, "Curitiba": {"n": 811, "casos": 129, "sem_peso": 15.91, "com_peso": 14.62}, "Distrito Federal": {"n": 801, "casos": 129, "sem_peso": 16.1, "com_peso": 14.17}, "Florianópolis": {"n": 805, "casos": 128, "sem_peso": 15.9, "com_peso": 13.38}, "Fortaleza": {"n": 800, "casos": 110, "sem_peso": 13.75, "com_peso": 13.32}, "Goiânia": {"n": 798, "casos": 134, "sem_peso": 16.79, "com_peso": 14.57}, "João Pessoa": {"n": 801, "casos": 101, "sem_peso": 12.61, "com_peso": 11.36}, "Macapá": {"n": 806, "casos": 88, "sem_peso": 10.92, "com_peso": 10.01}, "Maceió": {"n": 800, "casos": 100, "sem_peso": 12.5, "com_peso": 11.7}, "Manaus": {"n": 800, "casos": 88, "sem_peso": 11.0, "com_peso": 11.5}, "Natal": {"n": 800, "casos": 104, "sem_peso": 13.0, "com_peso": 12.93}, "Palmas": {"n": 799, "casos": 110, "sem_peso": 13.77, "com_peso": 12.17}, "Porto Alegre": {"n": 800, "casos": 170, "sem_peso": 21.25, "com_peso": 20.21}, "Porto Velho": {"n": 809, "casos": 105, "sem_peso": 12.98, "com_peso": 11.41}, "Recife": {"n": 801, "casos": 115, "sem_peso": 14.36, "com_peso": 11.41}, "Rio Branco": {"n": 803, "casos": 138, "sem_peso": 17.19, "com_peso": 17.23}, "Rio de Janeiro": {"n": 796, "casos": 111, "sem_peso": 13.94, "com_peso": 13.56}, "Salvador": {"n": 800, "casos": 81, "sem_peso": 10.12, "com_peso": 9.89}, "São Luís": {"n": 797, "casos": 70, "sem_peso": 8.78, "com_peso": 8.22}, "São Paulo": {"n": 800, "casos": 114, "sem_peso": 14.25, "com_peso": 11.65}, "Teresina": {"n": 800, "casos": 89, "sem_peso": 11.12, "com_peso": 9.21}, "Vitória": {"n": 831, "casos": 100, "sem_peso": 12.03, "com_peso": 10.62}}, "2024": {"Aracaju": {"n": 1000, "casos": 127, "sem_peso": 12.7, "com_peso": 12.67}, "Belo Horizonte": {"n": 1000, "casos": 215, "sem_peso": 21.5, "com_peso": 20.06}, "Belém": {"n": 999, "casos": 100, "sem_peso": 10.01, "com_peso": 10.33}, "Boa Vista": {"n": 999, "casos": 126, "sem_peso": 12.61, "com_peso": 12.07}, "Campo Grande": {"n": 1003, "casos": 166, "sem_peso": 16.55, "com_peso": 15.31}, "Cuiabá": {"n": 1000, "casos": 131, "sem_peso": 13.1, "com_peso": 12.14}, "Curitiba": {"n": 999, "casos": 185, "sem_peso": 18.52, "com_peso": 17.19}, "Distrito Federal": {"n": 1026, "casos": 175, "sem_peso": 17.06, "com_peso": 16.6}, "Florianópolis": {"n": 999, "casos": 173, "sem_peso": 17.32, "com_peso": 17.76}, "Fortaleza": {"n": 1000, "casos": 131, "sem_peso": 13.1, "com_peso": 12.6}, "Goiânia": {"n": 999, "casos": 162, "sem_peso": 16.22, "com_peso": 15.09}, "João Pessoa": {"n": 997, "casos": 119, "sem_peso": 11.94, "com_peso": 11.95}, "Macapá": {"n": 999, "casos": 90, "sem_peso": 9.01, "com_peso": 9.61}, "Maceió": {"n": 999, "casos": 139, "sem_peso": 13.91, "com_peso": 13.91}, "Manaus": {"n": 999, "casos": 126, "sem_peso": 12.61, "com_peso": 12.24}, "Natal": {"n": 1000, "casos": 136, "sem_peso": 13.6, "com_peso": 14.51}, "Palmas": {"n": 1002, "casos": 122, "sem_peso": 12.18, "com_peso": 11.76}, "Porto Alegre": {"n": 1000, "casos": 236, "sem_peso": 23.6, "com_peso": 23.74}, "Porto Velho": {"n": 1000, "casos": 120, "sem_peso": 12.0, "com_peso": 12.31}, "Recife": {"n": 997, "casos": 134, "sem_peso": 13.44, "com_peso": 13.69}, "Rio Branco": {"n": 999, "casos": 158, "sem_peso": 15.82, "com_peso": 14.14}, "Rio de Janeiro": {"n": 1001, "casos": 158, "sem_peso": 15.78, "com_peso": 14.67}, "Salvador": {"n": 1000, "casos": 122, "sem_peso": 12.2, "com_peso": 11.08}, "São Luís": {"n": 1001, "casos": 94, "sem_peso": 9.39, "com_peso": 9.46}, "São Paulo": {"n": 1000, "casos": 147, "sem_peso": 14.7, "com_peso": 14.4}, "Teresina": {"n": 1001, "casos": 124, "sem_peso": 12.39, "com_peso": 11.66}, "Vitória": {"n": 1003, "casos": 156, "sem_peso": 15.55, "com_peso": 14.36}}}, "por_escolaridade": {"2020": {"0 a 8 anos": {"n": 7456, "casos": 1095, "sem_peso": 14.69, "com_peso": 11.3}, "12 anos ou mais": {"n": 10315, "casos": 1215, "sem_peso": 11.78, "com_peso": 12.32}, "9 a 11 anos": {"n": 9278, "casos": 1025, "sem_peso": 11.05, "com_peso": 9.2}}, "2021": {"0 a 8 anos": {"n": 7902, "casos": 1239, "sem_peso": 15.68, "com_peso": 12.31}, "12 anos ou mais": {"n": 10018, "casos": 1176, "sem_peso": 11.74, "com_peso": 12.34}, "9 a 11 anos": {"n": 9134, "casos": 1125, "sem_peso": 12.32, "com_peso": 10.5}}, "2023": {"0 a 8 anos": {"n": 5512, "casos": 875, "sem_peso": 15.87, "com_peso": 12.65}, "12 anos ou mais": {"n": 8066, "casos": 1077, "sem_peso": 13.35, "com_peso": 14.04}, "9 a 11 anos": {"n": 8094, "casos": 1020, "sem_peso": 12.6, "com_peso": 11.56}}, "2024": {"0 a 8 anos": {"n": 5482, "casos": 862, "sem_peso": 15.72, "com_peso": 15.02}, "12 anos ou mais": {"n": 10885, "casos": 1590, "sem_peso": 14.61, "com_peso": 15.35}, "9 a 11 anos": {"n": 10655, "casos": 1420, "sem_peso": 13.33, "com_peso": 13.19}}}}, "covitel_2023": {"total": {"dep": {"diagnostico": {"n": 9028, "casos": 1219, "sem_peso": 13.5, "com_peso": 12.73}, "novo12m": {"n": 1209, "casos": 431, "sem_peso": 35.65, "com_peso": 39.39}, "receita": {"n": 1216, "casos": 1088, "sem_peso": 89.47, "com_peso": 86.38}, "tomando": {"n": 1218, "casos": 668, "sem_peso": 54.84, "com_peso": 52.98}}, "ans": {"diagnostico": {"n": 9025, "casos": 2348, "sem_peso": 26.02, "com_peso": 26.88}, "novo12m": {"n": 2334, "casos": 1193, "sem_peso": 51.11, "com_peso": 52.16}, "receita": {"n": 2345, "casos": 1657, "sem_peso": 70.66, "com_peso": 67.86}, "tomando": {"n": 2347, "casos": 952, "sem_peso": 40.56, "com_peso": 35.45}}, "ambos": {"n": 9018, "casos": 904, "sem_peso": 10.02, "com_peso": 9.91}, "pelo_menos_um": {"n": 9018, "casos": 2656, "sem_peso": 29.45, "com_peso": 29.65}}, "grupos": {"sexo": {"depressao": {"fem": {"n": 5328, "casos": 946, "sem_peso": 17.76, "com_peso": 18.13}, "masc": {"n": 3700, "casos": 273, "sem_peso": 7.38, "com_peso": 6.93}}, "ansiedade": {"fem": {"n": 5330, "casos": 1709, "sem_peso": 32.06, "com_peso": 34.21}, "masc": {"n": 3695, "casos": 639, "sem_peso": 17.29, "com_peso": 18.97}}, "ambos": {"fem": {"n": 5323, "casos": 726, "sem_peso": 13.64, "com_peso": 14.76}, "masc": {"n": 3695, "casos": 178, "sem_peso": 4.82, "com_peso": 4.69}}}, "idade3gr": {"depressao": {"18-34 anos": {"n": 2003, "casos": 249, "sem_peso": 12.43, "com_peso": 11.66}, "35-49 anos": {"n": 2720, "casos": 335, "sem_peso": 12.32, "com_peso": 12.33}, "50+ anos": {"n": 4305, "casos": 635, "sem_peso": 14.75, "com_peso": 14.68}}, "ansiedade": {"18-34 anos": {"n": 2003, "casos": 615, "sem_peso": 30.7, "com_peso": 28.24}, "35-49 anos": {"n": 2717, "casos": 769, "sem_peso": 28.3, "com_peso": 29.86}, "50+ anos": {"n": 4305, "casos": 964, "sem_peso": 22.39, "com_peso": 21.94}}, "ambos": {"18-34 anos": {"n": 2002, "casos": 209, "sem_peso": 10.44, "com_peso": 9.62}, "35-49 anos": {"n": 2716, "casos": 266, "sem_peso": 9.79, "com_peso": 10.23}, "50+ anos": {"n": 4300, "casos": 429, "sem_peso": 9.98, "com_peso": 10.01}}}, "educnivel": {"depressao": {"0-medio incompleto": {"n": 2543, "casos": 434, "sem_peso": 17.07, "com_peso": 12.93}, "medio completo ou mais": {"n": 6463, "casos": 782, "sem_peso": 12.1, "com_peso": 12.38}}, "ansiedade": {"0-medio incompleto": {"n": 2542, "casos": 676, "sem_peso": 26.59, "com_peso": 25.13}, "medio completo ou mais": {"n": 6462, "casos": 1667, "sem_peso": 25.8, "com_peso": 29.86}}, "ambos": {"0-medio incompleto": {"n": 2539, "casos": 318, "sem_peso": 12.52, "com_peso": 9.92}, "medio completo ou mais": {"n": 6458, "casos": 584, "sem_peso": 9.04, "com_peso": 9.88}}}, "regional": {"depressao": {"CENTRO OESTE": {"n": 1806, "casos": 270, "sem_peso": 14.95, "com_peso": 14.98}, "NORDESTE": {"n": 1802, "casos": 202, "sem_peso": 11.21, "com_peso": 11.18}, "NORTE": {"n": 1805, "casos": 191, "sem_peso": 10.58, "com_peso": 11.8}, "SUDESTE": {"n": 1801, "casos": 237, "sem_peso": 13.16, "com_peso": 11.57}, "SUL": {"n": 1814, "casos": 319, "sem_peso": 17.59, "com_peso": 18.29}}, "ansiedade": {"CENTRO OESTE": {"n": 1806, "casos": 545, "sem_peso": 30.18, "com_peso": 32.23}, "NORDESTE": {"n": 1802, "casos": 395, "sem_peso": 21.92, "com_peso": 21.12}, "NORTE": {"n": 1804, "casos": 390, "sem_peso": 21.62, "com_peso": 21.63}, "SUDESTE": {"n": 1799, "casos": 506, "sem_peso": 28.13, "com_peso": 29.31}, "SUL": {"n": 1814, "casos": 512, "sem_peso": 28.22, "com_peso": 30.05}}, "ambos": {"CENTRO OESTE": {"n": 1805, "casos": 215, "sem_peso": 11.91, "com_peso": 12.72}, "NORDESTE": {"n": 1801, "casos": 145, "sem_peso": 8.05, "com_peso": 8.43}, "NORTE": {"n": 1804, "casos": 134, "sem_peso": 7.43, "com_peso": 8.71}, "SUDESTE": {"n": 1796, "casos": 174, "sem_peso": 9.69, "com_peso": 8.84}, "SUL": {"n": 1812, "casos": 236, "sem_peso": 13.02, "com_peso": 14.93}}}}}}</script>
+<script>
+(function(){
+const D = JSON.parse(document.getElementById('dados').textContent);
+const V = D.vigitel, C = D.covitel_2023;
+const NS = 'http://www.w3.org/2000/svg';
+const $ = id => document.getElementById(id);
+const estado = {peso:true, dimV:'sexo', anoV:V.anos[V.anos.length-1], dimC:'sexo'};
+
+function val(t){ if(!t) return null; const v = estado.peso ? t.com_peso : t.sem_peso; return v==null ? t.sem_peso : v; }
+const f1 = v => v==null ? '–' : v.toFixed(1).replace('.',',')+'%';
+const nf = n => n.toLocaleString('pt-BR');
+function el(tag, attrs, pai){ const e=document.createElementNS(NS,tag); for(const k in attrs) e.setAttribute(k,attrs[k]); if(pai) pai.appendChild(e); return e; }
+function txt(pai,x,y,s,attrs){ const t=el('text',Object.assign({x:x,y:y},attrs||{}),pai); t.textContent=s; return t; }
+function escala(max){ const passo = max<=12 ? 2 : (max<=30 ? 5 : 20); return {passo:passo, max:Math.ceil(max/passo)*passo}; }
+
+const tip = $('tip');
+function mover(ev){
+  const r = tip.getBoundingClientRect();
+  let x = ev.clientX+14, y = ev.clientY+14;
+  if(x+r.width > window.innerWidth-8) x = ev.clientX-r.width-14;
+  if(y+r.height > window.innerHeight-8) y = ev.clientY-r.height-14;
+  tip.style.left = (x+window.scrollX)+'px';
+  tip.style.top = (y+window.scrollY)+'px';
+}
+function mostrar(html, ev){ tip.innerHTML = html; tip.style.display = 'block'; mover(ev); }
+function esconder(){ tip.style.display = 'none'; }
+
+function linhaDica(cor, nome, t){
+  if(!t) return '';
+  return '<div class="tl"><i style="background:'+cor+'"></i>'+nome+': <b>'+f1(val(t))+'</b><span class="n"> · '+nf(t.n)+' respostas</span></div>';
+}
+
+function legenda(id, series){
+  const alvo = $(id); alvo.innerHTML = '';
+  if(series.length < 2) return;
+  series.forEach(s => { const i = document.createElement('span'); i.className = 'leg'; i.innerHTML = '<i style="background:'+s.cor+'"></i>'+s.nome; alvo.appendChild(i); });
+}
+
+function botoes(id, ops, atual, fn){
+  const c = $(id); c.innerHTML = '';
+  ops.forEach(op => {
+    const b = document.createElement('button');
+    b.textContent = op.rot;
+    b.className = op.id === atual ? 'on' : '';
+    b.setAttribute('aria-pressed', String(op.id === atual));
+    b.onclick = () => fn(op.id);
+    c.appendChild(b);
+  });
+}
+
+function linhas(alvo, o){
+  alvo.innerHTML = '';
+  const W = Math.max(alvo.clientWidth, 320), H = o.altura || 320;
+  const m = {l:46, r:o.rotulos ? 160 : 24, t:22, b:34};
+  const svg = el('svg',{width:W,height:H,viewBox:'0 0 '+W+' '+H,role:'img','aria-label':o.titulo},alvo);
+  const a0 = Math.min.apply(null,o.anos), a1 = Math.max.apply(null,o.anos);
+  const X = a => m.l + (a-a0)/(a1-a0)*(W-m.l-m.r);
+  const valores = [];
+  o.series.forEach(s => o.anos.forEach(a => { const v = s.dados[a]; if(v!=null) valores.push(v); }));
+  const esc = escala(o.yMax || Math.max.apply(null,valores)*1.2);
+  const Y = v => H-m.b-(v/esc.max)*(H-m.t-m.b);
+
+  for(let v=0; v<=esc.max; v+=esc.passo){
+    el('line',{x1:m.l,x2:W-m.r,y1:Y(v),y2:Y(v),style:'stroke:'+(v===0?'var(--grid2)':'var(--grid)')+';stroke-width:1'},svg);
+    txt(svg,m.l-8,Y(v)+4,v+'%',{style:'text-anchor:end'});
+  }
+  for(let a=a0; a<=a1; a++){
+    const tem = o.anos.indexOf(a) >= 0;
+    txt(svg,X(a),H-m.b+20,String(a),{style:'text-anchor:middle'+(tem?'':';opacity:.55')});
+    if(!tem){
+      const xa = Math.max(X(a-0.5), m.l), xb = Math.min(X(a+0.5), W-m.r);
+      el('rect',{x:xa,y:m.t,width:xb-xa,height:H-m.t-m.b,style:'fill:var(--faixa)'},svg);
+      txt(svg,(xa+xb)/2,m.t+16,'Sem dados',{style:'text-anchor:middle'});
+      txt(svg,(xa+xb)/2,m.t+30,'em '+a,{style:'text-anchor:middle'});
+    }
+  }
+  if(o.quebra && o.anos.indexOf(o.quebra) >= 0 && a0 < o.quebra){
+    const xq = X(o.quebra);
+    el('line',{x1:xq,x2:xq,y1:m.t,y2:H-m.b,style:'stroke:var(--grid2);stroke-width:1.5;stroke-dasharray:4 4'},svg);
+    txt(svg,xq+6,m.t+16,'Celulares entram',{});
+    txt(svg,xq+6,m.t+30,'na pesquisa',{});
+  }
+  const cruz = el('line',{y1:m.t,y2:H-m.b,style:'stroke:var(--grid2);stroke-width:1;display:none'},svg);
+
+  const fins = [];
+  o.series.forEach(s => {
+    const pts = o.anos.filter(a => s.dados[a] != null);
+    for(let i=1; i<pts.length; i++){
+      const salto = pts[i]-pts[i-1] > 1;
+      el('path',{d:'M'+X(pts[i-1])+' '+Y(s.dados[pts[i-1]])+' L'+X(pts[i])+' '+Y(s.dados[pts[i]]),
+        style:'fill:none;stroke:'+s.cor+';stroke-width:2.5;stroke-linecap:round'+(salto?';stroke-dasharray:3 6;opacity:.8':'')},svg);
+    }
+    pts.forEach(a => el('circle',{cx:X(a),cy:Y(s.dados[a]),r:5,style:'fill:'+s.cor+';stroke:var(--surface);stroke-width:2'},svg));
+    if(!o.rotulos){
+      pts.forEach(a => txt(svg,X(a),Y(s.dados[a])-12,f1(s.dados[a]),{class:'forte',style:'text-anchor:middle'}));
+    } else if(pts.length){
+      const u = pts[pts.length-1];
+      fins.push({y:Y(s.dados[u]), x:X(u), t:s.nome+' '+f1(s.dados[u])});
+    }
+  });
+  fins.sort((p,q)=>p.y-q.y);
+  for(let i=1; i<fins.length; i++){ if(fins[i].y-fins[i-1].y < 16) fins[i].y = fins[i-1].y+16; }
+  fins.forEach(f => txt(svg,f.x+12,f.y+4,f.t,{class:'forte'}));
+
+  const ov = el('rect',{x:m.l,y:m.t,width:W-m.l-m.r,height:H-m.t-m.b,style:'fill:transparent'},svg);
+  ov.addEventListener('mousemove', ev => {
+    const r = svg.getBoundingClientRect(); const mx = ev.clientX - r.left;
+    let melhor = o.anos[0];
+    o.anos.forEach(a => { if(Math.abs(X(a)-mx) < Math.abs(X(melhor)-mx)) melhor = a; });
+    cruz.setAttribute('x1',X(melhor)); cruz.setAttribute('x2',X(melhor)); cruz.style.display = 'block';
+    mostrar(o.dica(melhor), ev);
+  });
+  ov.addEventListener('mouseleave', () => { cruz.style.display = 'none'; esconder(); });
+}
+
+function caminho(x,y,w,h,r){
+  r = Math.min(r, w/2, h/2);
+  return 'M'+x+' '+y+' H'+(x+w-r)+' Q'+(x+w)+' '+y+' '+(x+w)+' '+(y+r)+' V'+(y+h-r)+' Q'+(x+w)+' '+(y+h)+' '+(x+w-r)+' '+(y+h)+' H'+x+' Z';
+}
+
+function barras(alvo, o){
+  alvo.innerHTML = '';
+  const W = Math.max(alvo.clientWidth, 320);
+  const ns = o.series.length, muitos = o.itens.length > 12;
+  const bh = ns > 1 ? 16 : (muitos ? 15 : 22);
+  const gap = ns > 1 ? 14 : (muitos ? 6 : 14);
+  const maiorNome = Math.max.apply(null, o.itens.map(i => i.nome.length));
+  const rotW = Math.min(W*0.4, Math.max(90, maiorNome*6.8), 200);
+  const m = {t:8, r:56, b:8, l:rotW+10};
+  const blocoH = ns*bh + (ns-1)*3;
+  const H = m.t + m.b + o.itens.length*(blocoH+gap);
+  const svg = el('svg',{width:W,height:H,viewBox:'0 0 '+W+' '+H,role:'img','aria-label':o.titulo},alvo);
+  const todos = [];
+  o.itens.forEach(i => i.v.forEach(x => { if(x!=null) todos.push(x); }));
+  const vmax = o.max || Math.max.apply(null,todos)*1.1;
+  const Xw = v => (v/vmax)*(W-m.l-m.r);
+  el('line',{x1:m.l,x2:m.l,y1:m.t,y2:H-m.b,style:'stroke:var(--grid2);stroke-width:1'},svg);
+  o.itens.forEach((it,idx) => {
+    const y0 = m.t + idx*(blocoH+gap) + gap/2;
+    txt(svg,m.l-10,y0+blocoH/2+4,it.nome,{class:'rot',style:'text-anchor:end'});
+    it.v.forEach((v,k) => {
+      if(v==null) return;
+      const y = y0 + k*(bh+3), w = Math.max(Xw(v),2);
+      el('path',{d:caminho(m.l,y,w,bh,4),style:'fill:'+o.series[k].cor},svg);
+      txt(svg,m.l+w+6,y+bh/2+4,f1(v),{class:'val'});
+    });
+    const hit = el('rect',{x:0,y:y0-gap/2,width:W,height:blocoH+gap,style:'fill:transparent'},svg);
+    hit.addEventListener('mousemove', ev => mostrar(it.dica, ev));
+    hit.addEventListener('mouseleave', esconder);
+  });
+}
+
+const ORDEM_V = {
+  sexo:['Masculino','Feminino'],
+  idade:['18 a 24','25 a 34','35 a 44','45 a 54','55 a 64','65 ou mais'],
+  escolaridade:['0 a 8 anos','9 a 11 anos','12 anos ou mais']
+};
+const DIMS_V = [
+  {id:'sexo',rot:'Sexo',chave:'por_sexo'},
+  {id:'idade',rot:'Faixa de idade',chave:'por_idade'},
+  {id:'escolaridade',rot:'Escolaridade',chave:'por_escolaridade'},
+  {id:'capital',rot:'Capital',chave:'por_capital'}
+].filter(d => V[d.chave]);
+
+const ROT_C = {
+  sexo:{fem:'Feminino',masc:'Masculino'},
+  idade3gr:{'18-34 anos':'18 a 34 anos','35-49 anos':'35 a 49 anos','50+ anos':'50 anos ou mais'},
+  educnivel:{'0-medio incompleto':'Até médio incompleto','medio completo ou mais':'Médio completo ou mais'},
+  regional:{'NORTE':'Norte','NORDESTE':'Nordeste','CENTRO OESTE':'Centro-Oeste','SUDESTE':'Sudeste','SUL':'Sul'}
+};
+const DIMS_C = [
+  {id:'sexo',rot:'Sexo'},{id:'idade3gr',rot:'Idade'},{id:'educnivel',rot:'Escolaridade'},{id:'regional',rot:'Região'}
+].filter(d => C.grupos && C.grupos[d.id]);
+
+function render(){
+  const anos = V.anos, tot = V.total;
+  const a0 = anos[0], a1 = anos[anos.length-1];
+  const quebra = anos.indexOf(2023) >= 0 ? 2023 : null;
+
+  // resumo
+  const v0 = val(tot[a0].depressao), v1 = val(tot[a1].depressao);
+  const dif = v1 - v0;
+  $('frase').textContent = 'Nas capitais, o diagnóstico informado de depressão foi de ' + f1(v0) + ' em ' + a0 + ' para ' + f1(v1) + ' em ' + a1 + '. Isso mostra mais diagnósticos informados, mas não prova que há mais doença, e a pesquisa mudou de método em 2023.';
+  const sinal = dif >= 0 ? '+' : '−';
+  const kp = [
+    [f1(v0), 'Vigitel ' + a0 + ' (capitais)'],
+    [f1(v1), 'Vigitel ' + a1 + ' (capitais)'],
+    [sinal + Math.abs(dif).toFixed(1).replace('.',',') + ' p.p.', 'Variação entre ' + a0 + ' e ' + a1],
+    [f1(val(C.total.dep.diagnostico)), 'Depressão, Covitel 2023 (Brasil)'],
+    [f1(val(C.total.ans.diagnostico)), 'Ansiedade, Covitel 2023 (Brasil)'],
+    [f1(val(C.total.ambos)), 'As duas, Covitel 2023 (Brasil)']
+  ];
+  $('kpis').innerHTML = kp.map(k => '<div class="kpi"><span class="kpi-n">'+k[0]+'</span><span class="kpi-t">'+k[1]+'</span></div>').join('');
+
+  botoes('bPeso',[{id:'sim',rot:'Com peso'},{id:'nao',rot:'Sem peso'}], estado.peso?'sim':'nao', id => { estado.peso = id==='sim'; render(); });
+
+  // linha do tempo
+  const dT = {}; anos.forEach(a => dT[a] = val(tot[a].depressao));
+  legenda('legT',[{nome:'Depressão',cor:'var(--s1)'}]);
+  linhas($('gTempo'),{
+    titulo:'Diagnóstico de depressão por ano nas capitais', anos:anos, quebra:quebra, altura:340,
+    series:[{nome:'Depressão',cor:'var(--s1)',dados:dT}],
+    dica:a => '<b>'+a+'</b>'+linhaDica('var(--s1)','Depressão',tot[a].depressao)
+  });
+
+  // tabela
+  let th = '<table><thead><tr><th>Ano</th><th>Respostas válidas</th><th>Com peso</th><th>Sem peso</th><th>Receita</th><th>Estavam tomando</th></tr></thead><tbody>';
+  anos.forEach(a => {
+    const t = tot[a];
+    th += '<tr><td>'+a+'</td><td>'+nf(t.depressao.n)+'</td><td>'+f1(t.depressao.com_peso)+'</td><td>'+f1(t.depressao.sem_peso)+'</td><td>'+f1(val(t.receita))+'</td><td>'+f1(val(t.tomando))+'</td></tr>';
+  });
+  $('tabela').innerHTML = th + '</tbody></table><p class="nota">Receita: entre os diagnosticados. Estavam tomando: entre quem recebeu receita, na época da pesquisa. 2022 não existe nos dados.</p>';
+
+  // sexo
+  if(V.por_sexo){
+    const sx = [{nome:'Masculino',cor:'var(--s1)'},{nome:'Feminino',cor:'var(--s2)'}];
+    sx.forEach(s => { s.dados = {}; anos.forEach(a => { const t = V.por_sexo[a] && V.por_sexo[a][s.nome]; s.dados[a] = t ? val(t) : null; }); });
+    legenda('legS', sx);
+    linhas($('gSexo'),{
+      titulo:'Diagnóstico de depressão por sexo', anos:anos, quebra:quebra, series:sx, rotulos:true,
+      dica:a => '<b>'+a+'</b>'+sx.map(s => linhaDica(s.cor, s.nome, V.por_sexo[a] && V.por_sexo[a][s.nome])).join('')
+    });
+  }
+
+  // remédios (Vigitel)
+  const md = [{nome:'Receberam receita',cor:'var(--s1)',dados:{}},{nome:'Estavam tomando',cor:'var(--s2)',dados:{}}];
+  anos.forEach(a => { md[0].dados[a] = val(tot[a].receita); md[1].dados[a] = val(tot[a].tomando); });
+  legenda('legM', md);
+  linhas($('gMed'),{
+    titulo:'Receita e uso de remédio entre diagnosticados', anos:anos, quebra:quebra, series:md, rotulos:true, yMax:100,
+    dica:a => '<b>'+a+'</b>'+linhaDica('var(--s1)','Receberam receita',tot[a].receita)+linhaDica('var(--s2)','Estavam tomando',tot[a].tomando)
+  });
+
+  // grupos (Vigitel)
+  botoes('bDimV', DIMS_V.map(d => ({id:d.id,rot:d.rot})), estado.dimV, id => { estado.dimV = id; render(); });
+  botoes('bAnoV', anos.map(a => ({id:a,rot:String(a)})), estado.anoV, id => { estado.anoV = id; render(); });
+  const dim = DIMS_V.filter(d => d.id === estado.dimV)[0] || DIMS_V[0];
+  const dadosG = V[dim.chave][String(estado.anoV)] || {};
+  let nomes = Object.keys(dadosG);
+  if(ORDEM_V[dim.id]) nomes = ORDEM_V[dim.id].filter(n => dadosG[n]);
+  else nomes.sort((p,q) => (val(dadosG[q])||0) - (val(dadosG[p])||0));
+  barras($('gGrupoV'),{
+    titulo:'Diagnóstico de depressão por '+dim.rot, series:[{nome:'Depressão',cor:'var(--s1)'}],
+    itens:nomes.map(n => ({nome:n, v:[val(dadosG[n])], dica:'<b>'+n+' ('+estado.anoV+')</b>'+linhaDica('var(--s1)','Depressão',dadosG[n])}))
+  });
+
+  // Covitel: totais
+  const ct = C.total;
+  const itT = [['Depressão',ct.dep.diagnostico],['Ansiedade',ct.ans.diagnostico],['As duas',ct.ambos],['Pelo menos uma',ct.pelo_menos_um]];
+  barras($('gCovTotal'),{
+    titulo:'Diagnósticos no Covitel 2023', series:[{nome:'Adultos',cor:'var(--s1)'}],
+    itens:itT.map(p => ({nome:p[0], v:[val(p[1])], dica:'<b>'+p[0]+'</b>'+linhaDica('var(--s1)','Adultos',p[1])}))
+  });
+
+  // Covitel: remédios
+  const sMed = [{nome:'Depressão',cor:'var(--s1)'},{nome:'Ansiedade',cor:'var(--s2)'}];
+  legenda('legCM', sMed);
+  const itM = [['Diagnóstico novo (últimos 12 meses)','novo12m'],['Recebeu receita de remédio','receita'],['Tomava remédio na época','tomando']];
+  barras($('gCovMed'),{
+    titulo:'Remédios entre quem tem o diagnóstico', series:sMed, max:100,
+    itens:itM.map(p => ({nome:p[0], v:[val(ct.dep[p[1]]),val(ct.ans[p[1]])],
+      dica:'<b>'+p[0]+'</b>'+linhaDica('var(--s1)','Depressão',ct.dep[p[1]])+linhaDica('var(--s2)','Ansiedade',ct.ans[p[1]])}))
+  });
+
+  // Covitel: grupos
+  botoes('bDimC', DIMS_C.map(d => ({id:d.id,rot:d.rot})), estado.dimC, id => { estado.dimC = id; render(); });
+  const dc = DIMS_C.filter(d => d.id === estado.dimC)[0] || DIMS_C[0];
+  const g = C.grupos[dc.id], rot = ROT_C[dc.id] || {};
+  const chaves = Object.keys(rot).filter(k => g.depressao[k]);
+  const outras = Object.keys(g.depressao).filter(k => !rot[k]);
+  const sG = [{nome:'Depressão',cor:'var(--s1)'},{nome:'Ansiedade',cor:'var(--s2)'},{nome:'As duas',cor:'var(--s3)'}];
+  legenda('legCG', sG);
+  barras($('gCovGrupo'),{
+    titulo:'Diagnósticos por '+dc.rot+' no Covitel 2023', series:sG,
+    itens:chaves.concat(outras).map(k => ({nome:rot[k]||k, v:[val(g.depressao[k]),val(g.ansiedade[k]),val(g.ambos[k])],
+      dica:'<b>'+(rot[k]||k)+'</b>'+linhaDica('var(--s1)','Depressão',g.depressao[k])+linhaDica('var(--s2)','Ansiedade',g.ansiedade[k])+linhaDica('var(--s3)','As duas',g.ambos[k])}))
+  });
+
+  $('avisos').innerHTML = D.avisos.map(t => '<li>'+t+'</li>').join('');
+  $('rodape').textContent = 'Fontes: Vigitel (Ministério da Saúde), Covitel 2023 e PNS 2019 (IBGE). Painel gerado em ' + D.gerado_em + '.';
+}
+
+function temaAtual(){ return document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark'; }
+function rotuloTema(){ $('bTema').textContent = temaAtual() === 'light' ? 'Tema escuro' : 'Tema claro'; }
+$('bTema').onclick = () => {
+  const novo = temaAtual() === 'light' ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', novo);
+  try { localStorage.setItem('tema_depressao', novo); } catch(e) {}
+  rotuloTema();
+};
+rotuloTema();
+
+let espera = null;
+window.addEventListener('resize', () => { clearTimeout(espera); espera = setTimeout(render, 150); });
+render();
+})();
+</script>
+</body>
+</html>

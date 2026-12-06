@@ -1,0 +1,1372 @@
+{
+ "gerado_em": "06/12/2026 01:22",
+ "avisos": [
+  "Diagnóstico informado pela própria pessoa: o aumento pode refletir mais diagnósticos, não necessariamente mais doença.",
+  "Vigitel cobre as capitais e o Distrito Federal, não o Brasil inteiro.",
+  "O Vigitel só tem a pergunta de depressão a partir de 2020 e não tem 2022.",
+  "Até 2021 o Vigitel usou só telefone fixo; de 2023 em diante inclui celular, o que pode afetar a comparação.",
+  "De 2020 a 2024 o Vigitel teve cerca de 22 a 27 mil respostas válidas por ano, menos que nas edições anteriores",
+  "O Covitel é de 2023 (um ano só) e cobre o Brasil e suas cinco regiões."
+ ],
+ "vigitel": {
+  "arquivo": "vigitel-2006-2024-peso-rake_slabel.csv",
+  "anos": [
+   2020,
+   2021,
+   2023,
+   2024
+  ],
+  "total": {
+   "2020": {
+    "depressao": {
+     "n": 27049,
+     "casos": 3335,
+     "sem_peso": 12.33,
+     "com_peso": 10.89
+    },
+    "receita": {
+     "n": 3322,
+     "casos": 2967,
+     "sem_peso": 89.31,
+     "com_peso": 86.57
+    },
+    "tomando": {
+     "n": 2965,
+     "casos": 1668,
+     "sem_peso": 56.26,
+     "com_peso": 51.01
+    }
+   },
+   "2021": {
+    "depressao": {
+     "n": 27054,
+     "casos": 3540,
+     "sem_peso": 13.08,
+     "com_peso": 11.65
+    },
+    "receita": {
+     "n": 3526,
+     "casos": 3059,
+     "sem_peso": 86.76,
+     "com_peso": 86.43
+    },
+    "tomando": {
+     "n": 3059,
+     "casos": 1908,
+     "sem_peso": 62.37,
+     "com_peso": 55.6
+    }
+   },
+   "2023": {
+    "depressao": {
+     "n": 21672,
+     "casos": 2972,
+     "sem_peso": 13.71,
+     "com_peso": 12.73
+    },
+    "receita": {
+     "n": 2968,
+     "casos": 2561,
+     "sem_peso": 86.29,
+     "com_peso": 85.45
+    },
+    "tomando": {
+     "n": 2964,
+     "casos": 1494,
+     "sem_peso": 50.4,
+     "com_peso": 52.09
+    }
+   },
+   "2024": {
+    "depressao": {
+     "n": 27022,
+     "casos": 3872,
+     "sem_peso": 14.33,
+     "com_peso": 14.47
+    },
+    "receita": {
+     "n": 3866,
+     "casos": 3346,
+     "sem_peso": 86.55,
+     "com_peso": 85.77
+    },
+    "tomando": {
+     "n": 3344,
+     "casos": 1902,
+     "sem_peso": 56.88,
+     "com_peso": 58.05
+    }
+   }
+  },
+  "por_sexo": {
+   "2020": {
+    "Feminino": {
+     "n": 17302,
+     "casos": 2694,
+     "sem_peso": 15.57,
+     "com_peso": 14.83
+    },
+    "Masculino": {
+     "n": 9747,
+     "casos": 641,
+     "sem_peso": 6.58,
+     "com_peso": 6.02
+    }
+   },
+   "2021": {
+    "Feminino": {
+     "n": 17791,
+     "casos": 2845,
+     "sem_peso": 15.99,
+     "com_peso": 15.24
+    },
+    "Masculino": {
+     "n": 9263,
+     "casos": 695,
+     "sem_peso": 7.5,
+     "com_peso": 7.2
+    }
+   },
+   "2023": {
+    "Feminino": {
+     "n": 13544,
+     "casos": 2368,
+     "sem_peso": 17.48,
+     "com_peso": 17.26
+    },
+    "Masculino": {
+     "n": 8128,
+     "casos": 604,
+     "sem_peso": 7.43,
+     "com_peso": 7.25
+    }
+   },
+   "2024": {
+    "Feminino": {
+     "n": 15151,
+     "casos": 2953,
+     "sem_peso": 19.49,
+     "com_peso": 19.62
+    },
+    "Masculino": {
+     "n": 11871,
+     "casos": 919,
+     "sem_peso": 7.74,
+     "com_peso": 8.35
+    }
+   }
+  },
+  "por_idade": {
+   "2020": {
+    "18 a 24": {
+     "n": 2073,
+     "casos": 184,
+     "sem_peso": 8.88,
+     "com_peso": 8.27
+    },
+    "25 a 34": {
+     "n": 2724,
+     "casos": 247,
+     "sem_peso": 9.07,
+     "com_peso": 9.59
+    },
+    "35 a 44": {
+     "n": 3901,
+     "casos": 443,
+     "sem_peso": 11.36,
+     "com_peso": 10.37
+    },
+    "45 a 54": {
+     "n": 4200,
+     "casos": 519,
+     "sem_peso": 12.36,
+     "com_peso": 11.91
+    },
+    "55 a 64": {
+     "n": 5227,
+     "casos": 683,
+     "sem_peso": 13.07,
+     "com_peso": 13.37
+    },
+    "65 ou mais": {
+     "n": 8924,
+     "casos": 1259,
+     "sem_peso": 14.11,
+     "com_peso": 12.32
+    }
+   },
+   "2021": {
+    "18 a 24": {
+     "n": 1715,
+     "casos": 194,
+     "sem_peso": 11.31,
+     "com_peso": 10.68
+    },
+    "25 a 34": {
+     "n": 2469,
+     "casos": 234,
+     "sem_peso": 9.48,
+     "com_peso": 10.11
+    },
+    "35 a 44": {
+     "n": 3551,
+     "casos": 420,
+     "sem_peso": 11.83,
+     "com_peso": 11.09
+    },
+    "45 a 54": {
+     "n": 3878,
+     "casos": 493,
+     "sem_peso": 12.71,
+     "com_peso": 12.28
+    },
+    "55 a 64": {
+     "n": 5041,
+     "casos": 733,
+     "sem_peso": 14.54,
+     "com_peso": 12.99
+    },
+    "65 ou mais": {
+     "n": 10400,
+     "casos": 1466,
+     "sem_peso": 14.1,
+     "com_peso": 13.19
+    }
+   },
+   "2023": {
+    "18 a 24": {
+     "n": 1823,
+     "casos": 211,
+     "sem_peso": 11.57,
+     "com_peso": 10.7
+    },
+    "25 a 34": {
+     "n": 3213,
+     "casos": 338,
+     "sem_peso": 10.52,
+     "com_peso": 10.98
+    },
+    "35 a 44": {
+     "n": 4070,
+     "casos": 529,
+     "sem_peso": 13.0,
+     "com_peso": 13.79
+    },
+    "45 a 54": {
+     "n": 3839,
+     "casos": 542,
+     "sem_peso": 14.12,
+     "com_peso": 12.33
+    },
+    "55 a 64": {
+     "n": 3663,
+     "casos": 574,
+     "sem_peso": 15.67,
+     "com_peso": 13.6
+    },
+    "65 ou mais": {
+     "n": 5064,
+     "casos": 778,
+     "sem_peso": 15.36,
+     "com_peso": 14.71
+    }
+   },
+   "2024": {
+    "18 a 24": {
+     "n": 2291,
+     "casos": 299,
+     "sem_peso": 13.05,
+     "com_peso": 11.82
+    },
+    "25 a 34": {
+     "n": 5159,
+     "casos": 647,
+     "sem_peso": 12.54,
+     "com_peso": 13.86
+    },
+    "35 a 44": {
+     "n": 6417,
+     "casos": 855,
+     "sem_peso": 13.32,
+     "com_peso": 13.65
+    },
+    "45 a 54": {
+     "n": 5614,
+     "casos": 875,
+     "sem_peso": 15.59,
+     "com_peso": 16.46
+    },
+    "55 a 64": {
+     "n": 4121,
+     "casos": 673,
+     "sem_peso": 16.33,
+     "com_peso": 16.41
+    },
+    "65 ou mais": {
+     "n": 3420,
+     "casos": 523,
+     "sem_peso": 15.29,
+     "com_peso": 14.47
+    }
+   }
+  },
+  "por_capital": {
+   "2020": {
+    "Aracaju": {
+     "n": 1000,
+     "casos": 111,
+     "sem_peso": 11.1,
+     "com_peso": 10.6
+    },
+    "Belo Horizonte": {
+     "n": 999,
+     "casos": 182,
+     "sem_peso": 18.22,
+     "com_peso": 15.39
+    },
+    "Belém": {
+     "n": 1005,
+     "casos": 79,
+     "sem_peso": 7.86,
+     "com_peso": 7.43
+    },
+    "Boa Vista": {
+     "n": 1002,
+     "casos": 102,
+     "sem_peso": 10.18,
+     "com_peso": 7.92
+    },
+    "Campo Grande": {
+     "n": 1000,
+     "casos": 135,
+     "sem_peso": 13.5,
+     "com_peso": 12.38
+    },
+    "Cuiabá": {
+     "n": 1001,
+     "casos": 127,
+     "sem_peso": 12.69,
+     "com_peso": 11.68
+    },
+    "Curitiba": {
+     "n": 1004,
+     "casos": 194,
+     "sem_peso": 19.32,
+     "com_peso": 18.0
+    },
+    "Distrito Federal": {
+     "n": 1001,
+     "casos": 151,
+     "sem_peso": 15.08,
+     "com_peso": 13.89
+    },
+    "Florianópolis": {
+     "n": 1000,
+     "casos": 165,
+     "sem_peso": 16.5,
+     "com_peso": 12.27
+    },
+    "Fortaleza": {
+     "n": 1001,
+     "casos": 106,
+     "sem_peso": 10.59,
+     "com_peso": 8.34
+    },
+    "Goiânia": {
+     "n": 1006,
+     "casos": 143,
+     "sem_peso": 14.21,
+     "com_peso": 12.47
+    },
+    "João Pessoa": {
+     "n": 999,
+     "casos": 101,
+     "sem_peso": 10.11,
+     "com_peso": 9.57
+    },
+    "Macapá": {
+     "n": 1012,
+     "casos": 90,
+     "sem_peso": 8.89,
+     "com_peso": 7.33
+    },
+    "Maceió": {
+     "n": 998,
+     "casos": 130,
+     "sem_peso": 13.03,
+     "com_peso": 10.99
+    },
+    "Manaus": {
+     "n": 1000,
+     "casos": 82,
+     "sem_peso": 8.2,
+     "com_peso": 7.31
+    },
+    "Natal": {
+     "n": 1000,
+     "casos": 127,
+     "sem_peso": 12.7,
+     "com_peso": 11.19
+    },
+    "Palmas": {
+     "n": 999,
+     "casos": 118,
+     "sem_peso": 11.81,
+     "com_peso": 11.62
+    },
+    "Porto Alegre": {
+     "n": 1003,
+     "casos": 202,
+     "sem_peso": 20.14,
+     "com_peso": 17.63
+    },
+    "Porto Velho": {
+     "n": 1001,
+     "casos": 111,
+     "sem_peso": 11.09,
+     "com_peso": 8.94
+    },
+    "Recife": {
+     "n": 1000,
+     "casos": 108,
+     "sem_peso": 10.8,
+     "com_peso": 9.18
+    },
+    "Rio Branco": {
+     "n": 1001,
+     "casos": 122,
+     "sem_peso": 12.19,
+     "com_peso": 10.81
+    },
+    "Rio de Janeiro": {
+     "n": 999,
+     "casos": 121,
+     "sem_peso": 12.11,
+     "com_peso": 12.26
+    },
+    "Salvador": {
+     "n": 999,
+     "casos": 80,
+     "sem_peso": 8.01,
+     "com_peso": 6.74
+    },
+    "São Luís": {
+     "n": 1005,
+     "casos": 84,
+     "sem_peso": 8.36,
+     "com_peso": 7.48
+    },
+    "São Paulo": {
+     "n": 1008,
+     "casos": 121,
+     "sem_peso": 12.0,
+     "com_peso": 9.45
+    },
+    "Teresina": {
+     "n": 1001,
+     "casos": 111,
+     "sem_peso": 11.09,
+     "com_peso": 10.28
+    },
+    "Vitória": {
+     "n": 1005,
+     "casos": 132,
+     "sem_peso": 13.13,
+     "com_peso": 12.53
+    }
+   },
+   "2021": {
+    "Aracaju": {
+     "n": 1001,
+     "casos": 120,
+     "sem_peso": 11.99,
+     "com_peso": 11.17
+    },
+    "Belo Horizonte": {
+     "n": 997,
+     "casos": 188,
+     "sem_peso": 18.86,
+     "com_peso": 16.84
+    },
+    "Belém": {
+     "n": 1009,
+     "casos": 89,
+     "sem_peso": 8.82,
+     "com_peso": 7.47
+    },
+    "Boa Vista": {
+     "n": 999,
+     "casos": 109,
+     "sem_peso": 10.91,
+     "com_peso": 10.8
+    },
+    "Campo Grande": {
+     "n": 999,
+     "casos": 174,
+     "sem_peso": 17.42,
+     "com_peso": 16.15
+    },
+    "Cuiabá": {
+     "n": 1001,
+     "casos": 124,
+     "sem_peso": 12.39,
+     "com_peso": 10.22
+    },
+    "Curitiba": {
+     "n": 1006,
+     "casos": 181,
+     "sem_peso": 17.99,
+     "com_peso": 16.27
+    },
+    "Distrito Federal": {
+     "n": 1003,
+     "casos": 134,
+     "sem_peso": 13.36,
+     "com_peso": 12.01
+    },
+    "Florianópolis": {
+     "n": 999,
+     "casos": 189,
+     "sem_peso": 18.92,
+     "com_peso": 17.22
+    },
+    "Fortaleza": {
+     "n": 1006,
+     "casos": 113,
+     "sem_peso": 11.23,
+     "com_peso": 11.96
+    },
+    "Goiânia": {
+     "n": 999,
+     "casos": 145,
+     "sem_peso": 14.51,
+     "com_peso": 10.94
+    },
+    "João Pessoa": {
+     "n": 1002,
+     "casos": 113,
+     "sem_peso": 11.28,
+     "com_peso": 11.12
+    },
+    "Macapá": {
+     "n": 1001,
+     "casos": 92,
+     "sem_peso": 9.19,
+     "com_peso": 8.16
+    },
+    "Maceió": {
+     "n": 998,
+     "casos": 126,
+     "sem_peso": 12.63,
+     "com_peso": 11.91
+    },
+    "Manaus": {
+     "n": 1002,
+     "casos": 96,
+     "sem_peso": 9.58,
+     "com_peso": 9.56
+    },
+    "Natal": {
+     "n": 1001,
+     "casos": 140,
+     "sem_peso": 13.99,
+     "com_peso": 12.32
+    },
+    "Palmas": {
+     "n": 1007,
+     "casos": 143,
+     "sem_peso": 14.2,
+     "com_peso": 12.35
+    },
+    "Porto Alegre": {
+     "n": 1004,
+     "casos": 182,
+     "sem_peso": 18.13,
+     "com_peso": 17.02
+    },
+    "Porto Velho": {
+     "n": 999,
+     "casos": 129,
+     "sem_peso": 12.91,
+     "com_peso": 11.05
+    },
+    "Recife": {
+     "n": 994,
+     "casos": 135,
+     "sem_peso": 13.58,
+     "com_peso": 13.41
+    },
+    "Rio Branco": {
+     "n": 1000,
+     "casos": 129,
+     "sem_peso": 12.9,
+     "com_peso": 10.76
+    },
+    "Rio de Janeiro": {
+     "n": 1004,
+     "casos": 134,
+     "sem_peso": 13.35,
+     "com_peso": 12.19
+    },
+    "Salvador": {
+     "n": 1000,
+     "casos": 91,
+     "sem_peso": 9.1,
+     "com_peso": 8.1
+    },
+    "São Luís": {
+     "n": 1003,
+     "casos": 87,
+     "sem_peso": 8.67,
+     "com_peso": 8.15
+    },
+    "São Paulo": {
+     "n": 1013,
+     "casos": 131,
+     "sem_peso": 12.93,
+     "com_peso": 10.27
+    },
+    "Teresina": {
+     "n": 1000,
+     "casos": 119,
+     "sem_peso": 11.9,
+     "com_peso": 10.99
+    },
+    "Vitória": {
+     "n": 1007,
+     "casos": 127,
+     "sem_peso": 12.61,
+     "com_peso": 10.96
+    }
+   },
+   "2023": {
+    "Aracaju": {
+     "n": 805,
+     "casos": 99,
+     "sem_peso": 12.3,
+     "com_peso": 11.14
+    },
+    "Belo Horizonte": {
+     "n": 801,
+     "casos": 153,
+     "sem_peso": 19.1,
+     "com_peso": 17.69
+    },
+    "Belém": {
+     "n": 810,
+     "casos": 83,
+     "sem_peso": 10.25,
+     "com_peso": 9.73
+    },
+    "Boa Vista": {
+     "n": 798,
+     "casos": 87,
+     "sem_peso": 10.9,
+     "com_peso": 11.12
+    },
+    "Campo Grande": {
+     "n": 802,
+     "casos": 138,
+     "sem_peso": 17.21,
+     "com_peso": 14.2
+    },
+    "Cuiabá": {
+     "n": 798,
+     "casos": 98,
+     "sem_peso": 12.28,
+     "com_peso": 10.89
+    },
+    "Curitiba": {
+     "n": 811,
+     "casos": 129,
+     "sem_peso": 15.91,
+     "com_peso": 14.62
+    },
+    "Distrito Federal": {
+     "n": 801,
+     "casos": 129,
+     "sem_peso": 16.1,
+     "com_peso": 14.17
+    },
+    "Florianópolis": {
+     "n": 805,
+     "casos": 128,
+     "sem_peso": 15.9,
+     "com_peso": 13.38
+    },
+    "Fortaleza": {
+     "n": 800,
+     "casos": 110,
+     "sem_peso": 13.75,
+     "com_peso": 13.32
+    },
+    "Goiânia": {
+     "n": 798,
+     "casos": 134,
+     "sem_peso": 16.79,
+     "com_peso": 14.57
+    },
+    "João Pessoa": {
+     "n": 801,
+     "casos": 101,
+     "sem_peso": 12.61,
+     "com_peso": 11.36
+    },
+    "Macapá": {
+     "n": 806,
+     "casos": 88,
+     "sem_peso": 10.92,
+     "com_peso": 10.01
+    },
+    "Maceió": {
+     "n": 800,
+     "casos": 100,
+     "sem_peso": 12.5,
+     "com_peso": 11.7
+    },
+    "Manaus": {
+     "n": 800,
+     "casos": 88,
+     "sem_peso": 11.0,
+     "com_peso": 11.5
+    },
+    "Natal": {
+     "n": 800,
+     "casos": 104,
+     "sem_peso": 13.0,
+     "com_peso": 12.93
+    },
+    "Palmas": {
+     "n": 799,
+     "casos": 110,
+     "sem_peso": 13.77,
+     "com_peso": 12.17
+    },
+    "Porto Alegre": {
+     "n": 800,
+     "casos": 170,
+     "sem_peso": 21.25,
+     "com_peso": 20.21
+    },
+    "Porto Velho": {
+     "n": 809,
+     "casos": 105,
+     "sem_peso": 12.98,
+     "com_peso": 11.41
+    },
+    "Recife": {
+     "n": 801,
+     "casos": 115,
+     "sem_peso": 14.36,
+     "com_peso": 11.41
+    },
+    "Rio Branco": {
+     "n": 803,
+     "casos": 138,
+     "sem_peso": 17.19,
+     "com_peso": 17.23
+    },
+    "Rio de Janeiro": {
+     "n": 796,
+     "casos": 111,
+     "sem_peso": 13.94,
+     "com_peso": 13.56
+    },
+    "Salvador": {
+     "n": 800,
+     "casos": 81,
+     "sem_peso": 10.12,
+     "com_peso": 9.89
+    },
+    "São Luís": {
+     "n": 797,
+     "casos": 70,
+     "sem_peso": 8.78,
+     "com_peso": 8.22
+    },
+    "São Paulo": {
+     "n": 800,
+     "casos": 114,
+     "sem_peso": 14.25,
+     "com_peso": 11.65
+    },
+    "Teresina": {
+     "n": 800,
+     "casos": 89,
+     "sem_peso": 11.12,
+     "com_peso": 9.21
+    },
+    "Vitória": {
+     "n": 831,
+     "casos": 100,
+     "sem_peso": 12.03,
+     "com_peso": 10.62
+    }
+   },
+   "2024": {
+    "Aracaju": {
+     "n": 1000,
+     "casos": 127,
+     "sem_peso": 12.7,
+     "com_peso": 12.67
+    },
+    "Belo Horizonte": {
+     "n": 1000,
+     "casos": 215,
+     "sem_peso": 21.5,
+     "com_peso": 20.06
+    },
+    "Belém": {
+     "n": 999,
+     "casos": 100,
+     "sem_peso": 10.01,
+     "com_peso": 10.33
+    },
+    "Boa Vista": {
+     "n": 999,
+     "casos": 126,
+     "sem_peso": 12.61,
+     "com_peso": 12.07
+    },
+    "Campo Grande": {
+     "n": 1003,
+     "casos": 166,
+     "sem_peso": 16.55,
+     "com_peso": 15.31
+    },
+    "Cuiabá": {
+     "n": 1000,
+     "casos": 131,
+     "sem_peso": 13.1,
+     "com_peso": 12.14
+    },
+    "Curitiba": {
+     "n": 999,
+     "casos": 185,
+     "sem_peso": 18.52,
+     "com_peso": 17.19
+    },
+    "Distrito Federal": {
+     "n": 1026,
+     "casos": 175,
+     "sem_peso": 17.06,
+     "com_peso": 16.6
+    },
+    "Florianópolis": {
+     "n": 999,
+     "casos": 173,
+     "sem_peso": 17.32,
+     "com_peso": 17.76
+    },
+    "Fortaleza": {
+     "n": 1000,
+     "casos": 131,
+     "sem_peso": 13.1,
+     "com_peso": 12.6
+    },
+    "Goiânia": {
+     "n": 999,
+     "casos": 162,
+     "sem_peso": 16.22,
+     "com_peso": 15.09
+    },
+    "João Pessoa": {
+     "n": 997,
+     "casos": 119,
+     "sem_peso": 11.94,
+     "com_peso": 11.95
+    },
+    "Macapá": {
+     "n": 999,
+     "casos": 90,
+     "sem_peso": 9.01,
+     "com_peso": 9.61
+    },
+    "Maceió": {
+     "n": 999,
+     "casos": 139,
+     "sem_peso": 13.91,
+     "com_peso": 13.91
+    },
+    "Manaus": {
+     "n": 999,
+     "casos": 126,
+     "sem_peso": 12.61,
+     "com_peso": 12.24
+    },
+    "Natal": {
+     "n": 1000,
+     "casos": 136,
+     "sem_peso": 13.6,
+     "com_peso": 14.51
+    },
+    "Palmas": {
+     "n": 1002,
+     "casos": 122,
+     "sem_peso": 12.18,
+     "com_peso": 11.76
+    },
+    "Porto Alegre": {
+     "n": 1000,
+     "casos": 236,
+     "sem_peso": 23.6,
+     "com_peso": 23.74
+    },
+    "Porto Velho": {
+     "n": 1000,
+     "casos": 120,
+     "sem_peso": 12.0,
+     "com_peso": 12.31
+    },
+    "Recife": {
+     "n": 997,
+     "casos": 134,
+     "sem_peso": 13.44,
+     "com_peso": 13.69
+    },
+    "Rio Branco": {
+     "n": 999,
+     "casos": 158,
+     "sem_peso": 15.82,
+     "com_peso": 14.14
+    },
+    "Rio de Janeiro": {
+     "n": 1001,
+     "casos": 158,
+     "sem_peso": 15.78,
+     "com_peso": 14.67
+    },
+    "Salvador": {
+     "n": 1000,
+     "casos": 122,
+     "sem_peso": 12.2,
+     "com_peso": 11.08
+    },
+    "São Luís": {
+     "n": 1001,
+     "casos": 94,
+     "sem_peso": 9.39,
+     "com_peso": 9.46
+    },
+    "São Paulo": {
+     "n": 1000,
+     "casos": 147,
+     "sem_peso": 14.7,
+     "com_peso": 14.4
+    },
+    "Teresina": {
+     "n": 1001,
+     "casos": 124,
+     "sem_peso": 12.39,
+     "com_peso": 11.66
+    },
+    "Vitória": {
+     "n": 1003,
+     "casos": 156,
+     "sem_peso": 15.55,
+     "com_peso": 14.36
+    }
+   }
+  },
+  "por_escolaridade": {
+   "2020": {
+    "0 a 8 anos": {
+     "n": 7456,
+     "casos": 1095,
+     "sem_peso": 14.69,
+     "com_peso": 11.3
+    },
+    "12 anos ou mais": {
+     "n": 10315,
+     "casos": 1215,
+     "sem_peso": 11.78,
+     "com_peso": 12.32
+    },
+    "9 a 11 anos": {
+     "n": 9278,
+     "casos": 1025,
+     "sem_peso": 11.05,
+     "com_peso": 9.2
+    }
+   },
+   "2021": {
+    "0 a 8 anos": {
+     "n": 7902,
+     "casos": 1239,
+     "sem_peso": 15.68,
+     "com_peso": 12.31
+    },
+    "12 anos ou mais": {
+     "n": 10018,
+     "casos": 1176,
+     "sem_peso": 11.74,
+     "com_peso": 12.34
+    },
+    "9 a 11 anos": {
+     "n": 9134,
+     "casos": 1125,
+     "sem_peso": 12.32,
+     "com_peso": 10.5
+    }
+   },
+   "2023": {
+    "0 a 8 anos": {
+     "n": 5512,
+     "casos": 875,
+     "sem_peso": 15.87,
+     "com_peso": 12.65
+    },
+    "12 anos ou mais": {
+     "n": 8066,
+     "casos": 1077,
+     "sem_peso": 13.35,
+     "com_peso": 14.04
+    },
+    "9 a 11 anos": {
+     "n": 8094,
+     "casos": 1020,
+     "sem_peso": 12.6,
+     "com_peso": 11.56
+    }
+   },
+   "2024": {
+    "0 a 8 anos": {
+     "n": 5482,
+     "casos": 862,
+     "sem_peso": 15.72,
+     "com_peso": 15.02
+    },
+    "12 anos ou mais": {
+     "n": 10885,
+     "casos": 1590,
+     "sem_peso": 14.61,
+     "com_peso": 15.35
+    },
+    "9 a 11 anos": {
+     "n": 10655,
+     "casos": 1420,
+     "sem_peso": 13.33,
+     "com_peso": 13.19
+    }
+   }
+  }
+ },
+ "covitel_2023": {
+  "total": {
+   "dep": {
+    "diagnostico": {
+     "n": 9028,
+     "casos": 1219,
+     "sem_peso": 13.5,
+     "com_peso": 12.73
+    },
+    "novo12m": {
+     "n": 1209,
+     "casos": 431,
+     "sem_peso": 35.65,
+     "com_peso": 39.39
+    },
+    "receita": {
+     "n": 1216,
+     "casos": 1088,
+     "sem_peso": 89.47,
+     "com_peso": 86.38
+    },
+    "tomando": {
+     "n": 1218,
+     "casos": 668,
+     "sem_peso": 54.84,
+     "com_peso": 52.98
+    }
+   },
+   "ans": {
+    "diagnostico": {
+     "n": 9025,
+     "casos": 2348,
+     "sem_peso": 26.02,
+     "com_peso": 26.88
+    },
+    "novo12m": {
+     "n": 2334,
+     "casos": 1193,
+     "sem_peso": 51.11,
+     "com_peso": 52.16
+    },
+    "receita": {
+     "n": 2345,
+     "casos": 1657,
+     "sem_peso": 70.66,
+     "com_peso": 67.86
+    },
+    "tomando": {
+     "n": 2347,
+     "casos": 952,
+     "sem_peso": 40.56,
+     "com_peso": 35.45
+    }
+   },
+   "ambos": {
+    "n": 9018,
+    "casos": 904,
+    "sem_peso": 10.02,
+    "com_peso": 9.91
+   },
+   "pelo_menos_um": {
+    "n": 9018,
+    "casos": 2656,
+    "sem_peso": 29.45,
+    "com_peso": 29.65
+   }
+  },
+  "grupos": {
+   "sexo": {
+    "depressao": {
+     "fem": {
+      "n": 5328,
+      "casos": 946,
+      "sem_peso": 17.76,
+      "com_peso": 18.13
+     },
+     "masc": {
+      "n": 3700,
+      "casos": 273,
+      "sem_peso": 7.38,
+      "com_peso": 6.93
+     }
+    },
+    "ansiedade": {
+     "fem": {
+      "n": 5330,
+      "casos": 1709,
+      "sem_peso": 32.06,
+      "com_peso": 34.21
+     },
+     "masc": {
+      "n": 3695,
+      "casos": 639,
+      "sem_peso": 17.29,
+      "com_peso": 18.97
+     }
+    },
+    "ambos": {
+     "fem": {
+      "n": 5323,
+      "casos": 726,
+      "sem_peso": 13.64,
+      "com_peso": 14.76
+     },
+     "masc": {
+      "n": 3695,
+      "casos": 178,
+      "sem_peso": 4.82,
+      "com_peso": 4.69
+     }
+    }
+   },
+   "idade3gr": {
+    "depressao": {
+     "18-34 anos": {
+      "n": 2003,
+      "casos": 249,
+      "sem_peso": 12.43,
+      "com_peso": 11.66
+     },
+     "35-49 anos": {
+      "n": 2720,
+      "casos": 335,
+      "sem_peso": 12.32,
+      "com_peso": 12.33
+     },
+     "50+ anos": {
+      "n": 4305,
+      "casos": 635,
+      "sem_peso": 14.75,
+      "com_peso": 14.68
+     }
+    },
+    "ansiedade": {
+     "18-34 anos": {
+      "n": 2003,
+      "casos": 615,
+      "sem_peso": 30.7,
+      "com_peso": 28.24
+     },
+     "35-49 anos": {
+      "n": 2717,
+      "casos": 769,
+      "sem_peso": 28.3,
+      "com_peso": 29.86
+     },
+     "50+ anos": {
+      "n": 4305,
+      "casos": 964,
+      "sem_peso": 22.39,
+      "com_peso": 21.94
+     }
+    },
+    "ambos": {
+     "18-34 anos": {
+      "n": 2002,
+      "casos": 209,
+      "sem_peso": 10.44,
+      "com_peso": 9.62
+     },
+     "35-49 anos": {
+      "n": 2716,
+      "casos": 266,
+      "sem_peso": 9.79,
+      "com_peso": 10.23
+     },
+     "50+ anos": {
+      "n": 4300,
+      "casos": 429,
+      "sem_peso": 9.98,
+      "com_peso": 10.01
+     }
+    }
+   },
+   "educnivel": {
+    "depressao": {
+     "0-medio incompleto": {
+      "n": 2543,
+      "casos": 434,
+      "sem_peso": 17.07,
+      "com_peso": 12.93
+     },
+     "medio completo ou mais": {
+      "n": 6463,
+      "casos": 782,
+      "sem_peso": 12.1,
+      "com_peso": 12.38
+     }
+    },
+    "ansiedade": {
+     "0-medio incompleto": {
+      "n": 2542,
+      "casos": 676,
+      "sem_peso": 26.59,
+      "com_peso": 25.13
+     },
+     "medio completo ou mais": {
+      "n": 6462,
+      "casos": 1667,
+      "sem_peso": 25.8,
+      "com_peso": 29.86
+     }
+    },
+    "ambos": {
+     "0-medio incompleto": {
+      "n": 2539,
+      "casos": 318,
+      "sem_peso": 12.52,
+      "com_peso": 9.92
+     },
+     "medio completo ou mais": {
+      "n": 6458,
+      "casos": 584,
+      "sem_peso": 9.04,
+      "com_peso": 9.88
+     }
+    }
+   },
+   "regional": {
+    "depressao": {
+     "CENTRO OESTE": {
+      "n": 1806,
+      "casos": 270,
+      "sem_peso": 14.95,
+      "com_peso": 14.98
+     },
+     "NORDESTE": {
+      "n": 1802,
+      "casos": 202,
+      "sem_peso": 11.21,
+      "com_peso": 11.18
+     },
+     "NORTE": {
+      "n": 1805,
+      "casos": 191,
+      "sem_peso": 10.58,
+      "com_peso": 11.8
+     },
+     "SUDESTE": {
+      "n": 1801,
+      "casos": 237,
+      "sem_peso": 13.16,
+      "com_peso": 11.57
+     },
+     "SUL": {
+      "n": 1814,
+      "casos": 319,
+      "sem_peso": 17.59,
+      "com_peso": 18.29
+     }
+    },
+    "ansiedade": {
+     "CENTRO OESTE": {
+      "n": 1806,
+      "casos": 545,
+      "sem_peso": 30.18,
+      "com_peso": 32.23
+     },
+     "NORDESTE": {
+      "n": 1802,
+      "casos": 395,
+      "sem_peso": 21.92,
+      "com_peso": 21.12
+     },
+     "NORTE": {
+      "n": 1804,
+      "casos": 390,
+      "sem_peso": 21.62,
+      "com_peso": 21.63
+     },
+     "SUDESTE": {
+      "n": 1799,
+      "casos": 506,
+      "sem_peso": 28.13,
+      "com_peso": 29.31
+     },
+     "SUL": {
+      "n": 1814,
+      "casos": 512,
+      "sem_peso": 28.22,
+      "com_peso": 30.05
+     }
+    },
+    "ambos": {
+     "CENTRO OESTE": {
+      "n": 1805,
+      "casos": 215,
+      "sem_peso": 11.91,
+      "com_peso": 12.72
+     },
+     "NORDESTE": {
+      "n": 1801,
+      "casos": 145,
+      "sem_peso": 8.05,
+      "com_peso": 8.43
+     },
+     "NORTE": {
+      "n": 1804,
+      "casos": 134,
+      "sem_peso": 7.43,
+      "com_peso": 8.71
+     },
+     "SUDESTE": {
+      "n": 1796,
+      "casos": 174,
+      "sem_peso": 9.69,
+      "com_peso": 8.84
+     },
+     "SUL": {
+      "n": 1812,
+      "casos": 236,
+      "sem_peso": 13.02,
+      "com_peso": 14.93
+     }
+    }
+   }
+  }
+ }
+}
