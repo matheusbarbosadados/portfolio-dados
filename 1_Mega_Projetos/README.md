@@ -18,10 +18,10 @@ Cada projeto está em uma pasta, organizado pela ferramenta usada.
 
 | Projeto | O que mostra | Ferramentas |
 |---|---|---|
-| [Criminalidade Nacional](criminalidade_nacional) | Panorama da criminalidade no país | HTML, CSS e JavaScript |
-| [Impacto da Inteligência Artificial](impacto_ia) | Efeitos da IA no mercado de trabalho | HTML, CSS e JavaScript |
-| [Depressão no Brasil](saude_mental_brasil) | Depressão com dados do Vigitel, Covitel e PNS | HTML, CSS e JavaScript |
-| [Setembro Amarelo 2014-2024](setembro_amarelo) | Dados de mortalidade no Brasil | HTML, CSS, JavaScript e Python |
+| [Criminalidade Nacional](criminalidade_nacional) | Panorama da criminalidade no país | HTML, CSS, JavaScript e Pythont |
+| [Impacto da Inteligência Artificial](impacto_ia) | Efeitos da IA no mercado de trabalho | HTML, CSS e JavaScript e Python |
+| [Depressão no Brasil](saude_mental_brasil) | Evolução dos casos de depressão no Brasil (Vigitel, Covitel e PNS) | HTML, CSS, JavaScript e Python |
+| [Setembro Amarelo (2014-2024)](setembro_amarelo) | Dados de mortalidade no Brasil | HTML, CSS, JavaScript e Python |
 
 ---
 
@@ -30,7 +30,7 @@ Cada projeto está em uma pasta, organizado pela ferramenta usada.
 | Projeto | O que mostra | Ferramentas |
 |---|---|---|
 | [RH vs TI](RH_x_TI) | Áreas em alta: cursos e vagas | Python e Streamlit |
-| [Desaparecidos 2015-2025](desaparecidos_2015-2025) | Pessoas desaparecidas no Brasil | Python e Streamlit |
+| [Desaparecidos (2015-2025)](desaparecidos_2015-2025) | Pessoas desaparecidas no Brasil | Python e Streamlit |
 | [Rendimento Individual](rendimento_individual) | Rendimento da população | Python e Streamlit |
 
 ---
