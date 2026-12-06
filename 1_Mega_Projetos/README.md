@@ -19,7 +19,7 @@ Cada projeto está em uma pasta, organizado pela ferramenta usada.
 | Projeto | O que mostra | Ferramentas |
 |---|---|---|
 | [Criminalidade Nacional](criminalidade_nacional) | Panorama da criminalidade no país | HTML, CSS, JavaScript e Pythont |
-| [Impacto da Inteligência Artificial](impacto_ia) | Efeitos da IA no mercado de trabalho | HTML, CSS e JavaScript e Python |
+| [Impacto da Inteligência Artificial](impacto_ia) | Efeitos da IA no mercado de trabalho | HTML, CSS, JavaScript e Python |
 | [Depressão no Brasil](saude_mental_brasil) | Evolução dos casos de depressão no Brasil (Vigitel, Covitel e PNS) | HTML, CSS, JavaScript e Python |
 | [Setembro Amarelo (2014-2024)](setembro_amarelo) | Dados de mortalidade no Brasil | HTML, CSS, JavaScript e Python |
 
@@ -56,4 +56,4 @@ Este trabalho está sob a licença **CC BY-NC-ND 4.0**. Em resumo:
 - ❌ Não pode usar para fins comerciais.
 - ❌ Não pode modificar e publicar uma versão alterada.
 
-O texto completo (em inglês) está no arquivo [LICENSE](../LICENSE).
+### O texto completo (em inglês) está no arquivo [LICENSE](../LICENSE)
