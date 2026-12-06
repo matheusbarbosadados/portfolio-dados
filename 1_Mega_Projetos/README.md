@@ -50,4 +50,10 @@ Projetos em que a inteligência artificial gera o código do dashboard a partir 
 ## 👤 Autor e licença
 
 Projetos criados por **Matheus Barbosa**.
-Os termos de uso estão no arquivo [LICENSE](../LICENSE).
+
+Este trabalho está sob a licença **CC BY-NC-ND 4.0**. Em resumo:
+- ✅ Você pode ver e compartilhar, dando o crédito ao autor.
+- ❌ Não pode usar para fins comerciais.
+- ❌ Não pode modificar e publicar uma versão alterada.
+
+O texto completo (em inglês) está no arquivo [LICENSE](../LICENSE).
