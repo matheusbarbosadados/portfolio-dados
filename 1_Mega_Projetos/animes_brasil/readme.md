@@ -5,6 +5,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
 ![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
 Este projeto é um experimento de **desenvolvimento No-Code assistido por Inteligência Artificial**. O objetivo foi pegar dados do Google Trends sobre o termo "anime" no Brasil e gerar um dashboard interativo em HTML, CSS e JavaScript puro — sem Python no painel final e sem ferramentas tradicionais de BI.
 
