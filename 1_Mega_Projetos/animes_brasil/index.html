@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="escuro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evolução do Interesse por Animes no Brasil (2016–2025)</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
+<style>
+  :root[data-tema="escuro"] {
+    --fundo: #0B1220; --cartao: #141C2E; --borda: #24304A;
+    --texto: #E5E7EB; --suave: #94A3B8; --grade: rgba(148,163,184,0.15);
+    --kpi: #FFFFFF; --kpi-alta: #10B981; --kpi-pico: #FACC15; --destaque: #3B82F6;
+  }
+  :root[data-tema="claro"] {
+    --fundo: #F3F4F6; --cartao: #FFFFFF; --borda: #D1D5DB;
+    --texto: #111827; --suave: #4B5563; --grade: rgba(75,85,99,0.18);
+    --kpi: #0B1F3F; --kpi-alta: #047857; --kpi-pico: #B45309; --destaque: #1D4ED8;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: var(--fundo); color: var(--texto); line-height: 1.5; }
+  .pagina { max-width: 1200px; margin: 0 auto; padding: 24px 16px 40px; }
+  header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  .sub { color: var(--suave); margin: 0; font-size: 0.95rem; }
+  .botao-tema { background: var(--cartao); color: var(--texto); border: 1px solid var(--borda); border-radius: 8px; padding: 8px 14px; cursor: pointer; font-size: 0.9rem; }
+  .botao-tema:hover { border-color: var(--destaque); }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 16px; }
+  .cartao { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 16px; }
+  .kpi .rotulo { color: var(--suave); font-size: 0.85rem; }
+  .kpi .valor { font-size: 2rem; font-weight: 700; color: var(--kpi); margin: 4px 0 2px; }
+  .kpi .detalhe { color: var(--suave); font-size: 0.8rem; }
+  .resposta { border-left: 5px solid var(--kpi-alta); margin-bottom: 16px; }
+  .resposta h2 { margin: 0 0 6px; font-size: 1.05rem; }
+  .resposta p { margin: 0; }
+  .grade { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+  .cheia { grid-column: 1 / -1; }
+  .cartao h3 { margin: 0 0 4px; font-size: 1.05rem; }
+  .legenda { color: var(--suave); font-size: 0.82rem; margin: 0 0 10px; }
+  .caixa-grafico { position: relative; height: 320px; }
+  .filtros { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 12px; }
+  .filtros button, .abas button { background: transparent; color: var(--texto); border: 1px solid var(--borda); border-radius: 999px; padding: 6px 14px; cursor: pointer; font-size: 0.85rem; }
+  .filtros button.ativo, .abas button.ativo { background: var(--destaque); border-color: var(--destaque); color: #FFFFFF; }
+  .abas { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 14px; }
+  .linha-lista { display: grid; grid-template-columns: minmax(150px, 230px) 1fr auto; gap: 10px; align-items: center; padding: 5px 0; border-bottom: 1px solid var(--borda); font-size: 0.9rem; }
+  .linha-lista:last-child { border-bottom: none; }
+  .barra-fundo { background: var(--grade); border-radius: 6px; height: 12px; overflow: hidden; }
+  .barra { height: 100%; border-radius: 6px; background: var(--destaque); }
+  .selo { font-size: 0.75rem; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--borda); white-space: nowrap; }
+  .selo-alta { color: var(--kpi-alta); border-color: var(--kpi-alta); }
+  .selo-repentino { color: var(--kpi-pico); border-color: var(--kpi-pico); }
+  .tag { font-size: 0.72rem; padding: 1px 8px; border-radius: 999px; color: #0B1220; font-weight: 600; margin-left: 6px; white-space: nowrap; }
+  .nota { color: var(--suave); font-size: 0.82rem; margin-top: 10px; }
+  .metodologia h3 { margin-top: 0; }
+  .metodologia ul { margin: 6px 0 0; padding-left: 20px; color: var(--texto); font-size: 0.88rem; }
+  .metodologia li { margin-bottom: 4px; }
+  footer { text-align: center; color: var(--suave); font-size: 0.85rem; margin-top: 24px; }
+  footer a { color: var(--destaque); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  @media (max-width: 900px) {
+    .kpis { grid-template-columns: repeat(2, 1fr); }
+    .grade { grid-template-columns: 1fr; }
+    .linha-lista { grid-template-columns: minmax(110px, 160px) 1fr auto; }
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+
+  <header>
+    <div>
+      <h1>Evolução do Interesse por Animes no Brasil (2016–2025)</h1>
+      <p class="sub">O interesse dos brasileiros por animes aumentou nos últimos dez anos? Fonte: Google Trends, termo "anime", Brasil, 01/01/2016 a 31/12/2025.</p>
+    </div>
+    <button class="botao-tema" id="botaoTema" type="button">Tema claro</button>
+  </header>
+
+  <section class="kpis">
+    <div class="cartao kpi">
+      <div class="rotulo">Média 2017–2019 (antes da alta)</div>
+      <div class="valor" id="kpiBase">-</div>
+      <div class="detalhe">Índice médio mensal, 36 meses</div>
+    </div>
+    <div class="cartao kpi">
+      <div class="rotulo">Média 2025</div>
+      <div class="valor" id="kpiAtual">-</div>
+      <div class="detalhe">Último ano completo</div>
+    </div>
+    <div class="cartao kpi">
+      <div class="rotulo">Variação (2025 contra 2017–2019)</div>
+      <div class="valor" id="kpiVar" style="color: var(--kpi-alta)">-</div>
+      <div class="detalhe">Em % sobre a base 2017–2019</div>
+    </div>
+    <div class="cartao kpi">
+      <div class="rotulo">Pico do período</div>
+      <div class="valor" id="kpiPico" style="color: var(--kpi-pico)">-</div>
+      <div class="detalhe" id="kpiPicoMes">-</div>
+    </div>
+  </section>
+
+  <section class="cartao resposta">
+    <h2>Resposta à pergunta principal</h2>
+    <p id="textoResposta"></p>
+  </section>
+
+  <section class="grade">
+    <div class="cartao cheia">
+      <h3>Interesse mensal por "anime" no Brasil</h3>
+      <p class="legenda">Índice de 0 a 100 (100 = mês de maior interesse). A linha amarela é a média móvel de 12 meses e mostra a tendência.</p>
+      <div class="caixa-grafico"><canvas id="graficoMensal"></canvas></div>
+    </div>
+
+    <div class="cartao">
+      <h3>Média do índice por ano</h3>
+      <p class="legenda">Média dos 12 meses de cada ano, de 2016 a 2025.</p>
+      <div class="caixa-grafico"><canvas id="graficoAnual"></canvas></div>
+    </div>
+
+    <div class="cartao">
+      <h3>Interesse médio por região</h3>
+      <p class="legenda">Média simples dos estados de cada região (sem ponderar pela população).</p>
+      <div class="caixa-grafico"><canvas id="graficoRegiao"></canvas></div>
+    </div>
+
+    <div class="cartao cheia">
+      <h3>Interesse relativo por estado</h3>
+      <p class="legenda">100 = estado com maior interesse relativo. Não indica quantidade de pesquisas nem de espectadores.</p>
+      <div class="filtros" id="filtrosRegiao"></div>
+      <div id="caixaEstados" style="position: relative;"><canvas id="graficoEstados"></canvas></div>
+    </div>
+
+    <div class="cartao cheia">
+      <h3>Assuntos e pesquisas relacionados</h3>
+      <p class="legenda">Listas do Google Trends. "Mais buscados" tem índice de 0 a 100. "Em ascensão" mostra crescimento no período.</p>
+      <div class="abas" id="abas"></div>
+      <div id="listaConteudo"></div>
+      <p class="nota" id="notaLista"></p>
+    </div>
+
+    <div class="cartao cheia metodologia">
+      <h3>Nota metodológica</h3>
+      <ul>
+        <li>O Google Trends mede <strong>interesse relativo nas pesquisas</strong> (0 a 100). Não é volume absoluto de buscas nem número de espectadores.</li>
+        <li>Série mensal de jan/2016 a dez/2025: dez anos completos, todos com 12 meses.</li>
+        <li>No mapa, a coluna "Região" do arquivo original traz estados; o agrupamento nas cinco regiões do Brasil foi feito neste projeto.</li>
+        <li>Estados pequenos (ex.: Roraima) têm proporção mais sensível a poucas buscas. O ranking mostra <strong>fatia relativa</strong>, não quantidade de fãs.</li>
+        <li>"&lt;1" não é número exato e "Aumento repentino" é marcação do Google sem percentual informado.</li>
+        <li>As etiquetas coloridas nas pesquisas são uma <strong>classificação manual</strong> feita a partir dos nomes.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    Desenvolvido por Matheus Barbosa | Projeto No-Code com IA |
+    <a href="https://github.com/matheusbarbosadados" target="_blank" rel="noopener">GitHub</a>
+  </footer>
+</div>
+
+<script>
+/* ===== DADOS (Google Trends, Brasil, termo "anime") ===== */
+const MENSAL = [["2016-01", 37], ["2016-02", 35], ["2016-03", 31], ["2016-04", 35], ["2016-05", 35], ["2016-06", 36], ["2016-07", 39], ["2016-08", 32], ["2016-09", 35], ["2016-10", 34], ["2016-11", 35], ["2016-12", 37], ["2017-01", 38], ["2017-02", 38], ["2017-03", 36], ["2017-04", 38], ["2017-05", 32], ["2017-06", 32], ["2017-07", 35], ["2017-08", 30], ["2017-09", 33], ["2017-10", 34], ["2017-11", 31], ["2017-12", 39], ["2018-01", 40], ["2018-02", 37], ["2018-03", 37], ["2018-04", 37], ["2018-05", 36], ["2018-06", 40], ["2018-07", 43], ["2018-08", 37], ["2018-09", 35], ["2018-10", 36], ["2018-11", 39], ["2018-12", 41], ["2019-01", 41], ["2019-02", 38], ["2019-03", 35], ["2019-04", 34], ["2019-05", 33], ["2019-06", 35], ["2019-07", 38], ["2019-08", 35], ["2019-09", 35], ["2019-10", 36], ["2019-11", 35], ["2019-12", 39], ["2020-01", 42], ["2020-02", 41], ["2020-03", 44], ["2020-04", 52], ["2020-05", 51], ["2020-06", 54], ["2020-07", 58], ["2020-08", 63], ["2020-09", 62], ["2020-10", 63], ["2020-11", 64], ["2020-12", 76], ["2021-01", 85], ["2021-02", 87], ["2021-03", 90], ["2021-04", 93], ["2021-05", 86], ["2021-06", 93], ["2021-07", 97], ["2021-08", 100], ["2021-09", 95], ["2021-10", 91], ["2021-11", 87], ["2021-12", 97], ["2022-01", 96], ["2022-02", 91], ["2022-03", 82], ["2022-04", 90], ["2022-05", 85], ["2022-06", 82], ["2022-07", 91], ["2022-08", 77], ["2022-09", 74], ["2022-10", 80], ["2022-11", 81], ["2022-12", 86], ["2023-01", 85], ["2023-02", 77], ["2023-03", 77], ["2023-04", 86], ["2023-05", 74], ["2023-06", 74], ["2023-07", 90], ["2023-08", 76], ["2023-09", 71], ["2023-10", 75], ["2023-11", 70], ["2023-12", 73], ["2024-01", 81], ["2024-02", 77], ["2024-03", 73], ["2024-04", 71], ["2024-05", 67], ["2024-06", 71], ["2024-07", 75], ["2024-08", 67], ["2024-09", 70], ["2024-10", 69], ["2024-11", 69], ["2024-12", 78], ["2025-01", 84], ["2025-02", 69], ["2025-03", 85], ["2025-04", 88], ["2025-05", 70], ["2025-06", 69], ["2025-07", 84], ["2025-08", 73], ["2025-09", 74], ["2025-10", 76], ["2025-11", 74], ["2025-12", 80]];
+const ESTADOS = [["Roraima", 100], ["Amazonas", 95], ["Amapá", 94], ["Pará", 84], ["Acre", 78], ["Maranhão", 76], ["Rondônia", 76], ["Ceará", 71], ["Piauí", 68], ["Paraíba", 67], ["Alagoas", 64], ["Sergipe", 64], ["Pernambuco", 63], ["Rio Grande do Norte", 62], ["Goiás", 61], ["Tocantins", 60], ["Mato Grosso do Sul", 57], ["Mato Grosso", 56], ["Bahia", 55], ["Espírito Santo", 53], ["Paraná", 48], ["São Paulo", 47], ["Rio Grande do Sul", 45], ["Minas Gerais", 45], ["Distrito Federal", 44], ["Rio de Janeiro", 44], ["Santa Catarina", 41]];
+
+const REGIAO_DO_ESTADO = {
+  "Acre": "Norte", "Amapá": "Norte", "Amazonas": "Norte", "Pará": "Norte", "Rondônia": "Norte", "Roraima": "Norte", "Tocantins": "Norte",
+  "Alagoas": "Nordeste", "Bahia": "Nordeste", "Ceará": "Nordeste", "Maranhão": "Nordeste", "Paraíba": "Nordeste", "Pernambuco": "Nordeste", "Piauí": "Nordeste", "Rio Grande do Norte": "Nordeste", "Sergipe": "Nordeste",
+  "Distrito Federal": "Centro-Oeste", "Goiás": "Centro-Oeste", "Mato Grosso": "Centro-Oeste", "Mato Grosso do Sul": "Centro-Oeste",
+  "Espírito Santo": "Sudeste", "Minas Gerais": "Sudeste", "Rio de Janeiro": "Sudeste", "São Paulo": "Sudeste",
+  "Paraná": "Sul", "Rio Grande do Sul": "Sul", "Santa Catarina": "Sul"
+};
+const REGIOES = ["Norte", "Nordeste", "Centro-Oeste", "Sudeste", "Sul"];
+const COR_REGIAO = { "Norte": "#10B981", "Nordeste": "#F59E0B", "Centro-Oeste": "#B388FF", "Sudeste": "#3B82F6", "Sul": "#EC4899" };
+
+/* Listas: [nome, valor ou "<1", etiqueta opcional] */
+const ASSUNTOS_TOP = [["Codificação", 4], ["Personagem", 3], ["Dublagem", 3], ["Mangá", 3], ["Episódio", 2], ["Naruto", 2], ["Papel de parede", 1], ["One Piece", 1], ["Personagem fictícia", 1], ["Kimetsu no Yaiba", 1], ["Jujutsu Kaisen", 1], ["Tier list", "<1"], ["Solo Leveling", "<1"], ["Last stand", "<1"], ["Chainsaw Man", "<1"], ["Spy × Family", "<1"], ["Tokyo Revengers", "<1"], ["That Time I Got Reincarnated as a Slime", "<1"], ["Blue Lock", "<1"]];
+const ASSUNTOS_ASCENSAO = [["Kimetsu no Yaiba", "Aumento repentino"], ["Jujutsu Kaisen", "Aumento repentino"], ["Solo Leveling", "Aumento repentino"], ["Last stand", "Aumento repentino"], ["Chainsaw Man", "Aumento repentino"], ["Spy × Family", "Aumento repentino"], ["Tier list", "Aumento repentino"], ["Tokyo Revengers", "Aumento repentino"], ["Blue Lock", "Aumento repentino"], ["Nanatsu no Taizai", "Aumento repentino"], ["Darling in the Franxx", "Aumento repentino"], ["The Promised Neverland", "Aumento repentino"], ["Satoru Gojo", "Aumento repentino"], ["That Time I Got Reincarnated as a Slime", "Aumento repentino"], ["Shuumatsu no Valkyrie", "Aumento repentino"], ["Codificação", "Mais 4.250%"], ["Personagem", "Mais 170%"], ["Personagem fictícia", "Mais 120%"], ["Papel de parede", "Mais 70%"]];
+
+const TAGS = {
+  assistir: { texto: "Assistir online", cor: "#10B981" },
+  imagem:   { texto: "Imagens e perfil", cor: "#EC4899" },
+  obra:     { texto: "Obras, mangá e personagens", cor: "#F59E0B" },
+  jogo:     { texto: "Jogos (códigos)", cor: "#B388FF" },
+  geral:    { texto: "Termo geral", cor: "#00E5FF" },
+  outros:   { texto: "Outros", cor: "#94A3B8" }
+};
+const PESQUISAS_TOP = [["anime online", 100, "assistir"], ["animes", 51, "geral"], ["assistir anime", 44, "assistir"], ["anime dublado", 33, "assistir"], ["better", 33, "outros"], ["better anime", 32, "outros"], ["foto anime", 32, "imagem"], ["naruto", 24, "obra"], ["manga", 23, "obra"], ["manga anime", 23, "obra"], ["naruto anime", 23, "obra"], ["anime girl", 22, "imagem"], ["desenho anime", 21, "imagem"], ["foto de anime", 21, "imagem"], ["anime one", 21, "assistir"], ["fotos de anime", 19, "imagem"], ["anime fire", 19, "assistir"], ["personagens de anime", 18, "obra"], ["anime tv", 17, "assistir"], ["personagem de anime", 15, "obra"], ["wallpaper anime", 15, "imagem"], ["br anime", 15, "assistir"], ["one piece anime", 15, "obra"], ["anime br", 14, "assistir"], ["wallpaper", 14, "imagem"]];
+const PESQUISAS_ASCENSAO = [["anime fighters codes", "Aumento repentino", "jogo"], ["jujutsu kaisen anime", "Aumento repentino", "obra"], ["jujutsu kaisen", "Aumento repentino", "obra"], ["demon slayer", "Aumento repentino", "obra"], ["anime demon slayer", "Aumento repentino", "obra"], ["solo leveling anime", "Aumento repentino", "obra"], ["chainsaw man", "Aumento repentino", "obra"], ["chainsaw man anime", "Aumento repentino", "obra"], ["solo leveling", "Aumento repentino", "obra"], ["codes anime adventures", "Aumento repentino", "jogo"], ["metadinha anime", "Aumento repentino", "imagem"], ["better", "Aumento repentino", "outros"], ["better anime", "Aumento repentino", "outros"], ["tokyo revengers", "Aumento repentino", "obra"], ["spy x family", "Aumento repentino", "obra"], ["spy x family anime", "Aumento repentino", "obra"], ["kimetsu no yaiba", "Aumento repentino", "obra"], ["codes anime fighting simulator", "Aumento repentino", "jogo"], ["tokyo revengers anime", "Aumento repentino", "obra"], ["anime vanguards codes", "Aumento repentino", "jogo"], ["blue lock", "Aumento repentino", "obra"], ["goyabu", "Aumento repentino", "assistir"], ["anime last stand codes", "Aumento repentino", "jogo"], ["code anime fighters", "Aumento repentino", "jogo"], ["animefire", "Aumento repentino", "assistir"]];
+
+/* ===== FUNÇÕES AUXILIARES ===== */
+const MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+function rotuloMes(s) { const p = s.split("-"); return MESES[Number(p[1]) - 1] + "/" + p[0]; }
+function fmt1(n) { return n.toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 }); }
+function fmt0(n) { return n.toLocaleString("pt-BR", { maximumFractionDigits: 0 }); }
+function media(lista) { return lista.reduce((a, b) => a + b, 0) / lista.length; }
+function lerCor(nome) { return getComputedStyle(document.documentElement).getPropertyValue(nome).trim(); }
+
+/* ===== CÁLCULOS ===== */
+const anoDe = (m) => Number(m[0].slice(0, 4));
+const porAno = {};
+MENSAL.forEach(m => { const a = anoDe(m); if (a >= 2016) { (porAno[a] = porAno[a] || []).push(m[1]); } });
+const ANOS = Object.keys(porAno).map(Number).sort((a, b) => a - b);
+const mediaAno = {};
+ANOS.forEach(a => { mediaAno[a] = media(porAno[a]); });
+
+const base = media(MENSAL.filter(m => anoDe(m) >= 2017 && anoDe(m) <= 2019).map(m => m[1]));
+const atual = mediaAno[2025];
+const variacaoPct = (atual / base - 1) * 100;
+const pico = MENSAL.reduce((a, b) => (b[1] > a[1] ? b : a));
+
+const mediaMovel = MENSAL.map((m, i) => i < 11 ? null : media(MENSAL.slice(i - 11, i + 1).map(x => x[1])));
+
+const mediaRegiao = {};
+REGIOES.forEach(r => { mediaRegiao[r] = media(ESTADOS.filter(e => REGIAO_DO_ESTADO[e[0]] === r).map(e => e[1])); });
+
+/* ===== TEXTOS DO TOPO ===== */
+document.getElementById("kpiBase").textContent = fmt1(base);
+document.getElementById("kpiAtual").textContent = fmt1(atual);
+document.getElementById("kpiVar").textContent = "+" + fmt0(variacaoPct) + "%";
+document.getElementById("kpiPico").textContent = fmt0(pico[1]);
+document.getElementById("kpiPicoMes").textContent = rotuloMes(pico[0]);
+document.getElementById("textoResposta").innerHTML =
+  "<strong>Sim, o interesse aumentou.</strong> A média do índice em 2025 (" + fmt1(atual) + ") é cerca de " + fmt0(variacaoPct) +
+  "% maior que a de 2017–2019 (" + fmt1(base) + "). A maior alta aconteceu entre 2019 e 2021, e o pico foi em " + rotuloMes(pico[0]) +
+  ". Depois do pico o índice caiu aos poucos (média de " + fmt1(mediaAno[2024]) + " em 2024), mas continua bem acima do nível anterior a 2020. " +
+  "Em 2025 a média foi " + fmt1(mediaAno[2025]) + ", acima de 2024. Lembrando: é interesse relativo nas pesquisas, não número de espectadores.";
+
+/* ===== GRÁFICOS ===== */
+Chart.register(ChartDataLabels);
+Chart.defaults.plugins.datalabels.display = false;
+const graficos = {};
+let regiaoSelecionada = "Todas";
+
+function aplicarPadroes() {
+  Chart.defaults.color = lerCor("--texto");
+  Chart.defaults.borderColor = lerCor("--grade");
+  Chart.defaults.font.family = '"Segoe UI", Arial, sans-serif';
+}
+
+function destruir(nome) { if (graficos[nome]) { graficos[nome].destroy(); graficos[nome] = null; } }
+
+function desenharMensal() {
+  destruir("mensal");
+  graficos.mensal = new Chart(document.getElementById("graficoMensal"), {
+    type: "line",
+    data: {
+      labels: MENSAL.map(m => rotuloMes(m[0])),
+      datasets: [
+        { label: "Índice mensal", data: MENSAL.map(m => m[1]), borderColor: "#3B82F6", backgroundColor: "#3B82F6", borderWidth: 2, pointRadius: 0, pointHoverRadius: 4, tension: 0.2 },
+        { label: "Média móvel de 12 meses", data: mediaMovel, borderColor: "#F59E0B", backgroundColor: "#F59E0B", borderWidth: 3, pointRadius: 0, pointHoverRadius: 4, tension: 0.3, spanGaps: false }
+      ]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      interaction: { mode: "index", intersect: false },
+      scales: {
+        x: { ticks: { maxTicksLimit: 12, maxRotation: 0 }, grid: { display: false } },
+        y: { min: 0, max: 100, title: { display: true, text: "Índice relativo (0 a 100)" } }
+      },
+      plugins: {
+        legend: { position: "bottom" },
+        tooltip: { callbacks: { label: (c) => c.dataset.label + ": " + (c.parsed.y === null ? "-" : fmt1(c.parsed.y)) } }
+      }
+    }
+  });
+}
+
+function desenharAnual() {
+  destruir("anual");
+  const rotulos = ANOS.map(a => String(a));
+  const cores = ANOS.map(() => "#10B981");
+  graficos.anual = new Chart(document.getElementById("graficoAnual"), {
+    type: "bar",
+    data: { labels: rotulos, datasets: [{ label: "Média do índice", data: ANOS.map(a => mediaAno[a]), backgroundColor: cores, borderRadius: 4 }] },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      scales: { x: { grid: { display: false }, ticks: { maxRotation: 45 } }, y: { min: 0, max: 110, ticks: { stepSize: 20 } } },
+      plugins: {
+        legend: { display: false },
+        datalabels: { display: true, anchor: "end", align: "end", color: lerCor("--texto"), font: { weight: "bold", size: 11 }, formatter: (v) => fmt1(v) },
+        tooltip: { callbacks: { label: (c) => "Média do índice: " + fmt1(c.parsed.y) } }
+      }
+    }
+  });
+}
+
+function desenharRegiao() {
+  destruir("regiao");
+  graficos.regiao = new Chart(document.getElementById("graficoRegiao"), {
+    type: "bar",
+    data: { labels: REGIOES, datasets: [{ label: "Média do índice", data: REGIOES.map(r => mediaRegiao[r]), backgroundColor: REGIOES.map(r => COR_REGIAO[r]), borderRadius: 4 }] },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      scales: { x: { grid: { display: false } }, y: { min: 0, max: 110, ticks: { stepSize: 20 } } },
+      plugins: {
+        legend: { display: false },
+        datalabels: { display: true, anchor: "end", align: "end", color: lerCor("--texto"), font: { weight: "bold", size: 11 }, formatter: (v) => fmt1(v) },
+        tooltip: { callbacks: { label: (c) => "Média do índice: " + fmt1(c.parsed.y) } }
+      }
+    }
+  });
+}
+
+function desenharEstados() {
+  destruir("estados");
+  const lista = ESTADOS.filter(e => regiaoSelecionada === "Todas" || REGIAO_DO_ESTADO[e[0]] === regiaoSelecionada)
+    .sort((a, b) => b[1] - a[1]);
+  const caixa = document.getElementById("caixaEstados");
+  caixa.style.height = Math.max(180, lista.length * 26 + 40) + "px";
+  graficos.estados = new Chart(document.getElementById("graficoEstados"), {
+    type: "bar",
+    data: { labels: lista.map(e => e[0]), datasets: [{ label: "Índice relativo", data: lista.map(e => e[1]), backgroundColor: lista.map(e => COR_REGIAO[REGIAO_DO_ESTADO[e[0]]]), borderRadius: 4 }] },
+    options: {
+      indexAxis: "y", responsive: true, maintainAspectRatio: false,
+      scales: { x: { min: 0, max: 112, ticks: { stepSize: 20 } }, y: { grid: { display: false } } },
+      plugins: {
+        legend: { display: false },
+        datalabels: { display: true, anchor: "end", align: "end", color: lerCor("--texto"), font: { weight: "bold", size: 11 }, formatter: (v) => fmt0(v) },
+        tooltip: { callbacks: { label: (c) => "Índice relativo: " + fmt0(c.parsed.x) + " (" + REGIAO_DO_ESTADO[c.label] + ")" } }
+      }
+    }
+  });
+}
+
+function desenharTudo() {
+  aplicarPadroes();
+  desenharMensal(); desenharAnual(); desenharRegiao(); desenharEstados();
+}
+
+/* ===== FILTRO DE REGIÃO ===== */
+function montarFiltros() {
+  const caixa = document.getElementById("filtrosRegiao");
+  caixa.innerHTML = "";
+  ["Todas"].concat(REGIOES).forEach(r => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.textContent = r;
+    if (r === regiaoSelecionada) b.classList.add("ativo");
+    b.addEventListener("click", () => { regiaoSelecionada = r; montarFiltros(); desenharEstados(); });
+    caixa.appendChild(b);
+  });
+}
+
+/* ===== LISTAS EM ABAS ===== */
+const ABAS = [
+  { id: "assuntosTop", titulo: "Assuntos mais buscados", tipo: "top", dados: ASSUNTOS_TOP,
+    nota: 'O próprio assunto "Anime" (índice 100) foi omitido porque é a referência do índice. Os demais valores são pequenos porque o índice é relativo a ele.' },
+  { id: "assuntosAsc", titulo: "Assuntos em ascensão", tipo: "asc", dados: ASSUNTOS_ASCENSAO,
+    nota: '"Aumento repentino" é a marcação do Google para crescimento muito alto, sem percentual. Por isso não há ranking entre esses itens.' },
+  { id: "pesqTop", titulo: "Pesquisas mais buscadas", tipo: "top", dados: PESQUISAS_TOP,
+    nota: "Etiquetas coloridas: classificação manual feita a partir dos nomes das pesquisas." },
+  { id: "pesqAsc", titulo: "Pesquisas em ascensão", tipo: "asc", dados: PESQUISAS_ASCENSAO,
+    nota: "Termos com códigos (ex.: anime fighters codes) parecem ligados a jogos do Roblox. É uma hipótese, não confirmada nos dados." }
+];
+let abaAtual = "assuntosTop";
+
+function etiqueta(chave) {
+  if (!chave) return "";
+  const t = TAGS[chave];
+  return '<span class="tag" style="background:' + t.cor + '">' + t.texto + "</span>";
+}
+
+function montarAbas() {
+  const caixa = document.getElementById("abas");
+  caixa.innerHTML = "";
+  ABAS.forEach(a => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.textContent = a.titulo;
+    if (a.id === abaAtual) b.classList.add("ativo");
+    b.addEventListener("click", () => { abaAtual = a.id; montarAbas(); montarLista(); });
+    caixa.appendChild(b);
+  });
+}
+
+function montarLista() {
+  const aba = ABAS.find(a => a.id === abaAtual);
+  const caixa = document.getElementById("listaConteudo");
+  let html = "";
+  aba.dados.forEach(item => {
+    const nome = item[0], valor = item[1], tag = item[2];
+    if (aba.tipo === "top") {
+      const numero = typeof valor === "number" ? valor : 0.5;
+      const largura = Math.max(numero, 0.8);
+      html += '<div class="linha-lista"><div>' + nome + etiqueta(tag) + '</div>' +
+        '<div class="barra-fundo"><div class="barra" style="width:' + largura + '%"></div></div>' +
+        "<div><strong>" + (typeof valor === "number" ? fmt0(valor) : "&lt;1") + "</strong></div></div>";
+    } else {
+      const repentino = valor === "Aumento repentino";
+      html += '<div class="linha-lista" style="grid-template-columns: 1fr auto;"><div>' + nome + etiqueta(tag) + "</div>" +
+        '<div><span class="selo ' + (repentino ? "selo-repentino" : "selo-alta") + '">' + valor + "</span></div></div>";
+    }
+  });
+  caixa.innerHTML = html;
+  document.getElementById("notaLista").textContent = aba.nota;
+}
+
+/* ===== TEMA ESCURO / CLARO ===== */
+document.getElementById("botaoTema").addEventListener("click", () => {
+  const raiz = document.documentElement;
+  const claro = raiz.getAttribute("data-tema") === "escuro";
+  raiz.setAttribute("data-tema", claro ? "claro" : "escuro");
+  document.getElementById("botaoTema").textContent = claro ? "Tema escuro" : "Tema claro";
+  desenharTudo();
+});
+
+/* ===== INÍCIO ===== */
+montarFiltros();
+montarAbas();
+montarLista();
+desenharTudo();
+</script>
+</body>
+</html>
