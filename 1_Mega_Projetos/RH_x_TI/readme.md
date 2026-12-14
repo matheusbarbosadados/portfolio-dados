@@ -1,4 +1,5 @@
-## 📊 RH versus TI — Interesse e Oportunidades — Projeto Python + IA
+# 📊 Humanas versus Tecnologia (RH vs TI)
+## Interesse e Oportunidades — Projeto Python + IA
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
@@ -13,35 +14,33 @@ Este projeto investiga duas perguntas em paralelo:
 
 Os dados são tratados em Python (pandas) e transformados em **dois dashboards interativos** feitos em Streamlit com Plotly, com tema escuro e claro.
 
----
-
 ## 📸 Visual dos Painéis
 
 Clique nas imagens para abrir em tamanho real.
 
-### Painel 1 — RH versus TI: interesse e oportunidades
+### Painel 1 — Humanas versus Tecnologia: interesse e oportunidades
 
 [![Painel 1](./DashboardTI_1.png)](./DashboardTI_1.png)
 
-**RH versus TI — Interesse (Cursos):** matrículas e ingressantes por ano em cursos de TI e RH, inscrições por vaga e os 8 estados com mais matrículas.
+**Humanas versus Tecnologia — Interesse (Cursos):** matrículas e ingressantes por ano em cursos de TI e RH, inscrições por vaga e os 8 estados com mais matrículas.
 
 [![Painel 1](./DashboardTI_2.png)](./DashboardTI_2.png)
 
-**RH versus TI — Mercado (CAGED):** média mensal de admissões, saldo anual, admissões mês a mês e as 10 ocupações de cada área com mais admissões e mais desligamentos.
+**Humanas versus Tecnologia — Mercado (CAGED):** média mensal de admissões, saldo anual, admissões mês a mês e as 10 ocupações de cada área com mais admissões e mais desligamentos.
 
 [![Painel 1](./DashboardTI_3.png)](./DashboardTI_3.png)
 
-**RH versus TI — Projeção:** tendência linear simples para 2026 e 2027, com base nos anos completos de cada série.
+**Humanas versus Tecnologia — Projeção:** tendência linear simples para 2026 e 2027, com base nos anos completos de cada série.
 
 [![Painel 1](./DashboardTI_4.png)](./DashboardTI_4.png)
 
-**RH versus TI — Metodologia:** notas de leitura, fontes, e o que o painel não mede.
+**Humanas versus Tecnologia — Metodologia:** notas de leitura, fontes, e o que o painel não mede.
 
 ### Painel 2 — Dados e BI versus RH
 
 [![Painel 2](./DashboardBI_1.png)](./DashboardBI_1.png)
 
-**Dados e BI versus RH — Mercado (CAGED):** saldo em % das admissões (anos completos), média mensal de admissões e saldo anual, divididos em 4 grupos: Dados técnico, Negócios, Desenvolvimento e RH.
+**Dados e BI versus RH — Mercado (CAGED):** saldo em % das admissões (anos completos), média mensal de admissões e saldo anual, divididos em 3 grupos: Dados e BI, Desenvolvimento (referência) e RH.
 
 [![Painel 2](./DashboardBI_2.png)](./DashboardBI_2.png)
 
@@ -92,12 +91,11 @@ O projeto combina **Python para o tratamento dos dados** e **IA generativa como 
 
 ### Painel 2 — Dados e BI versus RH
 
-Divide a área de TI em 4 grupos, para isolar o que é especificamente de dados e BI:
+Compara áreas de dados e BI com RH, em 3 grupos:
 
-- **Dados técnico:** Administrador de Banco de Dados (CBO 212305) e Cientista de Dados (CBO 211220).
-- **Negócios:** Analista de Negócios (CBO 142330), o código onde os portais costumam listar o Analista de BI.
-- **Desenvolvimento:** Analista de Desenvolvimento de Sistemas (CBO 212405), que mistura programadores e analistas de dados.
-- **RH:** famílias 1232, 1422 e 2524, as mesmas do Painel 1.
+- **Dados e BI:** Administrador de Banco de Dados (CBO 212305), Cientista de Dados (CBO 211220) e Analista de Negócios (CBO 142330), código onde portais e órgãos públicos costumam listar o Analista de BI.
+- **Desenvolvimento (referência):** Analista de Desenvolvimento de Sistemas (CBO 212405). Aparece como mercado vizinho, e não faz parte da definição de Dados e BI.
+- **RH:** Analista de RH (252405), Auxiliar de Pessoal (411030) e Analista de Folha de Pagamento (413105), as mesmas do Painel 1. Inclui Departamento Pessoal.
 
 **Aba Mercado (CAGED)**
 - KPIs: saldo em % das admissões de cada grupo no último ano completo.
@@ -114,6 +112,15 @@ Divide a área de TI em 4 grupos, para isolar o que é especificamente de dados 
 
 ---
 
+## 🧭 Como o RH foi definido
+
+O RH usa três códigos CBO: Analista de RH (252405), Auxiliar de Pessoal (411030) e Analista de Folha de Pagamento (413105). Ele inclui o Departamento Pessoal, porque quem se forma em Gestão de RH também atua nessa área.
+
+Uma versão anterior usava as famílias 1232 e 1422 (diretores e gerentes) e não incluía o Departamento Pessoal. Ela foi substituída porque misturava cargos de liderança e deixava de fora a principal porta de entrada da área.
+
+O RH tem nível auxiliar e a CBO não tem código de auxiliar de BI. Por isso o volume de admissões do RH é maior.
+
+
 ## 🔗 Fontes dos Dados
 
 **Censo da Educação Superior — INEP**
@@ -129,25 +136,27 @@ Divide a área de TI em 4 grupos, para isolar o que é especificamente de dados 
 ## 📁 Estrutura do Projeto
 
 ```
-rh-vs-ti/
-├── app_rh_vs_ti.py # Painel 1 (RH versus TI)
-├── app_dados_bi_vs_rh.py # Painel 2 (Dados e BI versus RH)
+rh-x-ti/
+├── app_Humanas_vs_Tecnologia.py # Painel 1 (Humanas versus Tecnologia)
+├── app_bi_vs_rh.py # Painel 2 (Dados e BI versus RH)
 ├── etapas/
-│ ├── 01_filtrar_cursos_e_caged.py # Filtra cursos por CINE e CAGED por família CBO
+│ ├── 01_filtrar_cursos_e_caged.py # Filtra cursos por CINE e CAGED por CBO
 │ ├── 02_caged_completo.py # Limpa e prepara o arquivo do BigQuery
 │ ├── 03_empilhar_cursos.py # Junta os 3 anos de cursos limpos
 │ ├── 04_listar_ocupacoes_ti.py # Lista ocupações de TI no CAGED
 │ ├── 05_relatorio_dados_vs_rh.py # Relatório comparativo (núcleo Dados vs RH)
 │ ├── 06_relatorio_dados_bi.py # Relatório com códigos específicos de Dados/BI
-│ └── 07_gerar_dados_bi_vs_rh.py # Gera o dataset do Painel 2
+│ ├── 07_gerar_dados_bi_vs_rh.py # Gera o dataset do Painel 2
+│ └── conferir_nomes.py # Confere os nomes oficiais dos códigos CBO usados
 ├── dados/
 │ ├── caged_bigquery.csv # Extração do BigQuery (~10 MB)
 │ ├── caged_com_nomes.csv # CAGED com nomes de ocupação (~8 MB)
 │ └── dicionario_2023/24/25.xlsx # Dicionários do Censo INEP
 ├── saidas/ # CSVs e relatórios gerados pelas etapas
 ├── docs/
-│ ├── comparativo_caged.docx # Comparativo de referência
+│ └── comparativo_caged.docx # Comparativo de referência
 └── .gitignore
+
 ```
 
 
@@ -181,19 +190,20 @@ python etapas/07_gerar_dados_bi_vs_rh.py
 4. Abra os painéis:
 
 ```
-streamlit run app_rh_vs_ti.py
-streamlit run app_dados_bi_vs_rh.py
+streamlit run app_Humanas_vs_Tecnologia.py
+streamlit run app_bi_vs_rh.py
 ```
 ---
 
 ## ⚠️ Limitações Metodológicas
 
-- **Exposição não é demissão:** admissões e saldo indicam oportunidade, não facilidade de entrar na área.
+- **Oportunidade não é facilidade:** admissões e saldo indicam oportunidade, não facilidade de entrar na área.
 - **CAGED cobre só contratos formais (CLT):** não inclui PJ, autônomos nem vagas abertas.
 - **CAGED não separa nível:** júnior, pleno e sênior ficam no mesmo código.
 - **CAGED não tem estado:** o filtro por estado vale só para os cursos.
 - **2026 é parcial:** o CAGED do ano corrente tem só 4 meses. Por isso os gráficos de comparação usam a média mensal.
-- **A CBO não tem código específico de BI:** o grupo "Negócios" (CBO 142330) mistura analistas comerciais, de estratégia e Product Owners. É aproximação, não o número exato de vagas de BI.
+- **A CBO não tem código específico de BI:** o grupo "Dados e BI" inclui o Analista de Negócios (CBO 142330), que mistura analistas de BI, comerciais, de estratégia e Product Owners. É aproximação, não o número exato de vagas de BI. O grupo tem volume menor que o RH também por esse motivo.
+- **RH e Dados e BI não têm o mesmo nível de entrada:** o RH inclui auxiliares (Departamento Pessoal), e a CBO não tem auxiliar de BI.
 - **Cientista de Dados (211220) só existe a partir de 2023:** o ano pode estar incompleto.
 - **Projeção usa só 3 pontos por área:** deve ser lida como direção, não como previsão.
 - **O Censo 2025 vem com menos linhas** por ser mais agregado, mas os totais conferem.
