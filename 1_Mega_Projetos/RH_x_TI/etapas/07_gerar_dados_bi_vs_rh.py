@@ -11,20 +11,23 @@ ARQUIVO_CAGED = os.path.join(
 )
 ARQUIVO_SAIDA = os.path.join(PASTA_RAIZ, "saidas", "dados_bi_vs_rh.csv")
 
-FAMILIAS_RH = ["1232", "1422", "2524"]  # filtro de RH já aprovado
+FAMILIAS_RH = ["2524"]  # só a família 2524 (analista de RH)
+CBO_ESPECIFICOS_RH = {"411030", "413105"}  # auxiliar de pessoal + analista de folha
 GRUPOS_POR_CODIGO = {
-    "212305": "Dados técnico",  # Administrador de Banco de Dados
-    "211220": "Dados técnico",  # Cientista de Dados
-    "142330": "Negócios",  # Analista de Negócios (onde portais listam Analista de BI)
-    "212405": "Desenvolvimento",  # Analista de Desenvolvimento de Sistemas
+    "212305": "Dados técnico",
+    "211220": "Dados técnico",
+    "142330": "Negócios",
+    "212405": "Desenvolvimento",
 }
+
+
 ANOS_CONFERENCIA = [2023, 2024, 2025]
 # Admissões 2023 a 2025 já vistas no relatório da etapa 06
 ADMISSOES_ESPERADAS = {
     "Dados técnico": 11186,
     "Negócios": 147910,
     "Desenvolvimento": 202677,
-    "RH": 189867,
+    "RH": 298553,  # só movimentação (o Empregabilidade soma 3 tabelas: 301141)
 }
 
 
@@ -49,7 +52,7 @@ def definir_grupo(codigo):
     """Devolve o grupo do código CBO (ou vazio se não for usado)."""
     if codigo in GRUPOS_POR_CODIGO:
         return GRUPOS_POR_CODIGO[codigo]
-    if codigo[:4] in FAMILIAS_RH:
+    if codigo[:4] in FAMILIAS_RH or codigo in CBO_ESPECIFICOS_RH:
         return "RH"
     return None
 

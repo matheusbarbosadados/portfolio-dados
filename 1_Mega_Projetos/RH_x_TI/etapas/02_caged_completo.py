@@ -11,7 +11,8 @@ ARQUIVO_ENTRADA = PASTA_RAIZ / "dados" / "caged_bigquery.csv"
 ARQUIVO_SAIDA = PASTA_RAIZ / "saidas" / "caged_completo_limpo.csv"
 
 FAMILIAS_TI = {"2123", "2124", "2122", "3171"}
-FAMILIAS_RH = {"1232", "1422", "2524"}
+FAMILIAS_RH = {"2524"}  # só a família 2524 (analista de RH)
+CBO_ESPECIFICOS_RH = {"411030", "413105"}  # auxiliar de pessoal + analista de folha
 CBO_EXCLUIDO = "317115"  # Programador CNC (indústria)
 
 
@@ -30,7 +31,7 @@ def classificar_area(cbo):
     familia = cbo[:4]
     if familia in FAMILIAS_TI:
         return "TI"
-    if familia in FAMILIAS_RH:
+    if familia in FAMILIAS_RH or cbo in CBO_ESPECIFICOS_RH:
         return "RH"
     return "Outro"
 
