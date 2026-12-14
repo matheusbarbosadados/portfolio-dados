@@ -1,0 +1,37 @@
+area,ocupacao,cbo,ano,local,admissoes,desligamentos,saldo
+Compliance,Analista de compliance,1421-25,2023,Brasil,2378,1989,389
+Compliance,Analista de compliance,1421-25,2023,Estado do RJ,262,255,7
+Compliance,Analista de compliance,1421-25,2023,Município do Rio de Janeiro,249,252,-3
+Compliance,Analista de compliance,1421-25,2024,Brasil,2799,2641,158
+Compliance,Analista de compliance,1421-25,2024,Estado do RJ,284,319,-35
+Compliance,Analista de compliance,1421-25,2024,Município do Rio de Janeiro,267,307,-40
+Compliance,Analista de compliance,1421-25,2025,Brasil,3813,3414,399
+Compliance,Analista de compliance,1421-25,2025,Estado do RJ,355,304,51
+Compliance,Analista de compliance,1421-25,2025,Município do Rio de Janeiro,339,292,47
+Financeiro,Analista financeiro (instituições financeiras) / Assistente administrativo (aproximado) / Assistente de serviço de contabilidade / Auxiliar de faturamento,2525-45 / 4110-10 / 4131-10 / 4131-15,2023,Brasil,827019,745067,81952
+Financeiro,Analista financeiro (instituições financeiras) / Assistente administrativo (aproximado) / Assistente de serviço de contabilidade / Auxiliar de faturamento,2525-45 / 4110-10 / 4131-10 / 4131-15,2023,Estado do RJ,56246,51643,4603
+Financeiro,Analista financeiro (instituições financeiras) / Assistente administrativo (aproximado) / Assistente de serviço de contabilidade / Auxiliar de faturamento,2525-45 / 4110-10 / 4131-10 / 4131-15,2023,Município do Rio de Janeiro,33373,29994,3379
+Financeiro,Analista financeiro (instituições financeiras) / Assistente administrativo (aproximado) / Assistente de serviço de contabilidade / Auxiliar de faturamento,2525-45 / 4110-10 / 4131-10 / 4131-15,2024,Brasil,907067,820281,86786
+Financeiro,Analista financeiro (instituições financeiras) / Assistente administrativo (aproximado) / Assistente de serviço de contabilidade / Auxiliar de faturamento,2525-45 / 4110-10 / 4131-10 / 4131-15,2024,Estado do RJ,61711,54896,6815
+Financeiro,Analista financeiro (instituições financeiras) / Assistente administrativo (aproximado) / Assistente de serviço de contabilidade / Auxiliar de faturamento,2525-45 / 4110-10 / 4131-10 / 4131-15,2024,Município do Rio de Janeiro,34767,31892,2875
+Financeiro,Analista financeiro (instituições financeiras) / Assistente administrativo (aproximado) / Assistente de serviço de contabilidade / Auxiliar de faturamento,2525-45 / 4110-10 / 4131-10 / 4131-15,2025,Brasil,942249,875542,66707
+Financeiro,Analista financeiro (instituições financeiras) / Assistente administrativo (aproximado) / Assistente de serviço de contabilidade / Auxiliar de faturamento,2525-45 / 4110-10 / 4131-10 / 4131-15,2025,Estado do RJ,64751,58839,5912
+Financeiro,Analista financeiro (instituições financeiras) / Assistente administrativo (aproximado) / Assistente de serviço de contabilidade / Auxiliar de faturamento,2525-45 / 4110-10 / 4131-10 / 4131-15,2025,Município do Rio de Janeiro,37981,34183,3798
+Qualidade,Inspetor de qualidade / Operador de inspeção de qualidade / Técnico de garantia da qualidade,3912-05 / 3912-10 / 3912-15,2023,Brasil,78101,81498,-3397
+Qualidade,Inspetor de qualidade / Operador de inspeção de qualidade / Técnico de garantia da qualidade,3912-05 / 3912-10 / 3912-15,2023,Estado do RJ,3904,3663,241
+Qualidade,Inspetor de qualidade / Operador de inspeção de qualidade / Técnico de garantia da qualidade,3912-05 / 3912-10 / 3912-15,2023,Município do Rio de Janeiro,1796,1630,166
+Qualidade,Inspetor de qualidade / Operador de inspeção de qualidade / Técnico de garantia da qualidade,3912-05 / 3912-10 / 3912-15,2024,Brasil,87604,89768,-2164
+Qualidade,Inspetor de qualidade / Operador de inspeção de qualidade / Técnico de garantia da qualidade,3912-05 / 3912-10 / 3912-15,2024,Estado do RJ,4138,3871,267
+Qualidade,Inspetor de qualidade / Operador de inspeção de qualidade / Técnico de garantia da qualidade,3912-05 / 3912-10 / 3912-15,2024,Município do Rio de Janeiro,1849,1686,163
+Qualidade,Inspetor de qualidade / Operador de inspeção de qualidade / Técnico de garantia da qualidade,3912-05 / 3912-10 / 3912-15,2025,Brasil,92629,98686,-6057
+Qualidade,Inspetor de qualidade / Operador de inspeção de qualidade / Técnico de garantia da qualidade,3912-05 / 3912-10 / 3912-15,2025,Estado do RJ,4440,4146,294
+Qualidade,Inspetor de qualidade / Operador de inspeção de qualidade / Técnico de garantia da qualidade,3912-05 / 3912-10 / 3912-15,2025,Município do Rio de Janeiro,1863,1800,63
+Recursos Humanos,Analista de folha de pagamento / Analista de recursos humanos / Auxiliar de pessoal,2524-05 / 4110-30 / 4131-05,2023,Brasil,90282,85934,4348
+Recursos Humanos,Analista de folha de pagamento / Analista de recursos humanos / Auxiliar de pessoal,2524-05 / 4110-30 / 4131-05,2023,Estado do RJ,6146,5757,389
+Recursos Humanos,Analista de folha de pagamento / Analista de recursos humanos / Auxiliar de pessoal,2524-05 / 4110-30 / 4131-05,2023,Município do Rio de Janeiro,3909,3765,144
+Recursos Humanos,Analista de folha de pagamento / Analista de recursos humanos / Auxiliar de pessoal,2524-05 / 4110-30 / 4131-05,2024,Brasil,103136,97619,5517
+Recursos Humanos,Analista de folha de pagamento / Analista de recursos humanos / Auxiliar de pessoal,2524-05 / 4110-30 / 4131-05,2024,Estado do RJ,6513,6311,202
+Recursos Humanos,Analista de folha de pagamento / Analista de recursos humanos / Auxiliar de pessoal,2524-05 / 4110-30 / 4131-05,2024,Município do Rio de Janeiro,4101,3982,119
+Recursos Humanos,Analista de folha de pagamento / Analista de recursos humanos / Auxiliar de pessoal,2524-05 / 4110-30 / 4131-05,2025,Brasil,107723,104342,3381
+Recursos Humanos,Analista de folha de pagamento / Analista de recursos humanos / Auxiliar de pessoal,2524-05 / 4110-30 / 4131-05,2025,Estado do RJ,7212,6942,270
+Recursos Humanos,Analista de folha de pagamento / Analista de recursos humanos / Auxiliar de pessoal,2524-05 / 4110-30 / 4131-05,2025,Município do Rio de Janeiro,4597,4412,185
